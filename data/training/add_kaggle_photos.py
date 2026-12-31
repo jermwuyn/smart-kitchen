@@ -4,14 +4,17 @@ Mỗi ảnh ở đây chỉ có một nguyên liệu. Script đọc thẳng file
 các ảnh cần dùng, nên không phải tải cả bộ (tổng hơn 5 GB).
 
 Chạy ở thư mục gốc của repo:  python data/training/add_kaggle_photos.py
+Nếu đứt mạng thì chạy lại, các nhãn đã lấy xong sẽ được bỏ qua.
 Kết quả: data/training/output/kaggle_photos.csv
          data/training/images/review/kaggle_samples.jpg   mỗi hàng là một mã
 """
 import csv
+import http.client
 import io
 import json
 import random
 import sys
+import time
 import urllib.request
 import zipfile
 from collections import Counter
@@ -91,15 +94,29 @@ class FileQuaMang(io.RawIOBase):
     """Cho phép đọc từng đoạn của một file trên mạng như đọc file trong máy."""
 
     def __init__(self, url):
-        r = self._lay(url, 0, 0)
-        self.url = r.geturl()
-        self.do_dai = int(r.headers["Content-Range"].split("/")[1])
+        self.goc = self.url = url
+        self.do_dai = 0
         self.vi_tri = 0
+        self._lay(0, 0)
 
-    @staticmethod
-    def _lay(url, dau, cuoi):
-        yeu_cau = urllib.request.Request(url, headers={"Range": f"bytes={dau}-{cuoi}"})
-        return urllib.request.urlopen(yeu_cau, timeout=60)
+    def _lay(self, dau, cuoi):
+        """Đọc một đoạn. Mạng nghẽn thì đợi rồi thử lại, tối đa 6 lần."""
+        for lan in range(6):
+            try:
+                yeu_cau = urllib.request.Request(self.url, headers={"Range": f"bytes={dau}-{cuoi}"})
+                with urllib.request.urlopen(yeu_cau, timeout=30) as r:
+                    d = r.read()
+                    if len(d) != cuoi - dau + 1:
+                        raise OSError("nhận thiếu dữ liệu")
+                    self.url = r.geturl()
+                    self.do_dai = int(r.headers["Content-Range"].split("/")[1])
+                    return d
+            except (OSError, http.client.HTTPException) as loi:
+                cuoi_cung = loi
+                self.url = self.goc  # link tải có thể đã hết hạn, xin lại link mới
+                time.sleep(2 ** lan)
+        # Không dùng OSError, để lỗi mạng không bị nhầm với ảnh hỏng rồi bị bỏ qua.
+        raise RuntimeError(f"Mạng lỗi 6 lần liên tiếp ({cuoi_cung}). Hãy chạy lại script.")
 
     def readable(self):
         return True
@@ -118,7 +135,7 @@ class FileQuaMang(io.RawIOBase):
         if self.vi_tri >= self.do_dai:
             return 0
         cuoi = min(self.vi_tri + len(b), self.do_dai) - 1
-        d = self._lay(self.url, self.vi_tri, cuoi).read()
+        d = self._lay(self.vi_tri, cuoi)
         b[:len(d)] = d
         self.vi_tri += len(d)
         return len(d)
@@ -150,6 +167,9 @@ def bo_anh_nhan_ban(z, ten):
 def lay_mot_nhan(viec):
     """Lấy ảnh của một thư mục nhãn: bỏ ảnh hỏng, ảnh trùng, dừng khi đủ số lượng."""
     nguon, nhan, ma = viec
+    da_xong = ANH / f"{nguon['ten']}_{nhan.lower().replace(' ', '-')}.json"
+    if da_xong.exists():
+        return json.loads(da_xong.read_text(encoding="utf-8"))
     can = TOI_DA_MOI_MA * 2 if nguon.get("loc_mon_chin") else TOI_DA_MOI_MA
     z = mo_zip(nguon["kaggle"])
     ten = sorted(n for n in z.namelist()
@@ -177,6 +197,7 @@ def lay_mot_nhan(viec):
         ra.append({"image_id": so, "ingredient_ids": ma, "source": nguon["kaggle"],
                    "license": nguon["giay_phep"], "source_file": t, "van_tay": van_tay,
                    "loc": bool(nguon.get("loc_mon_chin"))})
+    da_xong.write_text(json.dumps(ra, ensure_ascii=False), encoding="utf-8")
     print(f"  {nguon['ten']}/{nhan}: {len(ra)} ảnh khác nhau trong {len(ten)}")
     return ra
 
@@ -206,7 +227,7 @@ def main():
     XEM.mkdir(parents=True, exist_ok=True)
 
     print("Đang lấy ảnh từ Kaggle ...")
-    with ThreadPoolExecutor(12) as nhom:
+    with ThreadPoolExecutor(6) as nhom:
         bang = [d for ds in nhom.map(lay_mot_nhan, viec) for d in ds]
 
     can_loc = [d for d in bang if d["loc"]]
@@ -225,10 +246,6 @@ def main():
         cu.append(d["van_tay"])
         dem[ma] += 1
         giu.append(d)
-    dung = {d["image_id"] for d in giu}
-    for f in ANH.glob("*.jpg"):
-        if f.stem not in dung:
-            f.unlink()  # chỉ xoá ảnh do chính script này tải về
 
     OUTPUT.mkdir(exist_ok=True)
     cot = ["image_id", "ingredient_ids", "source", "license", "source_file"]
