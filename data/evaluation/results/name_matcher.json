@@ -1,0 +1,327 @@
+{
+ "hand_typed": {
+  "model": {
+   "names": 178,
+   "accuracy": 0.9438,
+   "with_id_correct": 0.9416,
+   "non_ingredient_rejected": 0.9512,
+   "auto_accept_share": 0.7079,
+   "auto_accept_precision": 0.9683
+  },
+  "rapidfuzz_only": {
+   "accuracy": 0.5337,
+   "with_id_correct": 0.5109
+  },
+  "errors": [
+   [
+    "xà lách thủy canh",
+    "ing_xa_lach",
+    "",
+    0.851
+   ],
+   [
+    "tỏi Lý Sơn",
+    "ing_toi",
+    "ing_boa_ro",
+    0.569
+   ],
+   [
+    "rau ngổ",
+    "ing_rau_om",
+    "ing_ngo_ri",
+    0.992
+   ],
+   [
+    "quất chua",
+    "ing_tac",
+    "ing_sua_chua",
+    0.562
+   ],
+   [
+    "dua xiem got trong",
+    "ing_dua_tuoi",
+    "ing_nuoc_dua_tuoi",
+    0.964
+   ],
+   [
+    "đậu rán sẵn",
+    "ing_dau_hu_chien",
+    "ing_dau_an",
+    0.977
+   ],
+   [
+    "lạc nhân đỏ",
+    "ing_dau_phong",
+    "",
+    0.606
+   ],
+   [
+    "Nam Ngư chai 750ml",
+    "ing_nuoc_mam",
+    "ing_nam_bao_ngu",
+    0.921
+   ],
+   [
+    "dưa lưới",
+    "",
+    "ing_dua_nao",
+    0.494
+   ],
+   [
+    "socola KitKat",
+    "",
+    "ing_chocolate_den",
+    0.472
+   ]
+  ]
+ },
+ "receipt_lines": {
+  "model": {
+   "names": 268,
+   "accuracy": 0.8955,
+   "with_id_correct": 0.8824,
+   "non_ingredient_rejected": 0.9036,
+   "auto_accept_share": 0.3022,
+   "auto_accept_precision": 0.8889
+  },
+  "rapidfuzz_only": {
+   "accuracy": 0.459,
+   "with_id_correct": 0.4412
+  },
+  "errors": [
+   [
+    "Dầu Cái Lân 2L",
+    "ing_dau_an",
+    "ing_dau_ha_lan",
+    0.792
+   ],
+   [
+    "hương dương 0,4kg",
+    "",
+    "ing_dau_an",
+    0.667
+   ],
+   [
+    "Cam Cara ruột đỏ Úc",
+    "ing_cam",
+    "",
+    0.854
+   ],
+   [
+    "Dâu cái lân 1 L",
+    "ing_dau_an",
+    "ing_dau_ha_lan",
+    0.792
+   ],
+   [
+    "bò khô miếng nguyên thanh t N0",
+    "",
+    "ing_mien",
+    0.483
+   ],
+   [
+    "đậu phộng, đậu hà lan pure N0",
+    "",
+    "ing_dau_phong",
+    0.837
+   ],
+   [
+    "bánh cùi dừa",
+    "",
+    "ing_banh_quy",
+    0.602
+   ],
+   [
+    "gà xé cay N0",
+    "",
+    "ing_thit_ga",
+    0.414
+   ],
+   [
+    "Bánh OREO 137g",
+    "ing_banh_quy",
+    "",
+    0.921
+   ],
+   [
+    "Sữa đàn bò dâu VNM 110ml",
+    "",
+    "ing_sua_tuoi",
+    0.525
+   ],
+   [
+    "mì phở gà good gói 68g N0",
+    "ing_mi_goi",
+    "",
+    0.766
+   ],
+   [
+    "CHIN-SU Tương ớt chai eo 2b1 x 6 x 500gr",
+    "ing_tuong_ot",
+    "",
+    0.702
+   ],
+   [
+    "Sữa chua susu VNM",
+    "",
+    "ing_sua_chua",
+    0.608
+   ],
+   [
+    "sữa nước adm chuối hộp 110m N0",
+    "",
+    "ing_sua_tuoi",
+    0.62
+   ],
+   [
+    "Nước táo lên men dâu đổ chai 330ml",
+    "ing_dau_do",
+    "",
+    0.919
+   ],
+   [
+    "muối omai ba thu",
+    "",
+    "ing_muoi",
+    0.455
+   ],
+   [
+    "phở cung đình gói 68g N0",
+    "",
+    "ing_banh_pho",
+    0.405
+   ],
+   [
+    "SC Star 100g",
+    "ing_sua_chua",
+    "",
+    0.781
+   ],
+   [
+    "đậu nành sấy tân việt 350g",
+    "",
+    "ing_dau_an",
+    0.77
+   ],
+   [
+    "Ca Ro phi kg",
+    "",
+    "ing_ca_dieu_hong",
+    0.953
+   ],
+   [
+    "bánh danisa 681g",
+    "ing_banh_quy",
+    "",
+    0.628
+   ],
+   [
+    "Hộp thịt lợn xay HL 170g",
+    "",
+    "ing_thit_heo_xay",
+    0.969
+   ],
+   [
+    "Sữa đàn bò VNM dâu 180ml",
+    "",
+    "ing_sua_tuoi",
+    0.564
+   ],
+   [
+    "Nmam NAMNGU DeNhi pet 900",
+    "ing_nuoc_mam",
+    "",
+    0.674
+   ],
+   [
+    "CẢI BẸ DÚN",
+    "ing_cai_be_xanh",
+    "ing_cai_thia",
+    0.904
+   ],
+   [
+    "TÀU HỦ MỀM OME ICHIBAN 300G ((CB)",
+    "ing_dau_hu_non",
+    "ing_dau_hu",
+    0.636
+   ],
+   [
+    "LÒNG GÀ",
+    "",
+    "ing_trung_ga",
+    0.759
+   ],
+   [
+    "TRỨNG VỊT MUỐI 4T/HỘP",
+    "",
+    "ing_trung_vit_muoi",
+    0.989
+   ]
+  ]
+ },
+ "recipe_product_names": {
+  "model": {
+   "names": 206,
+   "accuracy": 0.9612,
+   "with_id_correct": 0.9638,
+   "non_ingredient_rejected": 0.9559,
+   "auto_accept_share": 0.6117,
+   "auto_accept_precision": 0.9921
+  },
+  "rapidfuzz_only": {
+   "accuracy": 0.4757,
+   "with_id_correct": 0.5435
+  },
+  "errors": [
+   [
+    "me tươi",
+    "ing_me_chua",
+    "ing_hat_me",
+    0.754
+   ],
+   [
+    "ngò thái rối",
+    "ing_ngo_ri",
+    "ing_bap",
+    0.612
+   ],
+   [
+    "Dầu rán o liu Hanoli chai 3L",
+    "ing_dau_olive",
+    "ing_dau_an",
+    0.499
+   ],
+   [
+    "NEPTUNE Hạt nêm 4 trong 1 - heo 380g",
+    "ing_hat_nem",
+    "ing_gao_nep",
+    0.466
+   ],
+   [
+    "Mì Ý Angel Hair Barilla hộp 500g",
+    "ing_mi_y",
+    "",
+    0.601
+   ],
+   [
+    "6 chai sữa trái cây Nutriboost bánh quy kem 297ml",
+    "",
+    "ing_banh_quy",
+    0.456
+   ],
+   [
+    "Bột điều Thành Lộc 20g",
+    "",
+    "ing_hat_dieu",
+    0.578
+   ],
+   [
+    "Socola sữa hạt dẻ Ritter Sport 100g",
+    "",
+    "ing_chocolate_den",
+    0.66
+   ]
+  ]
+ },
+ "ms_per_name": 12.4
+}

@@ -26,7 +26,7 @@ class MaHoa:
         self.torch = torch
         self.may = thiet_bi or "cpu"  # model nhỏ, CPU vẫn chỉ vài mili giây, để dành GPU cho model ảnh
         self.tok = AutoTokenizer.from_pretrained(str(thu_muc))
-        self.model = AutoModel.from_pretrained(str(thu_muc)).to(self.may).eval()
+        self.model = AutoModel.from_pretrained(str(thu_muc), use_kernels=False).to(self.may).eval()
 
     def tinh(self, ten):
         torch = self.torch

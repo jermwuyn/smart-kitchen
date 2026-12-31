@@ -1,0 +1,887 @@
+{
+ "summary": {
+  "backends": {
+   "receipt": [],
+   "photo": [],
+   "name": [
+    "rapidfuzz"
+   ],
+   "substitution": [
+    "table"
+   ]
+  },
+  "name": {
+   "names": 178,
+   "correct": 0.7753,
+   "auto_accepted": 145,
+   "auto_accepted_correct": 0.8897
+  },
+  "substitution": {
+   "scenarios": 320,
+   "invented": 0,
+   "with_suggestion": 78,
+   "known_answer_in_stock": 78,
+   "known_answer_chosen": 78,
+   "seconds_max": 0.0
+  }
+ },
+ "details": {
+  "name": [
+   [
+    "ba rọi heo rút sườn",
+    "ing_thit_ba_chi",
+    "ing_suon_heo",
+    0.837
+   ],
+   [
+    "ba chỉ hun khói",
+    "ing_thit_xong_khoi",
+    "ing_thit_ba_chi",
+    0.829
+   ],
+   [
+    "đỗ cô ve",
+    "ing_dau_que",
+    "ing_dau_do",
+    0.846
+   ],
+   [
+    "rau ngổ",
+    "ing_rau_om",
+    "ing_ngo_ri",
+    1.0
+   ],
+   [
+    "dua xiem got trong",
+    "ing_dua_tuoi",
+    "ing_thom",
+    0.714
+   ],
+   [
+    "Nam Ngư chai 750ml",
+    "ing_nuoc_mam",
+    "ing_nam_bao_ngu",
+    0.911
+   ],
+   [
+    "dấm gạo Ajinomoto",
+    "ing_giam",
+    "ing_bot_ngot",
+    0.877
+   ],
+   [
+    "dầu gội Clear 650g",
+    "",
+    "ing_dau_tay",
+    0.8
+   ],
+   [
+    "kem đánh răng PS",
+    "",
+    "ing_hat_me",
+    0.645
+   ],
+   [
+    "nước rửa chén Sunlight chanh",
+    "",
+    "ing_nuoc_cot_chanh",
+    0.811
+   ],
+   [
+    "bột giặt Omo 3kg",
+    "",
+    "ing_bot_nang",
+    0.76
+   ],
+   [
+    "bàn chải Colgate",
+    "",
+    "ing_banh_mi",
+    0.636
+   ],
+   [
+    "khăn giấy ướt",
+    "",
+    "ing_nuoc_dung_ga",
+    0.667
+   ],
+   [
+    "Bia Tiger lon 330ml",
+    "",
+    "ing_toi",
+    0.625
+   ],
+   [
+    "Coca Cola 1.5L",
+    "",
+    "ing_cha_ca",
+    0.667
+   ],
+   [
+    "nước suối Lavie 500ml",
+    "",
+    "ing_nuoc_cot_me",
+    0.655
+   ],
+   [
+    "trà xanh Không Độ",
+    "",
+    "ing_dau_xanh",
+    0.833
+   ],
+   [
+    "snack khoai tây Lay's",
+    "",
+    "ing_khoai_tay",
+    0.84
+   ],
+   [
+    "kem Merino dâu",
+    "",
+    "ing_dau_tay",
+    0.741
+   ],
+   [
+    "cà phê G7 hòa tan",
+    "",
+    "ing_ca_loc",
+    0.689
+   ],
+   [
+    "thuốc lá Vinataba",
+    "",
+    "ing_dau_an",
+    0.69
+   ],
+   [
+    "phí giao hàng",
+    "",
+    "ing_hanh_phi",
+    0.667
+   ],
+   [
+    "VAT 10%",
+    "",
+    "ing_me_chua",
+    0.867
+   ],
+   [
+    "thẻ quà tặng",
+    "",
+    "ing_mang_chua",
+    0.667
+   ],
+   [
+    "nước cam ép Twister",
+    "",
+    "ing_cam",
+    0.709
+   ],
+   [
+    "trà sữa trân châu",
+    "",
+    "ing_bot_bang",
+    0.651
+   ],
+   [
+    "thức ăn mèo Whiskas",
+    "",
+    "ing_dau_an",
+    0.617
+   ],
+   [
+    "thạch rau câu Long Hải",
+    "",
+    "ing_bot_rau_cau",
+    0.793
+   ],
+   [
+    "nước lau sàn",
+    "",
+    "ing_cu_san",
+    0.92
+   ],
+   [
+    "bánh trung thu Kinh Đô",
+    "",
+    "ing_trung_ga",
+    0.748
+   ],
+   [
+    "xà bông Lifebuoy",
+    "",
+    "ing_bong_he",
+    0.645
+   ],
+   [
+    "dưa lưới",
+    "",
+    "ing_thom",
+    0.818
+   ],
+   [
+    "rong biển khô nấu canh",
+    "",
+    "ing_canh_ga",
+    0.602
+   ],
+   [
+    "bưởi da xanh",
+    "",
+    "ing_da_heo",
+    0.714
+   ],
+   [
+    "nước rửa tay khô",
+    "",
+    "ing_nuoc_cot_me",
+    0.61
+   ],
+   [
+    "socola KitKat",
+    "",
+    "ing_chocolate_den",
+    0.853
+   ],
+   [
+    "bật lửa",
+    "",
+    "ing_cha_lua",
+    0.714
+   ],
+   [
+    "tăm tre",
+    "",
+    "ing_tac",
+    0.667
+   ],
+   [
+    "combo gà rán KFC",
+    "",
+    "ing_thit_ga",
+    0.689
+   ],
+   [
+    "sữa tắm Dove",
+    "",
+    "ing_sua_tuoi",
+    0.622
+   ]
+  ],
+  "substitution": [
+   {
+    "dish": "Đậu Hũ Non Sốt Nấm Hương",
+    "missing": "Đường",
+    "stock": [
+     "Boa rô",
+     "Bột bắp",
+     "Đậu hũ non",
+     "Hạt nêm chay",
+     "Nấm hương",
+     "Nước tương",
+     "Bột mì",
+     "Nước cốt dừa",
+     "Su su",
+     "Ngò gai",
+     "Sữa tươi",
+     "Hành lá",
+     "Gan heo",
+     "Cần tàu",
+     "Dầu mè",
+     "Nấm mèo",
+     "Ngũ vị hương",
+     "Đường phèn",
+     "Bột gạo",
+     "Trứng gà",
+     "Thịt ba chỉ"
+    ],
+    "suggested": "Đường phèn",
+    "ratio": "Dùng lượng bằng nhau, đập nhỏ cho dễ tan.",
+    "flavor": "Vị ngọt thanh hơn."
+   },
+   {
+    "dish": "Pate Gan Heo",
+    "missing": "Hạt nêm",
+    "stock": [
+     "Bánh mì",
+     "Bột ngọt",
+     "Dầu ăn",
+     "Đường",
+     "Gan heo",
+     "Hành tím",
+     "Mỡ heo",
+     "Ngũ vị hương",
+     "Sữa tươi",
+     "Thịt heo xay",
+     "Tiêu",
+     "Tỏi",
+     "Khoai tây",
+     "Cà chua",
+     "Thịt bò",
+     "Su su",
+     "Trứng gà",
+     "Gừng",
+     "Giấm",
+     "Thì là",
+     "Hạt nêm chay",
+     "Tôm",
+     "Rau mầm",
+     "Nấm kim châm",
+     "Bột nghệ",
+     "Sườn non",
+     "Cam"
+    ],
+    "suggested": "Hạt nêm chay",
+    "ratio": "Dùng lượng bằng nhau.",
+    "flavor": "Ngọt vị nấm thay cho vị thịt."
+   },
+   {
+    "dish": "Sốt Chấm Bánh Tráng",
+    "missing": "Hạt nêm",
+    "stock": [
+     "Đường",
+     "Hành lá",
+     "Sa tế",
+     "Tắc",
+     "Trứng cút",
+     "Trứng gà",
+     "Hẹ",
+     "Mắm tôm",
+     "Dầu ăn",
+     "Xúc xích",
+     "Gừng",
+     "Muối",
+     "Phô mai",
+     "Bột canh",
+     "Sả",
+     "Nấm mèo",
+     "Ớt bột",
+     "Khoai môn",
+     "Bột cà ri",
+     "Củ cải trắng"
+    ],
+    "suggested": "Bột canh",
+    "ratio": "Dùng khoảng 2/3 lượng vì bột canh mặn hơn.",
+    "flavor": "Vị mặn rõ hơn, bớt ngọt thịt."
+   },
+   {
+    "dish": "Thịt Heo Nướng Mỡ Hẹ",
+    "missing": "Hành tím",
+    "stock": [
+     "Mỡ heo",
+     "Nước cốt chanh",
+     "Ớt",
+     "Sả",
+     "Tỏi",
+     "Đậu hũ non",
+     "Muối",
+     "Hạt nêm",
+     "Bột mì",
+     "Bí đao",
+     "Dưa cải chua",
+     "Bắp",
+     "Sữa chua"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Lẩu ốc thả",
+    "missing": "Giấm",
+    "stock": [
+     "Bắp chuối",
+     "Bột ngọt",
+     "Bún",
+     "Cà chua",
+     "Dầu ăn",
+     "Đường",
+     "Giò sống",
+     "Gừng",
+     "Hành tím",
+     "Hạt nêm",
+     "Lá chanh",
+     "Muối",
+     "Nấm kim châm",
+     "Nghêu",
+     "Ngò gai",
+     "Nước mắm",
+     "Ớt",
+     "Rau om",
+     "Sả",
+     "Tiêu",
+     "Tỏi",
+     "Tắc",
+     "Đường bột",
+     "Cà rốt",
+     "Hạt nêm chay",
+     "Chuối",
+     "Bắp cải",
+     "Nước tương",
+     "Cua biển",
+     "Ngò rí",
+     "Mướp",
+     "Bột nở",
+     "Dưa leo",
+     "Nước cốt dừa",
+     "Chanh",
+     "Sa tế"
+    ],
+    "suggested": "Chanh",
+    "ratio": "1 thìa canh giấm thay bằng nước cốt 1/2 quả chanh.",
+    "flavor": "Chua tươi và thơm hơn."
+   },
+   {
+    "dish": "Xôi Lá Cẩm",
+    "missing": "Mè",
+    "stock": [
+     "Dừa nạo",
+     "Đường",
+     "Gạo nếp",
+     "Muối",
+     "Nước cốt dừa",
+     "Hành tây",
+     "Nước mắm",
+     "Hành tím",
+     "Tương ớt",
+     "Xà lách",
+     "Ớt",
+     "Trứng gà",
+     "Dầu ăn",
+     "Mực",
+     "Hành lá",
+     "Nước dùng gà",
+     "Tiêu",
+     "Quế",
+     "Hạt nêm"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Chè Bà Cốt",
+    "missing": "Đường nâu",
+    "stock": [
+     "Gạo nếp",
+     "Gừng",
+     "Cá hồi",
+     "Muối",
+     "Chuối",
+     "Đường",
+     "Nấm hương",
+     "Dầu điều",
+     "Dầu olive",
+     "Dầu hào",
+     "Thịt ba chỉ",
+     "Bột nếp",
+     "Đậu bắp",
+     "Bột mì",
+     "Hạt nêm",
+     "Rau mầm"
+    ],
+    "suggested": "Đường",
+    "ratio": "Dùng lượng bằng nhau, thêm 1 thìa cà phê mật ong nếu có.",
+    "flavor": "Ít mùi mật mía, màu nhạt hơn."
+   },
+   {
+    "dish": "Bánh Tẻ",
+    "missing": "Dầu ăn",
+    "stock": [
+     "Gạo",
+     "Hành tím",
+     "Hạt nêm",
+     "Nấm hương",
+     "Nấm mèo",
+     "Thịt heo xay",
+     "Tiêu",
+     "Giấm",
+     "Muối",
+     "Đậu xanh",
+     "Thịt gà",
+     "Lá chuối",
+     "Bột ngọt",
+     "Bột gạo",
+     "Trứng vịt muối",
+     "Dầu điều",
+     "Bột cà ri",
+     "Cần tàu",
+     "Đường phèn",
+     "Mỡ heo",
+     "Nước cốt chanh",
+     "Bún"
+    ],
+    "suggested": "Mỡ heo",
+    "ratio": "Dùng lượng bằng nhau.",
+    "flavor": "Béo và thơm hơn."
+   },
+   {
+    "dish": "Nui Nơ Nấu Thịt Bằm",
+    "missing": "Nấm rơm",
+    "stock": [
+     "Cà rốt",
+     "Hành lá",
+     "Ngò rí",
+     "Thịt heo xay",
+     "Thịt gà",
+     "Gạo",
+     "Thịt nguội",
+     "Nước màu",
+     "Chả lụa",
+     "Mực",
+     "Tôm",
+     "Hoa hồi",
+     "Cơm",
+     "Rau muống",
+     "Bột mì",
+     "Hạt nêm",
+     "Nước tương",
+     "Bột chiên giòn",
+     "Chanh dây"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Cá Trắm Kho Tộ",
+    "missing": "Hành tím",
+    "stock": [
+     "Bột nghệ",
+     "Cá trắm",
+     "Gừng",
+     "Riềng",
+     "Sả",
+     "Thịt ba chỉ",
+     "Mực",
+     "Rau răm",
+     "Khoai lang",
+     "Hạt sen",
+     "Đường thốt nốt",
+     "Tôm khô",
+     "Hoa hồi",
+     "Lá chanh",
+     "Bột bắp",
+     "Sữa tươi",
+     "Cà tím",
+     "Hạt nêm",
+     "Ngò rí",
+     "Bột mì"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Đậu hủ bách hoa xốt thịt cua",
+    "missing": "Hạt nêm",
+    "stock": [
+     "Bột năng",
+     "Bột ngọt",
+     "Cà rốt",
+     "Dầu hào",
+     "Dầu mè",
+     "Đường",
+     "Giò sống",
+     "Hành lá",
+     "Hành tây",
+     "Nấm hương",
+     "Ngò rí",
+     "Thịt cua",
+     "Thịt heo xay",
+     "Tiêu",
+     "Tỏi",
+     "Tiêu xanh",
+     "Tương cà",
+     "Củ sen",
+     "Chuối",
+     "Nước mắm",
+     "Sả",
+     "Sữa tươi",
+     "Giấm",
+     "Muối",
+     "Đậu hũ chiên",
+     "Ớt chuông",
+     "Nước màu",
+     "Thịt gà",
+     "Nước cốt chanh"
+    ],
+    "suggested": "Muối",
+    "ratio": "Dùng 1/2 lượng, thêm chút đường.",
+    "flavor": "Đủ mặn, kém ngọt hậu."
+   },
+   {
+    "dish": "Đùi gà mật ong",
+    "missing": "Mật ong",
+    "stock": [
+     "Bột ngọt",
+     "Cà chua",
+     "Dầu ăn",
+     "Đường",
+     "Giấm",
+     "Gừng",
+     "Hành tím",
+     "Hạt nêm",
+     "Hoa hồi",
+     "Muối",
+     "Ngò rí",
+     "Nước tương",
+     "Ớt",
+     "Xà lách",
+     "Cải thìa",
+     "Bột cacao",
+     "Bơ đậu phộng",
+     "Bột nở",
+     "Tiêu",
+     "Đậu hà lan",
+     "Hành lá",
+     "Húng quế",
+     "Bột nghệ",
+     "Bún",
+     "Nước mắm",
+     "Ớt bột",
+     "Bắp bò",
+     "Bí đỏ"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Mực trứng xào rau răm",
+    "missing": "Tiêu",
+    "stock": [
+     "Bột ngọt",
+     "Dầu ăn",
+     "Đường",
+     "Hành tây",
+     "Hạt nêm",
+     "Nước mắm",
+     "Ớt",
+     "Rau răm",
+     "Tỏi",
+     "Sữa tươi",
+     "Bột gạo",
+     "Sả",
+     "Cà chua",
+     "Hoa hồi",
+     "Nấm mèo",
+     "Đường thốt nốt",
+     "Muối",
+     "Đậu que",
+     "Tương ớt",
+     "Cà rốt",
+     "Dầu mè",
+     "Ngò gai",
+     "Hành tím",
+     "Boa rô"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Bánh Mây Xốt Mứt Đào",
+    "missing": "Đường bột",
+    "stock": [
+     "Bơ lạt",
+     "Bột bắp",
+     "Bột mì",
+     "Đường",
+     "Nước cốt chanh",
+     "Sữa tươi",
+     "Trứng gà",
+     "Hạt nêm",
+     "Tôm khô",
+     "Bí ngòi",
+     "Tiêu",
+     "Cần tàu",
+     "Rau tần ô",
+     "Củ sắn",
+     "Nấm bào ngư",
+     "Nghêu",
+     "Giấm",
+     "Nước dừa tươi",
+     "Gan heo",
+     "Cá basa",
+     "Bột ngọt"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Bánh Gạo Hàn Quốc Làm Từ Bánh Tráng Nhúng Việt Nam",
+    "missing": "Bột ngọt",
+    "stock": [
+     "Bơ lạt",
+     "Đường",
+     "Hạt nêm",
+     "Ớt",
+     "Trứng gà",
+     "Tương cà",
+     "Tương ớt",
+     "Xúc xích",
+     "Hành tây",
+     "Hành tím",
+     "Ngũ vị hương",
+     "Chuối",
+     "Quế",
+     "Tôm khô",
+     "Bánh tráng",
+     "Bột gạo",
+     "Tỏi",
+     "Dầu olive",
+     "Nghệ",
+     "Sả",
+     "Gừng",
+     "Tiêu"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Bánh Hành Chiên",
+    "missing": "Hạt nêm",
+    "stock": [
+     "Bột mì",
+     "Dầu ăn",
+     "Hành lá",
+     "Trứng gà",
+     "Bột cacao",
+     "Miến",
+     "Sườn non",
+     "Đường",
+     "Tiêu",
+     "Trứng vịt",
+     "Giấm",
+     "Đậu hũ",
+     "Tỏi",
+     "Muối",
+     "Vani"
+    ],
+    "suggested": "Muối",
+    "ratio": "Dùng 1/2 lượng, thêm chút đường.",
+    "flavor": "Đủ mặn, kém ngọt hậu."
+   },
+   {
+    "dish": "Ba Chỉ Tôm Thẻ Cơm DừA Rim MặN",
+    "missing": "Tôm",
+    "stock": [
+     "Bột ngọt",
+     "Đường",
+     "Hành tím",
+     "Nước mắm",
+     "Nước màu",
+     "Ớt",
+     "Tiêu",
+     "Tỏi",
+     "Tương ớt",
+     "Nấm kim châm",
+     "Bún",
+     "Bắp cải tím",
+     "Nấm hương",
+     "Hạt nêm chay",
+     "Bột trà xanh",
+     "Hạt nêm",
+     "Muối",
+     "Rau muống",
+     "Dừa nạo",
+     "Bắp chuối",
+     "Ngũ vị hương"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Súp khoai bắp tôm",
+    "missing": "Bơ lạt",
+    "stock": [
+     "Bắp",
+     "Hành tây",
+     "Hạt nêm",
+     "Khoai tây",
+     "Sữa tươi",
+     "Tôm",
+     "Thì là",
+     "Nước mắm",
+     "Sả",
+     "Rau mầm",
+     "Hành lá",
+     "Ức gà",
+     "Tiêu",
+     "Tỏi",
+     "Khoai lang",
+     "Hạt sen",
+     "Men nở",
+     "Trứng gà",
+     "Xúc xích"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Súp óc heo tóc tiên",
+    "missing": "Nước tương",
+    "stock": [
+     "Bột năng",
+     "Bột ngọt",
+     "Cà rốt",
+     "Đường",
+     "Gừng",
+     "Hạt nêm",
+     "Nấm kim châm",
+     "Nước dùng gà",
+     "Tiêu",
+     "Trứng gà",
+     "Mè",
+     "Nước màu",
+     "Nước cốt chanh",
+     "Lươn",
+     "Tỏi",
+     "Xoài",
+     "Thịt bò",
+     "Vani",
+     "Sữa tươi",
+     "Hành lá",
+     "Sả",
+     "Giấm",
+     "Dưa leo"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Óc Heo Hầm Thuốc Bắc",
+    "missing": "Rượu trắng",
+    "stock": [
+     "Đường",
+     "Gừng",
+     "Muối",
+     "Nước dùng",
+     "Bơ lạt",
+     "Cá hồi",
+     "Rượu vang",
+     "Hành lá",
+     "Thịt bò xay",
+     "Ớt bột",
+     "Da heo",
+     "Bột báng",
+     "Nước đường",
+     "Nấm hương",
+     "Hạt nêm",
+     "Hạt nêm chay",
+     "Bột năng",
+     "Nước màu"
+    ],
+    "suggested": "Rượu vang",
+    "ratio": "Dùng lượng bằng nhau.",
+    "flavor": "Chua và thơm trái cây nhẹ."
+   }
+  ]
+ }
+}
