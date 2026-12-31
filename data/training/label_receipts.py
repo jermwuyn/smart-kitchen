@@ -250,6 +250,7 @@ R = [  # (mẫu, trừ, tên chuẩn)
         None,
         None,
     ),
+    (r'len men', None, None),
     (r'gao st|xx heo|hat nem', None, '@'),
     (r'banh (bao|gao|tet|chung|gio|da cua|cuon)|banh trung|banh phong', None, None),
     (r'(c p|cp|mml|vissan|coop)? ?(thit )?ba (roi|chi|r0i)', r'nuong|bo my|xong khoi|ba chi bo', 'Thịt ba chỉ'),
@@ -292,7 +293,8 @@ R = [  # (mẫu, trừ, tên chuẩn)
     (r'^cha ca|^ca (vien|chien)', None, 'Chả cá'),
     (r'^cha bong|ruoc heo|heo cha bong', None, 'Chà bông'),
     (r'kim ?chi', r'mi |snack|bot|star|hop dung|han quoc 100', 'Kim chi'),
-    (r'trung vit (bac|muoi)', None, 'BT'),
+    (r'trung vit muoi', None, 'Trứng vịt muối'),
+    (r'trung vit bac', None, 'BT'),
     (r'trung vit', None, 'Trứng vịt'),
     (r'(trung )?chim cut|trung cut', None, 'Trứng cút'),
     (r'^(bh |\d+ |vat\d+ |s )*(trung|tr) ga|trung ga\b', r'non ', 'Trứng gà'),
@@ -517,6 +519,8 @@ G = re.compile(
     r'vinmart|vincommerce|winmart|wincommerce|vm\+|bach hoa xanh|bachhoaxanh|co\.?op|minimart|\banan\b|nam oanh|lotte ?mart|big ?c\b|go!|aeon|mega mar|emart|satra|family ?mart|circle ?k|gs ?25|7-eleven|ministop|sieu thi|thuc pham|tap hoa|fresh|food store|cua hang tien|b.s ?mart|bs mart|farm|minh loan|mart\b'
 )
 
+# Phiếu trả hàng, không phải mua hàng (soát bằng mắt)
+TRA_HANG = {'mcocr_public_145013chgcz'}
 KHONG_HANG = re.compile(r'khau trang|bao cao|doanh so|giao dich treo')
 
 
@@ -607,6 +611,8 @@ def main():
     ten = {}
     with open(OUTPUT / 'receipt_labels.jsonl', 'w', encoding='utf-8', newline='\n') as f:
         for i, r in enumerate(tot):
+            if r['id'] in TRA_HANG:  # hàng trả lại, không phải hàng đã mua
+                continue
             for x in r['items']:
                 x.pop('ok')
                 ten.setdefault(key(x['name']), x)
@@ -622,8 +628,9 @@ def main():
         w.writerow(['raw_name', 'type', 'ingredient_id'])
         for x in ten.values():
             w.writerow([x['name'], x['type'], x['ingredient_id'] or ''])
+    tot = [r for r in tot if r['id'] not in TRA_HANG]
     h = [x for r in tot for x in r['items']]
-    print('Giữ', len(tot), 'hóa đơn,', len({goc(i) for i in range(len(tot))}), 'nhóm')
+    print('Giữ', len(tot), 'hóa đơn')
     print(
         'Dòng đồ ăn:',
         sum(x['type'] == 'food' for x in h),

@@ -12,9 +12,9 @@
   },
   "name": {
    "names": 178,
-   "correct": 0.9438,
+   "correct": 0.9494,
    "auto_accepted": 126,
-   "auto_accepted_correct": 0.9683
+   "auto_accepted_correct": 0.9762
   },
   "substitution": {
    "scenarios": 320,
@@ -38,12 +38,6 @@
     "ing_toi",
     "ing_boa_ro",
     0.569
-   ],
-   [
-    "rau ngổ",
-    "ing_rau_om",
-    "ing_ngo_ri",
-    0.992
    ],
    [
     "quất chua",

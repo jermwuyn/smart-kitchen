@@ -6,14 +6,46 @@ học từ tập val, nên ngưỡng needsReview 0,75 của SRS dùng được �
 Tên không phải nguyên liệu trong danh sách (dầu gội, bia, kẹo...) trả về mã None.
 """
 import json
+import re
+import unicodedata
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 from rapidfuzz import fuzz, process
 
-from .ingredients import chuan_hoa_ten
+from .ingredients import bo_dau, chuan_hoa_ten, tu_dien
 
 DAI_NHAT = 32
+
+
+def _co_dau(t):
+    """Chữ thường còn dấu, bỏ khối lượng và ký hiệu."""
+    t = re.sub(r"\b\d+([.,]\d+)?\s*(kg|g|gr|ml|l|lít)?\b", " ", unicodedata.normalize("NFC", t).lower())
+    return " ".join(re.sub(r"[^\w ]|\b(kg|gói|hộp|chai|túi|khay)\b", " ", t).split())
+
+
+@lru_cache(1)
+def _bang_tu_dien():
+    co_dau, khong_dau = {}, {}
+    for ma, d in tu_dien().items():
+        for t in [d["nameVi"], *d["synonyms"]]:
+            co_dau[_co_dau(t)] = ma
+            khong_dau.setdefault(bo_dau(_co_dau(t)), set()).add(ma)
+    return co_dau, khong_dau
+
+
+def tra_dung_tu_dien(ten):
+    """Mã của tên có sẵn trong từ điển, hoặc None. Tên gõ không dấu mà ứng với hai mã thì không trả."""
+    co_dau, khong_dau = _bang_tu_dien()
+    k = _co_dau(ten)
+    if k in co_dau:
+        return co_dau[k]
+    if k == bo_dau(k):  # chỉ khi người dùng gõ không dấu
+        ma = khong_dau.get(k, set())
+        if len(ma) == 1:
+            return next(iter(ma))
+    return None
 
 
 class MaHoa:
@@ -93,16 +125,20 @@ class NameMatcher:
         ma, x = self.dac_trung(ten, self.hc["w"])
         z = (x - np.array(self.hc["mean"])) / np.array(self.hc["std"]) @ np.array(self.hc["coef"]) + self.hc["bias"]
         p = 1 / (1 + np.exp(-z))
-        return [{"ingredient_id": m if q >= self.hc["min_accept"] else None,
-                 "confidence": round(float(q if q >= self.hc["min_accept"] else 1 - q), 3)} for m, q in zip(ma, p)]
+        kq = [{"ingredient_id": m if q >= self.hc["min_accept"] else None,
+               "confidence": round(float(q if q >= self.hc["min_accept"] else 1 - q), 3)} for m, q in zip(ma, p)]
+        # Tên trùng hẳn với từ điển thì không cần đoán. So CÓ DẤU trước, vì "rau ngổ" và "rau ngò" bỏ dấu là như nhau.
+        for i, t in enumerate(ten):
+            m = tra_dung_tu_dien(t)
+            if m:
+                kq[i] = {"ingredient_id": m, "confidence": 0.99}
+        return kq
 
 
 class RapidfuzzMatcher:
     """Bản tạm (T33a): so chữ với từ điển, không cần model. Cùng đầu vào, đầu ra với NameMatcher."""
 
     def __init__(self):
-        from .ingredients import tu_dien
-
         self.ten, self.ma = [], []
         for k, d in tu_dien().items():
             for t in [d["nameVi"], *d["synonyms"]]:

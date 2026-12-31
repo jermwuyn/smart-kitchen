@@ -2,11 +2,11 @@
  "hand_typed": {
   "model": {
    "names": 178,
-   "accuracy": 0.9438,
-   "with_id_correct": 0.9416,
+   "accuracy": 0.9494,
+   "with_id_correct": 0.9489,
    "non_ingredient_rejected": 0.9512,
    "auto_accept_share": 0.7079,
-   "auto_accept_precision": 0.9683
+   "auto_accept_precision": 0.9762
   },
   "rapidfuzz_only": {
    "accuracy": 0.5337,
@@ -24,12 +24,6 @@
     "ing_toi",
     "ing_boa_ro",
     0.569
-   ],
-   [
-    "rau ngổ",
-    "ing_rau_om",
-    "ing_ngo_ri",
-    0.992
    ],
    [
     "quất chua",
@@ -77,16 +71,16 @@
  },
  "receipt_lines": {
   "model": {
-   "names": 268,
-   "accuracy": 0.8955,
-   "with_id_correct": 0.8824,
-   "non_ingredient_rejected": 0.9036,
-   "auto_accept_share": 0.3022,
-   "auto_accept_precision": 0.8889
+   "names": 267,
+   "accuracy": 0.9064,
+   "with_id_correct": 0.901,
+   "non_ingredient_rejected": 0.9096,
+   "auto_accept_share": 0.3034,
+   "auto_accept_precision": 0.9012
   },
   "rapidfuzz_only": {
-   "accuracy": 0.459,
-   "with_id_correct": 0.4412
+   "accuracy": 0.4569,
+   "with_id_correct": 0.4356
   },
   "errors": [
    [
@@ -100,12 +94,6 @@
     "",
     "ing_dau_an",
     0.667
-   ],
-   [
-    "Cam Cara ruột đỏ Úc",
-    "ing_cam",
-    "",
-    0.854
    ],
    [
     "Dâu cái lân 1 L",
@@ -172,12 +160,6 @@
     "",
     "ing_sua_tuoi",
     0.62
-   ],
-   [
-    "Nước táo lên men dâu đổ chai 330ml",
-    "ing_dau_do",
-    "",
-    0.919
    ],
    [
     "muối omai ba thu",
@@ -250,12 +232,6 @@
     "",
     "ing_trung_ga",
     0.759
-   ],
-   [
-    "TRỨNG VỊT MUỐI 4T/HỘP",
-    "",
-    "ing_trung_vit_muoi",
-    0.989
    ]
   ]
  },
@@ -323,5 +299,5 @@
    ]
   ]
  },
- "ms_per_name": 12.4
+ "ms_per_name": 22.3
 }

@@ -70,7 +70,6 @@ Bánh mì ruốc KĐ 80g,food,ing_banh_mi
 Simply 5 L/4,food,ing_dau_an
 Tương ớt chinsu 250g,food,ing_tuong_ot
 Bim bim Oishi 20g,food,
-Cam Cara ruột đỏ Úc,food,ing_cam
 Mì omachi tôm 79g,food,ing_mi_goi
 bánh trứng mềm belgi túi 24,food,
 bánh cosy túi 576g,food,ing_banh_quy
@@ -490,7 +489,7 @@ VMHOME Nước rửa chén trà xanh chai 4kg,nonfood,
 OREO Bánh quy kem 1ạnh133g (T24),food,
 Dâu Neptune 1L,food,ing_dau_an
 NRT Lai boy 500ml,nonfood,
-Nước táo lên men dâu đổ chai 330ml,food,ing_dau_do
+Nước táo lên men dâu đổ chai 330ml,food,
 TRUNG THANH Sa tế tôm 1ọ 100ml,food,ing_sa_te
 Bơ thực vật Tường An hộp 80g,food,
 Sữa túi fino đường VNM,food,ing_sua_tuoi
@@ -857,6 +856,7 @@ bột giặt aba 3kg,nonfood,
 Xúc xích Everyday h long,food,ing_xuc_xich
 sữa ba vì 180ml,food,ing_sua_tuoi
 SCU lên men không béo Betagen chai 300ml,food,
+Cam Cara ruột đỏ Úc,food,ing_cam
 Tinh bột nghệ vàng nguyên chất 50g_TD,food,ing_bot_nghe
 lăn gervenne 25ml N0,nonfood,
 bánh mì nho dừa N0,food,ing_banh_mi
@@ -1400,7 +1400,7 @@ XÚC XÍCH PHOMAI SHINSHU GÓI 200G (AL),food,ing_xuc_xich
 CỐT LẾT HEO NHẬP KHẨU,food,ing_suon_heo
 Sandwich sua 190g-BM990,food,ing_banh_mi
 LÒNG GÀ,food,
-TRỨNG VỊT MUỐI 4T/HỘP,food,
+TRỨNG VỊT MUỐI 4T/HỘP,food,ing_trung_vit_muoi
 KẸO ZEPPIN MATCHA SỮA GÓI 120G,food,
 NƯỚC NGỌT MIRINDA SODA KEM CHAI 1.5L,food,
 Banh pho Coop Select 500g,food,ing_banh_pho

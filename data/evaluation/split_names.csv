@@ -2921,7 +2921,6 @@ Nước C2 trà xanh 360ml,,receipt,val
 Bánh mì ruốc KĐ 80g,ing_banh_mi,receipt,train
 Simply 5 L/4,ing_dau_an,receipt,train
 Tương ớt chinsu 250g,ing_tuong_ot,receipt,test
-Cam Cara ruột đỏ Úc,ing_cam,receipt,test
 Mì omachi tôm 79g,ing_mi_goi,receipt,train
 bánh trứng mềm belgi túi 24,,receipt,train
 bánh cosy túi 576g,ing_banh_quy,receipt,train
@@ -3332,7 +3331,7 @@ VMHOME Nước rửa chén trà xanh chai 4kg,,receipt,test
 OREO Bánh quy kem 1ạnh133g (T24),,receipt,train
 Dâu Neptune 1L,ing_dau_an,receipt,train
 NRT Lai boy 500ml,,receipt,train
-Nước táo lên men dâu đổ chai 330ml,ing_dau_do,receipt,test
+Nước táo lên men dâu đổ chai 330ml,,receipt,test
 TRUNG THANH Sa tế tôm 1ọ 100ml,ing_sa_te,receipt,train
 Bơ thực vật Tường An hộp 80g,,receipt,train
 Sữa túi fino đường VNM,ing_sua_tuoi,receipt,train
@@ -3693,6 +3692,7 @@ bột giặt aba 3kg,,receipt,train
 Xúc xích Everyday h long,ing_xuc_xich,receipt,train
 sữa ba vì 180ml,ing_sua_tuoi,receipt,train
 SCU lên men không béo Betagen chai 300ml,,receipt,train
+Cam Cara ruột đỏ Úc,ing_cam,receipt,train
 Tinh bột nghệ vàng nguyên chất 50g_TD,ing_bot_nghe,receipt,train
 lăn gervenne 25ml N0,,receipt,train
 bánh mì nho dừa N0,ing_banh_mi,receipt,train
@@ -4217,7 +4217,7 @@ XÚC XÍCH PHOMAI SHINSHU GÓI 200G (AL),ing_xuc_xich,receipt,train
 CỐT LẾT HEO NHẬP KHẨU,ing_suon_heo,receipt,train
 Sandwich sua 190g-BM990,ing_banh_mi,receipt,train
 LÒNG GÀ,,receipt,test
-TRỨNG VỊT MUỐI 4T/HỘP,,receipt,test
+TRỨNG VỊT MUỐI 4T/HỘP,ing_trung_vit_muoi,receipt,test
 KẸO ZEPPIN MATCHA SỮA GÓI 120G,,receipt,test
 NƯỚC NGỌT MIRINDA SODA KEM CHAI 1.5L,,receipt,test
 Banh pho Coop Select 500g,ing_banh_pho,receipt,train
