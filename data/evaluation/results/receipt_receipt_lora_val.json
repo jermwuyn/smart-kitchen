@@ -1,0 +1,2014 @@
+{
+ "summary": {
+  "task": "receipt",
+  "lora": "models/receipt_lora",
+  "split": "val",
+  "images": 59,
+  "latency_median_s": 3.25,
+  "latency_max_s": 5.34,
+  "food_lines": 115,
+  "name_recall": 0.8783,
+  "line_accuracy": 0.8696,
+  "extra_lines": 8,
+  "precision": 0.9266,
+  "non_food_taken": 3,
+  "empty_receipts": 13,
+  "empty_correct": 12
+ },
+ "details": [
+  {
+   "image": "mcocr_public_145013aqeha",
+   "items": [
+    {
+     "name": "Sữa TTT TH True Milk có đường hộp 1L",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_sua_tuoi"
+    },
+    {
+     "name": "SNICKERS Kẹo Socola 35g (T216)",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Sữa TTT TH True Milk có đường hộp 1L",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.9724743825008986
+    },
+    {
+     "name": "SNICKERS Kẹo Socola 35g (T216)",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.914405514322705
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145013cqpwh",
+   "items": [
+    {
+     "name": "Kẹo dynamaite chew trái cây",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Kẹo dynamait chew trái cây",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.5695703009295086
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145013cuztb",
+   "items": [
+    {
+     "name": "Tương ớt chinsu 250g",
+     "quantity": 1,
+     "unit": "chai",
+     "type": "food",
+     "ingredient_id": "ing_tuong_ot"
+    },
+    {
+     "name": "Bột mì meizan 1kg",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": "ing_bot_mi"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Tương ớt chinsu 250g",
+     "quantity": 1.0,
+     "unit": "chai",
+     "p": 0.976049259857248
+    },
+    {
+     "name": "Bột mì meizan 1kg",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.9596002943054004
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145013qmuqc",
+   "items": [
+    {
+     "name": "Fuzetea passion 450 ml",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Fuzetea + Trà chanh với sả 450ml T24",
+     "quantity": 3,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Fuzetea peach 450 ml",
+     "quantity": 2,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Fuzetea passion 450 ml",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.8784932857500085
+    },
+    {
+     "name": "Fuzetea + Trà chanh với sả 450ml T24",
+     "quantity": 3.0,
+     "unit": null,
+     "p": 0.23341281199053499
+    },
+    {
+     "name": "Fuzetea peach 450 ml",
+     "quantity": 2.0,
+     "unit": null,
+     "p": 0.9873295591434548
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145013qujjw",
+   "items": [
+    {
+     "name": "pate gan hảo vị vissan N0",
+     "quantity": 1,
+     "unit": "hộp",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Bia Hà Nội lon 330ml",
+     "quantity": 2,
+     "unit": "lon",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Nước tăng lực number 1 350m",
+     "quantity": 1,
+     "unit": "chai",
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "pate gan hảo vị vissan N0",
+     "quantity": 1.0,
+     "unit": "hộp",
+     "p": 0.5126444158170024
+    },
+    {
+     "name": "Bia Hà Nội lon 330ml",
+     "quantity": 2.0,
+     "unit": "lon",
+     "p": 0.9735210209094511
+    },
+    {
+     "name": "Nước tăng lực number 1 350m",
+     "quantity": 1.0,
+     "unit": "chai",
+     "p": 0.929925559894378
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145013zykbw",
+   "items": [
+    {
+     "name": "Custas kem trúng 12P",
+     "quantity": 3,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Custas kem trứng 12P",
+     "quantity": 3.0,
+     "unit": null,
+     "p": 0.8820135502807438
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014aclha",
+   "items": [
+    {
+     "name": "Sữa đàn bò ít đường VNM 180",
+     "quantity": 8,
+     "unit": "hộp",
+     "type": "food",
+     "ingredient_id": "ing_sua_tuoi"
+    },
+    {
+     "name": "Sữa chua Mộc Châu 100g",
+     "quantity": 2,
+     "unit": "hộp",
+     "type": "food",
+     "ingredient_id": "ing_sua_chua"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Sữa đàn bò ít đường VNM 180",
+     "quantity": 8.0,
+     "unit": "hộp",
+     "p": 0.818143755272213
+    },
+    {
+     "name": "Sữa chua Mộc Châu 100g",
+     "quantity": 2.0,
+     "unit": "hộp",
+     "p": 0.9461565117467965
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014apodg",
+   "items": [
+    {
+     "name": "CP_xương đuôi 500g",
+     "quantity": 4,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_xuong_heo"
+    }
+   ],
+   "pred": [
+    {
+     "name": "CP_xường đuôi 500g",
+     "quantity": 4.0,
+     "unit": null,
+     "p": 0.8948609550692105
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014ectxq",
+   "items": [
+    {
+     "name": "Nước táo lên men dâu đổ chai 330ml",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "TRUNG THANH Sa tế tôm 1ọ 100ml",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_sa_te"
+    },
+    {
+     "name": "Bơ thực vật Tường An hộp 80g",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Nước táo lên men dâu đỏ chai 330ml",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.7029307553477895
+    },
+    {
+     "name": "TRUNG THÀNH sa tế tôm 1q 100ml",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.16278563577073799
+    },
+    {
+     "name": "Bơ thực vật Tường An hộp 80g",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.5383624852801279
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014edwpt",
+   "items": [
+    {
+     "name": "KDR Closup bạc hà 180g",
+     "quantity": 1,
+     "unit": "hộp",
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "SRM E100 bò 80ml",
+     "quantity": 1,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "dg sunsilk 1.4kg",
+     "quantity": 1,
+     "unit": "chai",
+     "type": "nonfood",
+     "ingredient_id": null
+    }
+   ],
+   "pred": []
+  },
+  {
+   "image": "mcocr_public_145014ekshr",
+   "items": [
+    {
+     "name": "Nước giải khát h.chanh Sprite chai 1.5L",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "NƯỚC GIẢI KHÁT h.chanh Sprite chai 1.5L",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.30334162732503395
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014fdjhi",
+   "items": [
+    {
+     "name": "Lê đỗ Nam phi",
+     "quantity": 0.798,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Táo Fuji Nam Phi Ổ",
+     "quantity": 0.832,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_tao"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Lê đỗ Nam phi",
+     "quantity": 0.798,
+     "unit": "kg",
+     "p": 0.27456599737776444
+    },
+    {
+     "name": "Táo Fuji Nam Phi ổ",
+     "quantity": 0.832,
+     "unit": "kg",
+     "p": 0.37009616011490387
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014fxqlw",
+   "items": [
+    {
+     "name": "Chả giò rế con tôm Vissan gói 300g",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Lẩu h.sản thập cẩm Việt Nam SG Food 500g",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Trứng chim cút H30 quả",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_trung_cut"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Chả giò rế con tôm Vissan gói 300g",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.253972457536325
+    },
+    {
+     "name": "Lẩu h.sản thập cẩm Việt Nam SG Food 500g",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.07417222790763964
+    },
+    {
+     "name": "Trứng chim cút H30 quả",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.11262720856992024
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014huwgv",
+   "items": [
+    {
+     "name": "Sữa đàn bò VNM đường 180ml",
+     "quantity": 8,
+     "unit": "hộp",
+     "type": "food",
+     "ingredient_id": "ing_sua_tuoi"
+    },
+    {
+     "name": "bánh nabati gói nhỏ",
+     "quantity": 2,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Bánh gạo one one mặn tôm ,B",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "bánh que oishi akiko160g NO",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Sữa đàn bò VNM đường 180ml",
+     "quantity": 8.0,
+     "unit": "hộp",
+     "p": 0.9661370813025629
+    },
+    {
+     "name": "bánh nabati gói nhỏ",
+     "quantity": 2.0,
+     "unit": "gói",
+     "p": 0.9474034520898229
+    },
+    {
+     "name": "Bánh gạo one one mặn tôm ,B",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.7828889677686043
+    },
+    {
+     "name": "bánh que oishi akiko160g N0",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.9561912459679015
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014lrken",
+   "items": [
+    {
+     "name": "Đùi tỏi gà nhập khẩu ĐL (Mã 21)",
+     "quantity": 1.23,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_dui_ga"
+    },
+    {
+     "name": "Chân gà nhập khẩu ĐL (Mã 68)",
+     "quantity": 1.07,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_chan_ga"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Đùi tỏi nhập khẩu ĐL (Mã 21)",
+     "quantity": 1.25,
+     "unit": "kg",
+     "p": 0.16080753286215146
+    },
+    {
+     "name": "Chân gà nhập khẩu ĐL (Mã 38)",
+     "quantity": 1.07,
+     "unit": "kg",
+     "p": 0.9555785556155357
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014nasdz",
+   "items": [
+    {
+     "name": "Đường trắng 1kg",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": "ing_duong"
+    },
+    {
+     "name": "Tương ớt chinsu 250g",
+     "quantity": 1,
+     "unit": "chai",
+     "type": "food",
+     "ingredient_id": "ing_tuong_ot"
+    },
+    {
+     "name": "Mắm nam ngư 500ml",
+     "quantity": 1,
+     "unit": "chai",
+     "type": "food",
+     "ingredient_id": "ing_nuoc_mam"
+    },
+    {
+     "name": "Dầu meizan 2l",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_dau_an"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Đường trắng 1kg",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.9792446220514549
+    },
+    {
+     "name": "Tương ớt chinsu 250g",
+     "quantity": 1.0,
+     "unit": "chai",
+     "p": 0.9764005419944719
+    },
+    {
+     "name": "Mắm nam ngư 500ml",
+     "quantity": 1.0,
+     "unit": "chai",
+     "p": 0.9431656822324634
+    },
+    {
+     "name": "Dầu meizan 2l",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.7512115955614432
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014nwfmm",
+   "items": [
+    {
+     "name": "gvs posy 6 cuộn",
+     "quantity": 1,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "Khăn mặt valisa vk305NT",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "hạt điều kim thanh gói 500g",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": "ing_hat_dieu"
+    },
+    {
+     "name": "Bánh trứng Custard Thái 204",
+     "quantity": 1,
+     "unit": "hộp",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "bánh mì nhokă",
+     "quantity": 3,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_banh_mi"
+    }
+   ],
+   "pred": [
+    {
+     "name": "hạt điều kim thanh gói 500g",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.9053228279021821
+    },
+    {
+     "name": "Bánh trứng Custard Thái 204",
+     "quantity": 1.0,
+     "unit": "hộp",
+     "p": 0.9438524203217604
+    },
+    {
+     "name": "bánh mì nhoké",
+     "quantity": 3.0,
+     "unit": null,
+     "p": 0.48435106098085146
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014oaduc",
+   "items": [
+    {
+     "name": "Mì hảo hảo 75g",
+     "quantity": 30,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": "ing_mi_goi"
+    },
+    {
+     "name": "Sữa đặc ông thọ đỏ, xanh VN",
+     "quantity": 2,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_sua_dac"
+    },
+    {
+     "name": "Thuốc lá Thăng Long mềm",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "nonfood",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Mì hảo hảo 75g",
+     "quantity": 30.0,
+     "unit": "gói",
+     "p": 0.6096141707268459
+    },
+    {
+     "name": "Sữa đặc ông thọ đỏ, xanh VN",
+     "quantity": 2.0,
+     "unit": "hộp",
+     "p": 0.9139747911919325
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014pmcli",
+   "items": [
+    {
+     "name": "bánh mì sandwich bảo ngọc 2 N0",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_banh_mi"
+    }
+   ],
+   "pred": [
+    {
+     "name": "sữa anlene nước hộp 4 N0",
+     "quantity": 1.0,
+     "unit": "hộp",
+     "p": 0.7807585605348887
+    },
+    {
+     "name": "Sữa túi fino dâu VNM 200ml",
+     "quantity": 6.0,
+     "unit": null,
+     "p": 0.7070296339060644
+    },
+    {
+     "name": "bánh mì sandwich bảo ngọc 2 N0",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.7902669457788487
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014qbucx",
+   "items": [
+    {
+     "name": "Tương ớt chinsu 250g",
+     "quantity": 1,
+     "unit": "chai",
+     "type": "food",
+     "ingredient_id": "ing_tuong_ot"
+    },
+    {
+     "name": "Mì chính ajinomoto 1kg",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": "ing_bot_ngot"
+    },
+    {
+     "name": "Kẹo chew gói nhỏ các loại 1",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Tương ớt chinsu 250g",
+     "quantity": 1.0,
+     "unit": "chai",
+     "p": 0.9705999038412163
+    },
+    {
+     "name": "Mì chính ajinomoto 1kg",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.7419365099619367
+    },
+    {
+     "name": "Kẹo chew gói nhỏ các loại 1",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.9346244427869699
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014rrbnn",
+   "items": [
+    {
+     "name": "Nước giải khát coca cola chai 1.5L",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Xúc xích Vealz CP gói 500g (8cái)",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_xuc_xich"
+    },
+    {
+     "name": "MML_Nac thăn heo (S)",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_thit_heo"
+    },
+    {
+     "name": "Cà rốt",
+     "quantity": 0.244,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_ca_rot"
+    },
+    {
+     "name": "Xà 1ách 1olo xanh L1 Vineco",
+     "quantity": 0.43,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_xa_lach"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Nước giải khát coca cola chai 1.5L",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.629589519019142
+    },
+    {
+     "name": "Xúc xích Vealz CP gói 500g (bêcái)",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.0009743639681691782
+    },
+    {
+     "name": "Giò lụa HNF 300g",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.8266958213247206
+    },
+    {
+     "name": "Cà rốt",
+     "quantity": 0.244,
+     "unit": "kg",
+     "p": 0.26574473735413684
+    },
+    {
+     "name": "Xà lách 1olo xanh L1 Vineco",
+     "quantity": 0.43,
+     "unit": "kg",
+     "p": 0.13206400194438334
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014rrfit",
+   "items": [
+    {
+     "name": "hạt nấm knor nấm hương gói N0",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": "ing_hat_nem_chay"
+    },
+    {
+     "name": "Mì chính ajnomoto 454g",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": "ing_bot_ngot"
+    }
+   ],
+   "pred": [
+    {
+     "name": "hạt nêm knor nấm hương gói N0",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.41317071563216906
+    },
+    {
+     "name": "Mì chính ajnomoto 454g",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.9822524161733976
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014smasw",
+   "items": [
+    {
+     "name": "Dui toi ga nhap khau DL (Ma 21)",
+     "quantity": 1.23,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_dui_ga"
+    },
+    {
+     "name": "Chân gà nhập khẩu DL (Mã 68)",
+     "quantity": 1.07,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_chan_ga"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Đùi tỏi gà nhập khẩu ĐL (Mã 21)",
+     "quantity": 1.23,
+     "unit": "kg",
+     "p": 0.06852670239114765
+    },
+    {
+     "name": "Chân gà nhập khẩu ĐL (Mã 38)",
+     "quantity": 1.07,
+     "unit": "kg",
+     "p": 0.964921112858895
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014ssrmo",
+   "items": [
+    {
+     "name": "SRM Biore sáng m~n 50g",
+     "quantity": 1,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "Dầu Meizan 1L",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_dau_an"
+    },
+    {
+     "name": "gvs posy 6 cuộn",
+     "quantity": 1,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Dầu Meizan 1L",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.44791906131890585
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014uagtj",
+   "items": [
+    {
+     "name": "Coca nước ngọt plus 320/330ml T24",
+     "quantity": 5,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "COCA NƯỚC NGỌT PLUS 320/330ml T24",
+     "quantity": 5.0,
+     "unit": null,
+     "p": 0.5413070768878829
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014vizbq",
+   "items": [
+    {
+     "name": "Tinh bột nghệ vàng nguyên chất 50g_TD",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": "ing_bot_nghe"
+    }
+   ],
+   "pred": []
+  },
+  {
+   "image": "mcocr_public_145014vkdhy",
+   "items": [
+    {
+     "name": "bánh mì hoa cúc N0",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_banh_mi"
+    },
+    {
+     "name": "bánh mì nho dừa N0",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_banh_mi"
+    },
+    {
+     "name": "GVS watersilk 3 lớp",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "comfort trắng túi 1,6L",
+     "quantity": 1,
+     "unit": "túi",
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "Thạch sữa chua vf, odeli 1k",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Bim Marinboy các màu 30g",
+     "quantity": 1,
+     "unit": "hộp",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "khoai tây ống slide 160g",
+     "quantity": 1,
+     "unit": "hộp",
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "bánh mì hoa cúc N0",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.8926268420622896
+    },
+    {
+     "name": "bánh mì nho dừa N0",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.21018666860277768
+    },
+    {
+     "name": "Thạch sữa chua vf, odeli 1k",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.19631260852272203
+    },
+    {
+     "name": "Bim Marinboy các màu 30g",
+     "quantity": 1.0,
+     "unit": "hộp",
+     "p": 0.5349053827945509
+    },
+    {
+     "name": "khoai tây ống slide 160g",
+     "quantity": 1.0,
+     "unit": "hộp",
+     "p": 0.5136806211437643
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014wgexm",
+   "items": [
+    {
+     "name": "Bỉm dán Huggies L42",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "nonfood",
+     "ingredient_id": null
+    }
+   ],
+   "pred": []
+  },
+  {
+   "image": "mcocr_public_145014wrzex",
+   "items": [
+    {
+     "name": "SDN Fami gói 200ml",
+     "quantity": 10,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "SDN Fami gói 200ml",
+     "quantity": 10.0,
+     "unit": null,
+     "p": 0.9941077501675933
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014ycgki",
+   "items": [
+    {
+     "name": "ALPENLIEBE Kẹo Hướng Dâu Kem 120g",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "ALPENLIEBE Kẹo Hương Dâu Kem 120g",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.517822629696881
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014yjivr",
+   "items": [
+    {
+     "name": "Đùi tỏi gà nhập khẩu ĐL (Mã 21)",
+     "quantity": 1.23,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_dui_ga"
+    },
+    {
+     "name": "Chân gà nhập khẩu ĐL (Mã 68)",
+     "quantity": 1.07,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_chan_ga"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Đùi tỏi gà nhập khẩu DL (Mã 21)",
+     "quantity": 1.23,
+     "unit": "kg",
+     "p": 0.2925631279839354
+    },
+    {
+     "name": "Chân gà nhập khẩu DL (Mã 38)",
+     "quantity": 1.07,
+     "unit": "kg",
+     "p": 0.8483013392313611
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014yngbg",
+   "items": [
+    {
+     "name": "Masan Heo Cao Bồi Thịt Viên 3 phút T30",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Masan Heo Cao Bồi Thịt Viên 3 phút T30",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.3255626887190344
+    }
+   ]
+  },
+  {
+   "image": "mcocr_val_145114clhnm",
+   "items": [
+    {
+     "name": "Mì chính AJinomoto 1kg",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_bot_ngot"
+    },
+    {
+     "name": "Giấy ướt BaBy 80m",
+     "quantity": 1,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "Bánh gạo ngọt One.one 150g",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "Mì chính AJinomoto 1kg",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.8738834634524332
+    },
+    {
+     "name": "Bánh gạo ngọt One.one 150g",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.9069231688542368
+    }
+   ]
+  },
+  {
+   "image": "mcocr_val_145115azksw",
+   "items": [
+    {
+     "name": "bánh mì hoa cúc N0",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_banh_mi"
+    },
+    {
+     "name": "bánh mì nho dừa NO",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_banh_mi"
+    },
+    {
+     "name": "GVS watersilk 3 lớp",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "comfort trắng túi 1,6L",
+     "quantity": 1,
+     "unit": "túi",
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "Thạch sữa chua vf, odeli 1k",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "Bim Marinboy các màu 30g",
+     "quantity": 1,
+     "unit": "hộp",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "khoai tây ống slide 160g",
+     "quantity": 1,
+     "unit": "hộp",
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "bánh mì hoa cúc N0",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.8961706125225578
+    },
+    {
+     "name": "bánh mì nho dừa N0",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.5557528940839546
+    },
+    {
+     "name": "Thạch sữa chua vf, odeli 1k",
+     "quantity": 1.0,
+     "unit": "gói",
+     "p": 0.5388615008866193
+    },
+    {
+     "name": "Bim Marinboy các màu 30g",
+     "quantity": 1.0,
+     "unit": "hộp",
+     "p": 0.8918918041506699
+    },
+    {
+     "name": "khoai tây ống slide 160g",
+     "quantity": 1.0,
+     "unit": "hộp",
+     "p": 0.6924101823715842
+    }
+   ]
+  },
+  {
+   "image": "mcocr_val_145115cvslb",
+   "items": [
+    {
+     "name": "SC-GIA 0.422 *",
+     "quantity": 0.422,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "LT_NAM 1 *",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "DAU PHU 1 *",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_dau_hu"
+    },
+    {
+     "name": "DAU THA 1 *",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "CA ROT 0.31 *",
+     "quantity": 0.31,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_ca_rot"
+    },
+    {
+     "name": "FUNPOP 1 *",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "NUOC GA 1 *",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": []
+  },
+  {
+   "image": "mcocr_val_145115majhy",
+   "items": [
+    {
+     "name": "bvs diana sensi cool fresh N0",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "bvs diana đêm",
+     "quantity": 1,
+     "unit": "gói",
+     "type": "nonfood",
+     "ingredient_id": null
+    }
+   ],
+   "pred": []
+  },
+  {
+   "image": "mcocr_val_145115yecqs",
+   "items": [
+    {
+     "name": "CP_Thịt ba rọi có da 300g",
+     "quantity": 3,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_thit_ba_chi"
+    },
+    {
+     "name": "COLGATE Kem đánh răng tinh dầu chanh 180g",
+     "quantity": 1,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "SUNRISE Ngũ Cốc Yến mạch 500gx24",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "CP_Thịt ba rọi có da 300g",
+     "quantity": 3.0,
+     "unit": null,
+     "p": 0.9361336666130556
+    },
+    {
+     "name": "COLGATE Kem đánh răng tinh dầu chanh 180g",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.28913023450744285
+    },
+    {
+     "name": "SUNRISE Ngũ cốc Yến mạch 500gx24",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.5910837791854704
+    }
+   ]
+  },
+  {
+   "image": "001611",
+   "items": [
+    {
+     "name": "PHO TRON CUNG DINH KOOL BO XOT VAT: 10",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "MÍ HAO HAO SA TE HANH TIM 75G*",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_mi_goi"
+    },
+    {
+     "name": "MI AL TOM GA 65G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_mi_goi"
+    },
+    {
+     "name": "MI AL BU BIT TET 65G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_mi_goi"
+    },
+    {
+     "name": "SDCD ONG THO CHU XANH 380G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_sua_dac"
+    },
+    {
+     "name": "M. GAU DO TOM VA GA SOI PHO 63",
+     "quantity": 2,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "MÌ HAO HAO XAO KHO TOM THANH 75",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.04308014131272071
+    },
+    {
+     "name": "MÌ HAO HAO SUON HEO TOI PHI GO",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.7911482826073227
+    },
+    {
+     "name": "MÌ AL TOM GA 65G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.7397840040776678
+    },
+    {
+     "name": "MÌ AL BU BIT TET 65G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.7322398135729229
+    },
+    {
+     "name": "SDCD ONG THO CHU XANH 380G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.3000771029449844
+    },
+    {
+     "name": "MÌ GAU DO TOM VA SOI PHO 63",
+     "quantity": 2.0,
+     "unit": null,
+     "p": 0.29602234648563047
+    }
+   ]
+  },
+  {
+   "image": "002036",
+   "items": [
+    {
+     "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_duong"
+    },
+    {
+     "name": "ỨC GÀ CÓ XƯƠNG",
+     "quantity": 0.266,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_uc_ga"
+    }
+   ],
+   "pred": [
+    {
+     "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.5535654064091913
+    },
+    {
+     "name": "ỨC GÀ CÓ XƯƠNG",
+     "quantity": 0.266,
+     "unit": "kg",
+     "p": 0.4406991589993696
+    }
+   ]
+  },
+  {
+   "image": "000008",
+   "items": [
+    {
+     "name": "LĂN XMEN ACTIVE 50ML",
+     "quantity": 1,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "LẦN XMEN ACTIVE 50ML",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.35717699363523897
+    }
+   ]
+  },
+  {
+   "image": "000349",
+   "items": [
+    {
+     "name": "PATE GAN LE GOURMET GÓI 200G (AL)",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "PATE GAN LE GOURMET GÓI 200G (AL)",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.6480056765153863
+    }
+   ]
+  },
+  {
+   "image": "000519",
+   "items": [
+    {
+     "name": "ĐƯỜNG KINH TRÀNG TOÀN PHÁT QUE 20G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_duong"
+    },
+    {
+     "name": "ĐÙI GÀ GỐC TƯ",
+     "quantity": 0.752,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_dui_ga"
+    },
+    {
+     "name": "CHAN GA",
+     "quantity": 0.522,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_chan_ga"
+    },
+    {
+     "name": "CÁ BA SA FILLET",
+     "quantity": 0.512,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_ca_basa"
+    },
+    {
+     "name": "Ứ C GÀ CÓ XƯƠNG",
+     "quantity": 0.576,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_uc_ga"
+    }
+   ],
+   "pred": [
+    {
+     "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.11211088302954544
+    },
+    {
+     "name": "ĐÙI GÀ GÓC TU",
+     "quantity": 0.752,
+     "unit": "kg",
+     "p": 0.29152609074432506
+    },
+    {
+     "name": "CHÂN GÀ",
+     "quantity": 0.522,
+     "unit": "kg",
+     "p": 0.6513813211752939
+    },
+    {
+     "name": "CÁ BA SA FILLET",
+     "quantity": 0.512,
+     "unit": "kg",
+     "p": 0.550554690718137
+    },
+    {
+     "name": "ÚC GÀ CÓ XƯƠNG",
+     "quantity": 0.576,
+     "unit": "kg",
+     "p": 0.5158224281276627
+    }
+   ]
+  },
+  {
+   "image": "000609",
+   "items": [
+    {
+     "name": "1 2 Bún Tươi Ba Khánh",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_bun"
+    },
+    {
+     "name": "2 72.Chả cá hấp",
+     "quantity": 2,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": []
+  },
+  {
+   "image": "000932",
+   "items": [
+    {
+     "name": "T2.SANDWICH NGUYÊ",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_banh_mi"
+    },
+    {
+     "name": "T2. Aquafina 355ml",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "T2.SANDWICH NGUYÊN",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.3846701811221736
+    },
+    {
+     "name": "T2.Aquafina 355ml",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.8378382328387068
+    }
+   ]
+  },
+  {
+   "image": "001118",
+   "items": [
+    {
+     "name": "Vissan - Thịt heo xay - (kg)",
+     "quantity": 0.205,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_thit_heo_xay"
+    },
+    {
+     "name": "Nước mắm Phan Thiết Barona 500ml - (chai)",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_nuoc_mam"
+    }
+   ],
+   "pred": [
+    {
+     "name": "Vissan - Thịt heo xay - (kg)",
+     "quantity": 0.205,
+     "unit": "kg",
+     "p": 0.5960047652640195
+    },
+    {
+     "name": "Nước mắm Phan Thiết Barona 500ml - (chai)",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.6725321475125102
+    }
+   ]
+  },
+  {
+   "image": "001189",
+   "items": [
+    {
+     "name": "MÌ MILIKET GIẤY SA TẾ CAO CẤP 75GR",
+     "quantity": 10,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_mi_goi"
+    },
+    {
+     "name": "SỐT AJI MAYO NGỌT DỊU 130G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_sot_mayonnaise"
+    },
+    {
+     "name": "MUỐI CHANH ỚT XANH DASAVI 260G*24",
+     "quantity": 2,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "BVS DIANA SENSI SIÊU MỎNG CÁNH 08 (DAY)",
+     "quantity": 3,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    },
+    {
+     "name": "BVS DIANA KHÁNG KHUẨN SIÊU THẤM 20",
+     "quantity": 2,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "MÌ MILIKET GIẤY SA TẾ CAO CẤP 75GR",
+     "quantity": 10.0,
+     "unit": null,
+     "p": 0.6160862219934589
+    },
+    {
+     "name": "SỐT AJI MAYO NGỌT DIU 130G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.2316019902762034
+    },
+    {
+     "name": "MUỐI CHANH ỚT XANH DASAVI 260G*24",
+     "quantity": 2.0,
+     "unit": null,
+     "p": 0.42062942937849385
+    }
+   ]
+  },
+  {
+   "image": "001223",
+   "items": [
+    {
+     "name": "SALAD THIT BO",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": []
+  },
+  {
+   "image": "001229",
+   "items": [
+    {
+     "name": "BÁNH MÌ SỪNG HƯƠNG BẢO NGỌC GÓI 175G",
+     "quantity": 2,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_banh_mi"
+    },
+    {
+     "name": "SỮA CHUA ĂN VNM CÔM LỌC 4X100G (AL)",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_sua_chua"
+    }
+   ],
+   "pred": [
+    {
+     "name": "BÁNH MÌ SỪNG HƯƠNG BẢO NGỌC GÓI 175G",
+     "quantity": 2.0,
+     "unit": null,
+     "p": 0.2623135019725664
+    },
+    {
+     "name": "SỮA CHUA ĂN VNM CỐM LÓC 4x100G (AL)",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.20966663741455832
+    }
+   ]
+  },
+  {
+   "image": "001312",
+   "items": [
+    {
+     "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_duong"
+    },
+    {
+     "name": "THỊT NGHÊU LỤA",
+     "quantity": 0.488,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_ngheu"
+    },
+    {
+     "name": "ĐÙI GÀ GÓC TƯ",
+     "quantity": 0.666,
+     "unit": "kg",
+     "type": "food",
+     "ingredient_id": "ing_dui_ga"
+    },
+    {
+     "name": "BƠ MARGARINE HỘP 200GR",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.5351801182185718
+    },
+    {
+     "name": "THỊT NGHÊU LỤA",
+     "quantity": 0.488,
+     "unit": "kg",
+     "p": 0.4656309206253299
+    },
+    {
+     "name": "ĐÙI GÀ GỐC TU",
+     "quantity": 0.666,
+     "unit": "kg",
+     "p": 0.22320082493498858
+    },
+    {
+     "name": "BƠ MARGARINE HỘP 200GR",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.6724639332744431
+    }
+   ]
+  },
+  {
+   "image": "001341",
+   "items": [
+    {
+     "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": "ing_duong"
+    },
+    {
+     "name": "PATE GAN HA LONG 170G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "CÁ NGỪ TUNA VIỆT NAM XỐT CÀ CHUA LON",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "CÁ NGỪ TUNA VIÊT NAM NGÂM DÃU LON 140G",
+     "quantity": 1,
+     "unit": null,
+     "type": "food",
+     "ingredient_id": null
+    },
+    {
+     "name": "BÀN CHẢI TRẺ EM STAGES 1(4-24 THANG)X96",
+     "quantity": 1,
+     "unit": null,
+     "type": "nonfood",
+     "ingredient_id": null
+    }
+   ],
+   "pred": [
+    {
+     "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.7238557332834129
+    },
+    {
+     "name": "PATE GAN HÀ LONG 170G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.0939520187919601
+    },
+    {
+     "name": "CÁ NGỪ TUNA VIỆT NAM XỐT CÁ CHUA LON",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.04826889823423158
+    },
+    {
+     "name": "CÁ NGỪ TUNA VIỆT NAM NGÀM DÂU LON 140G",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.02644473143123135
+    },
+    {
+     "name": "BÀN CHÁI TRẺ EM STAGES 1(4-24 THANG)X96",
+     "quantity": 1.0,
+     "unit": null,
+     "p": 0.3425000308339391
+    }
+   ]
+  },
+  {
+   "image": "mcocr_public_145014yibwb",
+   "items": [],
+   "pred": []
+  },
+  {
+   "image": "001187",
+   "items": [],
+   "pred": []
+  },
+  {
+   "image": "001163",
+   "items": [],
+   "pred": []
+  },
+  {
+   "image": "mcocr_public_145014ikozz",
+   "items": [],
+   "pred": []
+  },
+  {
+   "image": "000860",
+   "items": [],
+   "pred": []
+  },
+  {
+   "image": "001166",
+   "items": [],
+   "pred": []
+  },
+  {
+   "image": "mcocr_public_145013hgrpn",
+   "items": [],
+   "pred": []
+  },
+  {
+   "image": "000162",
+   "items": [],
+   "pred": []
+  },
+  {
+   "image": "mcocr_public_145014jqlcm",
+   "items": [],
+   "pred": []
+  }
+ ]
+}

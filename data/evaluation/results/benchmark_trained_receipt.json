@@ -1,0 +1,4610 @@
+{
+ "summary": {
+  "backends": {
+   "receipt": [
+    "trained"
+   ],
+   "photo": [],
+   "name": [
+    "trained"
+   ],
+   "substitution": [
+    "trained"
+   ]
+  },
+  "receipt": {
+   "receipts": 128,
+   "food_lines": 239,
+   "name_read": 0.9623,
+   "id_correct": 0.8577,
+   "line_fully_correct": 0.8494,
+   "name_and_quantity_correct": 0.954,
+   "extra_lines": 10,
+   "non_food_lines": 42,
+   "non_food_taken": 7,
+   "vat_bag_total_taken": 1,
+   "no_food_receipts": 23,
+   "no_food_correct": 20,
+   "rejected_images": 0,
+   "auto_accepted": 87,
+   "auto_accepted_correct": 0.9425,
+   "seconds_median": 2.1506,
+   "seconds_p95": 6.8999,
+   "seconds_max": 9.2983
+  }
+ },
+ "details": {
+  "receipt": [
+   {
+    "id": "mcocr_public_145013atlmq",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh tipo salsa 360g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Kẹo cao su xyliton vỉ 6k",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "kẹo Lot 100 150g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Kẹo yupi 108g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Bánh gạo one one ngọt 230g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Nước coca 1,5l",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bánh tipo salsa 360g",
+      null,
+      360.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Kẹo cao su xyliton vỉ 6k",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "kẹo Lot 100 150g",
+      null,
+      150.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Kẹo yupi 108g",
+      null,
+      108.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Bánh gạo one one ngọt 230g",
+      null,
+      230.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Nước coca 1,5l",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013atnil",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145013azaup",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh Bibica 350g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bánh Bibica 350g",
+      null,
+      350.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013bajyy",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_xư dng ống 500g",
+      "quantity": 8,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_xuong_heo"
+     }
+    ],
+    "result": [
+     [
+      "CP_xường ông 500g",
+      "ing_xuong_heo",
+      4000.0,
+      "g",
+      0.87,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013ckwpd",
+    "error": null,
+    "truth": [
+     {
+      "name": "DH FOODS Muối ớt chanh Nha Trang 200g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "DH FOODS MUỐI ớt chanh Nha Trang 200g",
+      null,
+      200.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013cleap",
+    "error": null,
+    "truth": [
+     {
+      "name": "Đậu Phộng Mực Cay Pinattsu100-95gr T/50g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Layõs vị Tảo biển Nori 52/56g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Đậu Phộng Mực Cay Pinattsu100-95gr T/50g",
+      null,
+      50.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Layös vì Táo biển Nori 52/56g",
+      null,
+      56.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013dhnii",
+    "error": null,
+    "truth": [
+     {
+      "name": "bò khô miếng nguyên thanh t N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "đậu phộng, đậu hà lan pure N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh cùi dừa",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "bò khô miếng nguyên thanh t N0",
+      "ing_mien",
+      1.0,
+      "gói",
+      0.44,
+      true
+     ],
+     [
+      "đậu phong, đậu hà lan pure NC",
+      "ing_dau_phong",
+      0.6,
+      "g",
+      0.7,
+      true
+     ],
+     [
+      "bánh cùi dừa",
+      "ing_banh_quy",
+      12.0,
+      "g",
+      0.53,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013drlui",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bimbim Swing + O&#39;star + Toonies",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Tương ớt Chinsu 500g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_tuong_ot"
+     },
+     {
+      "name": "Yomost Bạc hà Việt quất 170ml",
+      "quantity": 8,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Tương ớt Chinsu 500g",
+      "ing_tuong_ot",
+      500.0,
+      "ml",
+      0.91,
+      false
+     ],
+     [
+      "Yomost Bạc hà Việt quất 170ml",
+      null,
+      1360.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013dwbmu",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_xưđng ống 500g",
+      "quantity": 10,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_xuong_heo"
+     }
+    ],
+    "result": [
+     [
+      "CP_xường ống 500g",
+      "ing_xuong_heo",
+      5000.0,
+      "g",
+      0.87,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013egelf",
+    "error": null,
+    "truth": [
+     {
+      "name": "Phô mai Vinamilk hộp 120g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_pho_mai"
+     },
+     {
+      "name": "Cải xanh (cải canh) L1 Vineco",
+      "quantity": 0.522,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_cai_be_xanh"
+     },
+     {
+      "name": "Cà chua đở DL L1 Vineco",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_ca_chua"
+     }
+    ],
+    "result": [
+     [
+      "Phở mai vinamilk hộp 120g",
+      "ing_pho_mai",
+      120.0,
+      "g",
+      0.89,
+      false
+     ],
+     [
+      "Cải xanh (cải canh) L1 Vineco",
+      "ing_cai_be_xanh",
+      522.0,
+      "g",
+      0.84,
+      false
+     ],
+     [
+      "Cà chua đỏ DL L1 Vineco",
+      "ing_ca_chua",
+      1.0,
+      "quả",
+      0.87,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013eknsk",
+    "error": null,
+    "truth": [
+     {
+      "name": "Canh ga Kg-CP",
+      "quantity": 0.41,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_canh_ga"
+     }
+    ],
+    "result": [
+     [
+      "Canh ga Kg-CP",
+      "ing_canh_ga",
+      410.0,
+      "g",
+      0.92,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013fomil",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_Xưởng ống 500g",
+      "quantity": 4,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_xuong_heo"
+     },
+     {
+      "name": "Xà lách lolo xanh L1 Vineco",
+      "quantity": 0.46,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_xa_lach"
+     }
+    ],
+    "result": [
+     [
+      "CP_xường ống 500g",
+      "ing_xuong_heo",
+      2000.0,
+      "g",
+      0.9,
+      false
+     ],
+     [
+      "Xà lách 10l0 xanh L1 Vineco",
+      "ing_xa_lach",
+      460.0,
+      "g",
+      0.82,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013fxcgs",
+    "error": null,
+    "truth": [
+     {
+      "name": "Xương ức gà CP 1KG",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "xưởng ức gà CP 1KG",
+      null,
+      1000.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013kokcl",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì chính ajinomoto 1kg",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     }
+    ],
+    "result": [
+     [
+      "Mì chính ajinomoto 1kg",
+      "ing_bot_ngot",
+      2000.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013laizk",
+    "error": null,
+    "truth": [
+     {
+      "name": "Kẹo SocolaRock 2 scissor Paper oản tù tì",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Keo Socola Rock 2 kiếm",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Kẹo SocolaRock 2 Scissor Paper oăn tù tì",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "Kẹo Socola Rock 2 kiêm",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013lplfx",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa đậu nành goldsoy 200ml",
+      "quantity": 10,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa túi fino không đường VN",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     }
+    ],
+    "result": [
+     [
+      "sữa đậu nành goldsoy 200ml",
+      null,
+      2000.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Sữa tươi fino không đường VN",
+      "ing_sua_tuoi",
+      2000.0,
+      "ml",
+      0.8,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013luuro",
+    "error": null,
+    "truth": [
+     {
+      "name": "NƯỚC cam có tép Teppy Minute Maid chai 1L",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Cháo thịt băm Gầu ở gói 50g",
+      "quantity": 3,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sốt gia vị thịt nướng sả Barona gói 80g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Mùi ta (ngò rí)",
+      "quantity": 0.022,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_ngo_ri"
+     },
+     {
+      "name": "Hành lá",
+      "quantity": 0.024,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_hanh_la"
+     }
+    ],
+    "result": [
+     [
+      "Nước cam có tép Teppy Minute Maid chai 1L",
+      null,
+      2000.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Cháo thịt băm Gấu ở gói 50g",
+      null,
+      150.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Sốt gia vị thịt nướng sả Barona gói 80g",
+      null,
+      80.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Mùi ta (ngô rí)",
+      "ing_ngo_ri",
+      22.0,
+      "g",
+      0.77,
+      false
+     ],
+     [
+      "Hành lá",
+      "ing_hanh_la",
+      24.0,
+      "g",
+      0.95,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013nkpao",
+    "error": null,
+    "truth": [
+     {
+      "name": "TRIDENT Kẹo gum KĐ trái cây 26.6g (T144)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "TRIDENT Kẹo gum KĐ trái cây",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013nsktd",
+    "error": null,
+    "truth": [
+     {
+      "name": "Táo rockit New Zealand",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_tao"
+     }
+    ],
+    "result": [
+     [
+      "Táo rockit New Zealand",
+      "ing_tao",
+      1.0,
+      "quả",
+      0.55,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013nvoah",
+    "error": null,
+    "truth": [
+     {
+      "name": "Nước coca 1,5l",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Dầu cái lân 1 L",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_dau_an"
+     },
+     {
+      "name": "Bột canh hải châu 190g",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_canh"
+     },
+     {
+      "name": "Bánh OREO 137g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_quy"
+     },
+     {
+      "name": "Bún bò huế và bún giò heo",
+      "quantity": 4,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Nước coca 1,5l",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Dầu cải lân 1 L",
+      "ing_dau_ha_lan",
+      1000.0,
+      "ml",
+      0.72,
+      true
+     ],
+     [
+      "Bột canh hải châu 190g",
+      "ing_bot_canh",
+      950.0,
+      "g",
+      0.94,
+      false
+     ],
+     [
+      "Bánh OREO 137g",
+      null,
+      137.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Bún bò Huế và bún giò heo",
+      null,
+      4.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "SRM pon trắng da cao cấp 10",
+      null,
+      1.0,
+      "túi",
+      0.5,
+      true
+     ],
+     [
+      "nước giết ariel túi 3.6l N0",
+      null,
+      3600.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013otqcx",
+    "error": null,
+    "truth": [
+     {
+      "name": "mì kokomi mì 90 N0",
+      "quantity": 30,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     }
+    ],
+    "result": [
+     [
+      "mì kokomi mì 90 N0",
+      "ing_mi_goi",
+      30.0,
+      "gói",
+      0.66,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013pytgf",
+    "error": null,
+    "truth": [
+     {
+      "name": "Gum LOT.XYL.Lime Mint hu1",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Gum LOT.XYL.Lime Mint hui",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013qqkij",
+    "error": null,
+    "truth": [
+     {
+      "name": "bánh mì kđ piza N0",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "bánh mì bò kđ",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     }
+    ],
+    "result": [
+     [
+      "bánh mì kđ piza N0",
+      "ing_banh_mi",
+      2.0,
+      "ổ",
+      0.85,
+      false
+     ],
+     [
+      "bánh mì bò kđ",
+      "ing_banh_mi",
+      2.0,
+      "ổ",
+      0.77,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013rcioe",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì Hảo Hảo tôm chua cay 75g",
+      "quantity": 5,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Hạt bi Tân Việt 200g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Mì Hảo Hảo tôm chua cay 75g",
+      "ing_mi_goi",
+      5.0,
+      "gói",
+      0.83,
+      false
+     ],
+     [
+      "Hạt bí Tân Việt 200g",
+      null,
+      200.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013shecj",
+    "error": null,
+    "truth": [
+     {
+      "name": "Giá đỗ L1 Vineco",
+      "quantity": 0.978,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_gia_do"
+     }
+    ],
+    "result": [
+     [
+      "Giá đỗ L1 Vineco",
+      "ing_gia_do",
+      978.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013tcvim",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh mì ruốc xúc xích kđ",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "chả viên hương tôm trí thần N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Mì chính ajingon 1,8kg",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     },
+     {
+      "name": "Bột canh hải châu 190g",
+      "quantity": 6,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_canh"
+     },
+     {
+      "name": "hương dương 0,4kg",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Mì chính ajingon 1.8kg",
+      "ing_bot_ngot",
+      1800.0,
+      "g",
+      0.65,
+      true
+     ],
+     [
+      "Bột canh hải châu 190g",
+      "ing_bot_canh",
+      1140.0,
+      "g",
+      0.92,
+      false
+     ],
+     [
+      "hướng dương 0.4kg",
+      "ing_dau_an",
+      400.0,
+      "ml",
+      0.62,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013wokiq",
+    "error": null,
+    "truth": [
+     {
+      "name": "Tra xanh C2 hchanh pet 36",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Tra xanh C2 hchanh pet 36",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013ywvkx",
+    "error": null,
+    "truth": [
+     {
+      "name": "Cháo Sườn hầm đậu xanh 50g",
+      "quantity": 3,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Cháo Tổ Yến TN 50g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Cháo Tổ Yen Thit 50g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Cháo Suôn hầm đậu xanh 50g",
+      null,
+      150.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Cháo Tǒ Yến TN 50g",
+      null,
+      50.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Cháo Tǒ Yen Thịt 50g",
+      null,
+      50.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Núm Pigeon L trắng",
+      null,
+      2.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014anjdg",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mắm nam ngư 500ml",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": "ing_nuoc_mam"
+     },
+     {
+      "name": "mì phở gà good gói 68g N0",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     }
+    ],
+    "result": [
+     [
+      "Mắm nam ngư 500ml",
+      "ing_nuoc_mam",
+      500.0,
+      "ml",
+      0.91,
+      false
+     ],
+     [
+      "mì phở gà good gói 68g N0",
+      null,
+      340.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014bznim",
+    "error": null,
+    "truth": [
+     {
+      "name": "OTTO-Bánh ăn sáng sợi thịt t gà 90g(18gx5)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "CHIN-SU Tương ớt chai eo 2b1 x 6 x 500gr",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_tuong_ot"
+     },
+     {
+      "name": "VMGOOD Bột chiên giòn sẵn gia vị 150gT60",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_chien_gion"
+     },
+     {
+      "name": "MML_Thịt heo xay loại 1 (S)",
+      "quantity": 0.357,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_heo_xay"
+     },
+     {
+      "name": "MML_Thịt heo xay loại 1 (S)",
+      "quantity": 0.342,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_heo_xay"
+     },
+     {
+      "name": "MML_Thịt đùi heo (S)",
+      "quantity": 0.481,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_heo"
+     }
+    ],
+    "result": [
+     [
+      "OTTO-Bánh an sáng sợi thịt gà (18g x 5)",
+      null,
+      90.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "CHIN-SU Tôm dẹt chai eo 2bl x 6 x 500gr",
+      null,
+      3000.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "VMGOOD Bột chiên giòn sẵn gia vị 150gT60",
+      "ing_bot_chien_gion",
+      1.0,
+      "gói",
+      0.9,
+      true
+     ],
+     [
+      "MML_Thịt heo xay loại 1 (s)",
+      "ing_thit_heo_xay",
+      357.0,
+      "g",
+      0.89,
+      false
+     ],
+     [
+      "MML_Thịt heo xay loại 1 (s)",
+      "ing_thit_heo_xay",
+      342.0,
+      "g",
+      0.92,
+      false
+     ],
+     [
+      "MML_Thịt đùi heo (s)",
+      "ing_thit_heo",
+      481.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014cbbmj",
+    "error": null,
+    "truth": [
+     {
+      "name": "kem tràng tiền mít tố nữ",
+      "quantity": 10,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa chua đường VNM 100g",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     }
+    ],
+    "result": [
+     [
+      "kem tràng tiền mít tố nữ",
+      null,
+      10.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "Sữa chua đường VNM 100g",
+      "ing_sua_chua",
+      8.0,
+      "hộp",
+      0.71,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014ccyis",
+    "error": null,
+    "truth": [
+     {
+      "name": "Kẹo chew gói nhỏ các loại 1",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh quy mứt hỗn hợp bisla N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_quy"
+     },
+     {
+      "name": "bánh kem xốp đại phát N0",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Kẹo chew gói nhỏ các loại 1",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "bánh quy mút hỗn hợp bisla N0",
+      "ing_banh_quy",
+      12.0,
+      "g",
+      0.88,
+      true
+     ],
+     [
+      "bánh kem xốp đại phát N0",
+      null,
+      1.0,
+      "hộp",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014cgzmv",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa chua vnm 100%",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     },
+     {
+      "name": "Sữa chua đường VNM 100g",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     },
+     {
+      "name": "Sữa chua VNM ko đường",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     },
+     {
+      "name": "Sữa chua susu VNM",
+      "quantity": 12,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "sữa chua vnm 100%",
+      "ing_sua_chua",
+      8.0,
+      "hộp",
+      0.69,
+      true
+     ],
+     [
+      "Sữa chua đường VNM 100g",
+      "ing_sua_chua",
+      8.0,
+      "hộp",
+      0.71,
+      true
+     ],
+     [
+      "Sữa chua VNM ko đường",
+      "ing_sua_chua",
+      1.0,
+      "hộp",
+      0.7,
+      true
+     ],
+     [
+      "Sữa chua susu VNM",
+      "ing_sua_chua",
+      12.0,
+      "hộp",
+      0.58,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014dxqop",
+    "error": null,
+    "truth": [],
+    "result": [
+     [
+      "VMHOME Nước dừa chanh trà xanh chai 4kg",
+      null,
+      4000.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014ekpfi",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa bột optimum gold 3 900g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "cháo gạo koshihikari matsuy N()",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "sữa bột optimum gold 3 900g NĐ",
+      null,
+      900.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "cháo gạo koshihikari matsuy N0",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014fgfzb",
+    "error": null,
+    "truth": [
+     {
+      "name": "Sữa VNM không đường 1Lit",
+      "quantity": 2,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     }
+    ],
+    "result": [
+     [
+      "Sữa VNM không đường 1Lit",
+      "ing_sua_tuoi",
+      2000.0,
+      "ml",
+      0.79,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014fhmjg",
+    "error": null,
+    "truth": [
+     {
+      "name": "Canh ga Kg-CP",
+      "quantity": 0.41,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_canh_ga"
+     }
+    ],
+    "result": [
+     [
+      "Canh ga Kg-CP",
+      "ing_canh_ga",
+      410.0,
+      "g",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014futkh",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa đậu nành óc chó, hạnh nh N0",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "ưC12T856 ngô nếp sấy giòn cay 145/18",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "muối omai ba thu",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "SDN Fami gói 200ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "sữa đậu nành goldsoy 200ml",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "sữa đậu nành ốc chó,hạnh nh N0",
+      null,
+      4.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "muối omai ba thu",
+      "ing_muoi",
+      1.0,
+      "gói",
+      0.41,
+      true
+     ],
+     [
+      "SDN Fami gói 200ml",
+      null,
+      200.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "sữa đậu nành goldsoy 200ml",
+      null,
+      400.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014fvnus",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì kokomi Tôm gà",
+      "quantity": 30,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "SDN fami hộp 200ml N0",
+      "quantity": 12,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Mì kokomi Tôm gà",
+      "ing_mi_goi",
+      30.0,
+      "gói",
+      0.72,
+      true
+     ],
+     [
+      "SDN fami hộp 200ml N0",
+      null,
+      2400.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014gcmnd",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bia 333",
+      "quantity": 1,
+      "unit": "lon",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bia sài gòn",
+      "quantity": 3,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bia việt N0",
+      "quantity": 1,
+      "unit": "lon",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bò khô miếng nguyên thanh t N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "heo khô cháy tỏi NO",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "gà xé cay N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "trà thái, hồng trà chai 300 N0",
+      "quantity": 2,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "kem merino celano 3 viên",
+      "quantity": 5,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bia 333",
+      null,
+      1.0,
+      "lon",
+      0.5,
+      true
+     ],
+     [
+      "bia sài gòn",
+      null,
+      3.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "bia việt N0",
+      null,
+      1.0,
+      "lon",
+      0.5,
+      true
+     ],
+     [
+      "bò khô miến nguyên thanh t N0",
+      "ing_mien",
+      1.0,
+      "gói",
+      0.59,
+      true
+     ],
+     [
+      "heo khô cháy tỏi N0",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "gà xé cay N0",
+      "ing_thit_ga",
+      1500.0,
+      "g",
+      0.38,
+      true
+     ],
+     [
+      "trá thái, hồng trà chai 300 N0",
+      null,
+      2.0,
+      "chai",
+      0.5,
+      true
+     ],
+     [
+      "kem merino celano 3 viên",
+      null,
+      5.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014gkduf",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_Nem thịt đặc biệt 500g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "CP_Nem thịt đặc biệt 500g",
+      null,
+      500.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014gobol",
+    "error": null,
+    "truth": [
+     {
+      "name": "VMNK Nho đổ không hạt Mỹ",
+      "quantity": 0.544,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_nho"
+     }
+    ],
+    "result": [
+     [
+      "VMNK Nho đỏ không hạt Mỹ",
+      "ing_nho",
+      544.0,
+      "g",
+      0.86,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014gsbke",
+    "error": null,
+    "truth": [
+     {
+      "name": "Trứng gà tươi Dabaco hộp 10 quả",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_trung_ga"
+     },
+     {
+      "name": "Bánh cốm đậu xanh trân BẢO MINH 85g",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Trứng gà tươi Dabaco hộp 10 quả",
+      "ing_trung_ga",
+      10.0,
+      "quả",
+      0.93,
+      false
+     ],
+     [
+      "Bánh cốm đậu xanh trân BẢO MINH 85g",
+      null,
+      170.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014hjsxj",
+    "error": null,
+    "truth": [
+     {
+      "name": "Ca chua Mien Bac kg",
+      "quantity": 0.148,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_ca_chua"
+     }
+    ],
+    "result": [
+     [
+      "Ca chua Mien Bac kg",
+      "ing_ca_chua",
+      148.0,
+      "g",
+      0.76,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014hpikq",
+    "error": null,
+    "truth": [
+     {
+      "name": "T2.CMUSUBI Gà áp CH",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "T2.GMUSUBI gia áp CH",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014kfgle",
+    "error": null,
+    "truth": [
+     {
+      "name": "Kẹo Oishi các loại gói 90g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "mì chính ajinomoto 2kg",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     }
+    ],
+    "result": [
+     [
+      "Kẹo Oishi các loại gói 90g",
+      null,
+      90.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "mì chính ajinomoto 2kg",
+      "ing_bot_ngot",
+      2000.0,
+      "g",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014khrvg",
+    "error": null,
+    "truth": [
+     {
+      "name": "mì omachi 102 bò nấu dưa ch N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "mì omachi bò hầm nấu gói 10 N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "bánh mì bò kđ",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "Mì omachi bò 82g",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Sữa kun socola, đường 180ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa kun cam, dâu 180ml",
+      "quantity": 4,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "mì omachi 102 bò nấu dưa ch N0",
+      "ing_mi_goi",
+      1.0,
+      "gói",
+      0.84,
+      false
+     ],
+     [
+      "mì omachi bò hầm nấu gói 10 N0",
+      "ing_mi_goi",
+      1.0,
+      "gói",
+      0.77,
+      false
+     ],
+     [
+      "bánh mì bò kã",
+      "ing_banh_mi",
+      2.0,
+      "ổ",
+      0.89,
+      false
+     ],
+     [
+      "Mì omachi bò 82g",
+      "ing_mi_goi",
+      5.0,
+      "gói",
+      0.64,
+      true
+     ],
+     [
+      "Sữa kun socola, đường 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Sữa kun cam, dâu 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014ksyep",
+    "error": null,
+    "truth": [
+     {
+      "name": "NGK Ice+sori beauti pet 3",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "NGK Ice+sori beauti pet 3",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014kupdx",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh pháp Tràng An 275g",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Bánh tipo túi 220g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bánh pháp Tràng An 275g",
+      null,
+      550.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Bánh tipo túi 220g",
+      null,
+      220.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014kyxew",
+    "error": null,
+    "truth": [
+     {
+      "name": "xúc xích cp 8, 10 dài",
+      "quantity": 2,
+      "unit": "túi",
+      "type": "food",
+      "ingredient_id": "ing_xuc_xich"
+     },
+     {
+      "name": "chả viên hải sản rau củ gói N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Nước Sprite 1,5l",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Nước Fanta 1,5l",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "xúc xích cp 8, 10 dài",
+      "ing_xuc_xich",
+      2.0,
+      "cây",
+      0.91,
+      false
+     ],
+     [
+      "chả viên hải sản rau củ gói N0",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "Nước Sprite 1,5l",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Nước Fanta 1,5l",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014nrger",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì kokomi Tôm gà",
+      "quantity": 8,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "kem pon trắng hồng tk ngày 5",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Mắm nam ngư 750ml",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": "ing_nuoc_mam"
+     }
+    ],
+    "result": [
+     [
+      "Mì kokomi Tôm gà",
+      "ing_mi_goi",
+      8.0,
+      "gói",
+      0.71,
+      true
+     ],
+     [
+      "kem pon trắng hồng tk ngày5",
+      null,
+      1.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "Mắm nam ngư 750ml",
+      "ing_nuoc_mam",
+      750.0,
+      "ml",
+      0.93,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014ogron",
+    "error": null,
+    "truth": [
+     {
+      "name": "scu nuti kul có thạch hộp 1 N0",
+      "quantity": 12,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "milo bé 115ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh trứng tươi chà bông ka N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Bột chiên ajiquick 35g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_chien_gion"
+     }
+    ],
+    "result": [
+     [
+      "scu nuti kul có thanh hộp 1 N0",
+      null,
+      12.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "milo bé 115ml",
+      null,
+      460.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "bánh trứng tươi chà bông ka N0",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "Bột giặt omo comfor 720g",
+      null,
+      720.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Bột chiên ajiquick 35g",
+      "ing_bot_chien_gion",
+      35.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014ojewe",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014ojudj",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014pfjsu",
+    "error": null,
+    "truth": [
+     {
+      "name": "Trà Sữa Thái Ba Vi 350ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "SC Star 100g",
+      "quantity": 12,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     }
+    ],
+    "result": [
+     [
+      "Trà Sữa Thái Ba Vi 350ml",
+      null,
+      350.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "SC Star 100g",
+      null,
+      1200.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014phbcu",
+    "error": null,
+    "truth": [
+     {
+      "name": "Sandwich 1at 300g-BM990",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "Quay nau chin-CFood990",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Sandwich 1st 300g-BM990",
+      "ing_banh_mi",
+      1.0,
+      "ổ",
+      0.72,
+      true
+     ],
+     [
+      "Guay nau chin-CFood990",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014phmqt",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì hảohảo 75g",
+      "quantity": 30,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Bột canh hải châu 190g",
+      "quantity": 6,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_canh"
+     }
+    ],
+    "result": [
+     [
+      "Mì hảo hào 75g",
+      "ing_mi_goi",
+      30.0,
+      "gói",
+      0.89,
+      false
+     ],
+     [
+      "Bột canh hải châu 190g",
+      "ing_bot_canh",
+      1140.0,
+      "g",
+      0.94,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014qawzo",
+    "error": null,
+    "truth": [
+     {
+      "name": "đậu nành sấy tân việt 350g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "chai sting vàng 330ml",
+      "quantity": 2,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "đậu nành sấy tân việt 350g",
+      "ing_dau_an",
+      350.0,
+      "ml",
+      0.66,
+      true
+     ],
+     [
+      "chai sting vàng 330ml",
+      null,
+      660.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014qbdep",
+    "error": null,
+    "truth": [
+     {
+      "name": "Ca chua Mien Bac kg",
+      "quantity": 0.148,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_ca_chua"
+     }
+    ],
+    "result": [
+     [
+      "Ca chua Hien Bac kg",
+      "ing_ca_chua",
+      148.0,
+      "g",
+      0.84,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014qmagv",
+    "error": null,
+    "truth": [
+     {
+      "name": "bia sài gòn",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa ADM socola VNM 180ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "sữa pha sẵn grow plus 110ml",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "dielac grow pha sắn 110ml",
+      "quantity": 4,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "bia sài gòn",
+      null,
+      4.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "Sữa ADM socola VNM 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "sữa pha sẵn grow plus 110ml",
+      null,
+      880.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "dielac grow pha sẵn 110ml",
+      null,
+      440.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014qwikh",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bí ngòi xanh DL L1 VEC",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bi_ngoi"
+     }
+    ],
+    "result": [
+     [
+      "Bí ngô xanh DL L1 VEC",
+      "ing_bi_do",
+      1200.0,
+      "g",
+      0.78,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014rczsi",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014rijtj",
+    "error": null,
+    "truth": [
+     {
+      "name": "CA SABA HAP SG FOOD KHAY 300G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "CA SABA HAP SG FOOD KHAY 300G",
+      null,
+      300.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014rpcdh",
+    "error": null,
+    "truth": [
+     {
+      "name": "Ca Ro phi kg",
+      "quantity": 0.598,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Ca Ro phi kg",
+      "ing_ca_dieu_hong",
+      598.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014sfcjb",
+    "error": null,
+    "truth": [
+     {
+      "name": "Sữa Mộc Châu 110ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     },
+     {
+      "name": "sữa nước adm chuối hộp 110m N0",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "SCU susu cam VNM 110ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "sữa đậu nành óc chó,hạnh nh N0",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh gạo one one mặn vị phô",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "kẹo dừa giòn bibica 100g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Sữa Mộc Châu 110ml",
+      "ing_sua_tuoi",
+      440.0,
+      "ml",
+      0.87,
+      false
+     ],
+     [
+      "sữa nước adm chuối hộp 110m N0",
+      "ing_sua_tuoi",
+      4000.0,
+      "ml",
+      0.58,
+      true
+     ],
+     [
+      "SCU susu cam VNM 110ml",
+      null,
+      440.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "sữa đậu nành óc chó,hạnh nh N0",
+      null,
+      4.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "bánh gạo one one mặn vị phô",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "kẹo dừa giòn bibica 100g",
+      null,
+      100.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014wbhzq",
+    "error": null,
+    "truth": [
+     {
+      "name": "bánh danisa 681g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_banh_quy"
+     }
+    ],
+    "result": [
+     [
+      "bánh danisa 681g",
+      null,
+      681.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014wgjvg",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014wscvw",
+    "error": null,
+    "truth": [
+     {
+      "name": "phở cung đình gói 68g N0",
+      "quantity": 4,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "xúc xích cp 10c",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_xuc_xich"
+     },
+     {
+      "name": "sǔa power. my joy chai 300m N0",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Bia Hà Nội lon 330ml",
+      "quantity": 2,
+      "unit": "lon",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh mi bò kđ",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     }
+    ],
+    "result": [
+     [
+      "phở cung đình gói 68g N0",
+      "ing_banh_pho",
+      272.0,
+      "g",
+      0.38,
+      true
+     ],
+     [
+      "xúc xích cp 10c",
+      "ing_xuc_xich",
+      10.0,
+      "cây",
+      0.96,
+      false
+     ],
+     [
+      "sữa power. my joy chai 300m N0",
+      null,
+      1.0,
+      "chai",
+      0.5,
+      true
+     ],
+     [
+      "Bia Hà Nội lon 330ml",
+      null,
+      660.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "bánh mì bò kã",
+      "ing_banh_mi",
+      2.0,
+      "ổ",
+      0.88,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014yltna",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh mì tươi sữa và siêu mề",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     }
+    ],
+    "result": [
+     [
+      "Bánh mì tươi sữa và siêu mề",
+      "ing_banh_mi",
+      1.0,
+      "ổ",
+      0.63,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014zkhdi",
+    "error": null,
+    "truth": [
+     {
+      "name": "mì omachi bò hầm nấu gói 10 N0",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Mì omachi sườn 80g",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "bánh mì sandwich bào ngọc 2 N0",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "Hộp thịt lợn xay HL 170g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "pate thit heo vissan NQ",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "mì omachi bò hầm nấu gói 10 N0",
+      "ing_mi_goi",
+      5.0,
+      "gói",
+      0.76,
+      false
+     ],
+     [
+      "Mì omachi sườn 80g",
+      "ing_mi_goi",
+      6.0,
+      "gói",
+      0.76,
+      false
+     ],
+     [
+      "bánh mì sandwich bảo ngọc 2 N0",
+      "ing_banh_mi",
+      1.0,
+      "ổ",
+      0.87,
+      false
+     ],
+     [
+      "Hớp thịt lợn xay HL 170g",
+      "ing_thit_heo_xay",
+      170.0,
+      "g",
+      0.85,
+      false
+     ],
+     [
+      "pate thịt heo vissan N0",
+      null,
+      1.0,
+      "hộp",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145114qwedt",
+    "error": null,
+    "truth": [
+     {
+      "name": "AJI-QUICK Bột Tẩm Khô Chiên Giòn 84G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_chien_gion"
+     }
+    ],
+    "result": [
+     [
+      "AJI-QUICK Bột Tẩm Khô Chiên Giòn 84G",
+      "ing_bot_chien_gion",
+      84.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145114rqxas",
+    "error": null,
+    "truth": [
+     {
+      "name": "Rau Kinh gioi Kg",
+      "quantity": 0.038,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Raw Kinh giói Kg",
+      null,
+      38.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Bong cai xanh Kg",
+      "ing_bong_cai_xanh",
+      402.0,
+      "g",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145114uwzzt",
+    "error": null,
+    "truth": [
+     {
+      "name": "Giá đỗ L1 Vineco",
+      "quantity": 0.304,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_gia_do"
+     },
+     {
+      "name": "Filê gà công nghiệp CP - Khay 500G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_thit_ga"
+     },
+     {
+      "name": "MML_Ba rọi heo (S)",
+      "quantity": 0.395,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_ba_chi"
+     }
+    ],
+    "result": [
+     [
+      "Giá đỗ L1 Vineco",
+      "ing_gia_do",
+      304.0,
+      "g",
+      0.88,
+      false
+     ],
+     [
+      "Filê gà công nghiệp CP - Khay 500G",
+      "ing_thit_ga",
+      500.0,
+      "g",
+      0.74,
+      true
+     ],
+     [
+      "MML_Ba rọi heo (S)",
+      "ing_thit_ba_chi",
+      395.0,
+      "g",
+      0.88,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115alcfe",
+    "error": null,
+    "truth": [
+     {
+      "name": "Khoai lang kg",
+      "quantity": 0.364,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_khoai_lang"
+     }
+    ],
+    "result": [
+     [
+      "Khoai lang kg",
+      "ing_khoai_lang",
+      364.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115buhji",
+    "error": null,
+    "truth": [
+     {
+      "name": "kem merino kool dâu NO",
+      "quantity": 10,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "xúc xích visan trộn NO",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": "ing_xuc_xich"
+     }
+    ],
+    "result": [
+     [
+      "kem merino kool dâu N0",
+      null,
+      10.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "xúc xích visan trộn N0",
+      "ing_xuc_xich",
+      1.0,
+      "cây",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115buoti",
+    "error": null,
+    "truth": [
+     {
+      "name": "Trà chanh Nestea 18x15g",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "cafe hòa tan g7 hộp 20 gói",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "scu men sǒng prob 130ml",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "bàn chai cogate siêu mềm lở N0",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "Trà chanh Nestea 18x15g",
+      null,
+      540.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "cafe hòa tan g7 hộp 20 gói",
+      null,
+      7.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "scu men sống prob 130ml",
+      null,
+      260.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115cgdhv",
+    "error": null,
+    "truth": [
+     {
+      "name": "bột baking soda hộp 454g N0",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_muoi_no"
+     },
+     {
+      "name": "bánh mì hoa cúc NO",
+      "quantity": 3,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     }
+    ],
+    "result": []
+   },
+   {
+    "id": "mcocr_val_145115diyls",
+    "error": null,
+    "truth": [
+     {
+      "name": "Kẹo dẻo Haribo Happy Cola gói 30g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "HARIBO Kẹo dẻo Goldbears 30g (T192)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Kẹo dẻo Haribo Happy Cola gói 30g",
+      null,
+      30.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "HARIBO Kẹo dẻo Goldbears 30g (T192)",
+      null,
+      30.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115dvysp",
+    "error": null,
+    "truth": [
+     {
+      "name": "Than ngoai bo kg",
+      "quantity": 0.118,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_bo"
+     },
+     {
+      "name": "Bong cai xanh Kg",
+      "quantity": 0.282,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_bong_cai_xanh"
+     }
+    ],
+    "result": [
+     [
+      "Than ngoai bo kg",
+      "ing_thit_bo",
+      118.0,
+      "g",
+      0.59,
+      true
+     ],
+     [
+      "Bong cai xanh Kg",
+      "ing_bong_cai_xanh",
+      282.0,
+      "g",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115fgfau",
+    "error": null,
+    "truth": [
+     {
+      "name": "bánh mì kđ piza N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "Sữa đàn bò VNM dâu 180ml",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "bánh mì kđ piza N0",
+      "ing_banh_mi",
+      1.0,
+      "ổ",
+      0.84,
+      false
+     ],
+     [
+      "Sữa đàn bò VNM dâu 180ml",
+      "ing_sua_tuoi",
+      1440.0,
+      "ml",
+      0.53,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115fkifm",
+    "error": null,
+    "truth": [
+     {
+      "name": "Nước uống thể thao Aquarius chai 390ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "BETAGEN Sữa uống 1ten men Hường Dừa 300ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Nước uống thể thao Aquarius chai 390ml",
+      null,
+      390.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "BETAGEN Sữa uống lên men Hương Dừa 300ml",
+      null,
+      300.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115havhi",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_xương đuôi 500g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_xuong_heo"
+     }
+    ],
+    "result": [
+     [
+      "CP_xường đuôi 500g",
+      "ing_xuong_heo",
+      500.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115hjkdl",
+    "error": null,
+    "truth": [
+     {
+      "name": "Snack Oishi Mì Vị Bò Lúc Lắc",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Snack Oishi Mì Vị Hải Sản Cay",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Snack Oishi Mì Vị Bò Lúc Lắc",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "Snack Oishi Mì Vị Hải Sản Cay",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115hkbzp",
+    "error": null,
+    "truth": [
+     {
+      "name": "OMACHI Mì K.Tây Tôm ch.cay 5sao 30gx78gr",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "ACECOOK Miễn yến tiệc Phú Hường gói 210g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "OMACHI Mì K.Tây Tôm ch.cay 55ao 30gx78gr",
+      "ing_mi_goi",
+      1.0,
+      "gói",
+      0.56,
+      true
+     ],
+     [
+      "ACECOOK Miến yên tiệc Phú Hương gói 210g",
+      null,
+      210.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115hunyr",
+    "error": null,
+    "truth": [
+     {
+      "name": "Ken: Strongbow Dark Fruit 330 ml T24",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "NƯỚC táo lên men dâu đổ chai 330ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Ken: Strongbow Dark Fruit 330 ml T24",
+      null,
+      660.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Nước táo lên men dâu đỏ chai 330ml",
+      null,
+      330.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115ibwgn",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bo sap loai 1 kg",
+      "quantity": 0.864,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_trai_bo"
+     }
+    ],
+    "result": [
+     [
+      "Bo sap loai 1 kg",
+      "ing_trai_bo",
+      864.0,
+      "g",
+      0.85,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115kkuee",
+    "error": null,
+    "truth": [
+     {
+      "name": "Nmam NAMNGU DeNhi pet 900",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_nuoc_mam"
+     },
+     {
+      "name": "Bngot AJINOMOTO 140g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     },
+     {
+      "name": "Bot canh HAICHAU 190g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_canh"
+     }
+    ],
+    "result": [
+     [
+      "Nnam NAMNGU DeNhi pet 900",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "Bngot AJINOMOTO 140g",
+      "ing_bot_ngot",
+      140.0,
+      "g",
+      0.91,
+      false
+     ],
+     [
+      "Bot canh HAICHAU 190g",
+      "ing_bot_canh",
+      190.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115ksmqh",
+    "error": null,
+    "truth": [
+     {
+      "name": "Gum LOT.XYL.Lime Mint hu1",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Gum LOT.XYL.Lime Hints hui",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115monde",
+    "error": null,
+    "truth": [
+     {
+      "name": "DANISA Bánh Qui Bơ 454g",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_quy"
+     }
+    ],
+    "result": [
+     [
+      "DANISA Bánh Qui Bơ 454g",
+      "ing_banh_quy",
+      908.0,
+      "g",
+      0.42,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115ousyl",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì cung đình lẩu tôm cay 80",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Xúc xích Bông mai 115g",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_xuc_xich"
+     },
+     {
+      "name": "SCU cam VNM 180ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "SCU dâu VNM 180ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa chua nha đam 100g",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     }
+    ],
+    "result": [
+     [
+      "Mì cung đình lẩu tôm cay 80",
+      "ing_mi_goi",
+      2.0,
+      "gói",
+      0.62,
+      true
+     ],
+     [
+      "Xúc xích Bông mai 115g",
+      "ing_xuc_xich",
+      2.0,
+      "cây",
+      0.92,
+      false
+     ],
+     [
+      "SCU cam VNM 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "SCU dâu VNM 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Sữa chua nha đam 100g",
+      "ing_sua_chua",
+      4.0,
+      "hộp",
+      0.7,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115pfgda",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bột chiên xù Bancofood 1kg",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_chien_xu"
+     },
+     {
+      "name": "Tương cà Horeca 2.2kg",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_tuong_ca"
+     }
+    ],
+    "result": [
+     [
+      "Bột chiên xù Bancofood 1kg",
+      "ing_bot_chien_xu",
+      2000.0,
+      "g",
+      0.9,
+      false
+     ],
+     [
+      "Tương cà Horeca 2.2kg",
+      "ing_tuong_ca",
+      2200.0,
+      "ml",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115pnsfe",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_val_145115puijt",
+    "error": null,
+    "truth": [
+     {
+      "name": "Chanh có hạt",
+      "quantity": 0.352,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_chanh"
+     }
+    ],
+    "result": [
+     [
+      "Chanh có hạt",
+      "ing_chanh",
+      352.0,
+      "g",
+      0.95,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115qvyjg",
+    "error": null,
+    "truth": [
+     {
+      "name": "mì chính ajinomoto 2kg",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     }
+    ],
+    "result": [
+     [
+      "mì chính ajinomoto 2kg",
+      "ing_bot_ngot",
+      4000.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115rfhqm",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa fino ít đường vnm 200ml N0",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     }
+    ],
+    "result": [
+     [
+      "sữa fino ít đường vnm 200ml N0",
+      "ing_sua_tuoi",
+      400.0,
+      "ml",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115roove",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh que thịt xông khói Doakbua 55g",
+      "quantity": 3,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bánh que thịt xông khói Doakbua 55g",
+      null,
+      165.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115uhcny",
+    "error": null,
+    "truth": [
+     {
+      "name": "Cai thia Kg",
+      "quantity": 0.402,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_cai_thia"
+     },
+     {
+      "name": "Khoai tay Mien Bac kg",
+      "quantity": 0.336,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_khoai_tay"
+     },
+     {
+      "name": "Sa tuoi kg",
+      "quantity": 0.082,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_sa"
+     }
+    ],
+    "result": [
+     [
+      "Cai thia Kg",
+      "ing_cai_thia",
+      402.0,
+      "g",
+      0.93,
+      false
+     ],
+     [
+      "Khoai tay Hien Bac kg",
+      "ing_khoai_tay",
+      336.0,
+      "g",
+      0.64,
+      true
+     ],
+     [
+      "Sa tuoi kg",
+      "ing_sa",
+      82.0,
+      "g",
+      0.92,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115wiieg",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_Thịt ba rọi có da 300g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_thit_ba_chi"
+     }
+    ],
+    "result": [
+     [
+      "CP_Thịt ba rọi có da 300g",
+      "ing_thit_ba_chi",
+      300.0,
+      "g",
+      0.93,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115yomdk",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "001301",
+    "error": null,
+    "truth": [
+     {
+      "name": "1 2 Aquafina 500ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "1 2 Aquafina 500ml",
+      null,
+      500.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001305",
+    "error": null,
+    "truth": [
+     {
+      "name": "HAT BI",
+      "quantity": 1.014,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": []
+   },
+   {
+    "id": "001376",
+    "error": null,
+    "truth": [
+     {
+      "name": "NEM NƯỚNG ĐẶC BIỆT HƯNG PHÁT 250G (CB)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "MÁ ĐÙI GÀ",
+      "quantity": 0.256,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_dui_ga"
+     },
+     {
+      "name": "ÚC GÀ CÓ XƯƠNG",
+      "quantity": 0.322,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_uc_ga"
+     },
+     {
+      "name": "ĐÙI GÀ GÓC TƯ",
+      "quantity": 0.264,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_dui_ga"
+     },
+     {
+      "name": "SẢ CÂY (KG)",
+      "quantity": 0.108,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_sa"
+     }
+    ],
+    "result": [
+     [
+      "NEM NƯƠNG ĐẶC BIỆT HUNG PHÁT 250G (CB)",
+      null,
+      250.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "MÁ ĐÙI GÀ",
+      "ing_dui_ga",
+      256.0,
+      "g",
+      0.91,
+      false
+     ],
+     [
+      "ỨC GÀ CÓ XƯƠNG",
+      "ing_uc_ga",
+      322.0,
+      "g",
+      0.88,
+      false
+     ],
+     [
+      "ĐÙI GÀ GÓC TƯ",
+      "ing_dui_ga",
+      264.0,
+      "g",
+      0.89,
+      false
+     ],
+     [
+      "SÁ CÂY (KG)",
+      "ing_sa",
+      108.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "001474",
+    "error": null,
+    "truth": [
+     {
+      "name": "NTuong ND dam dac pet 500",
+      "quantity": 10,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_nuoc_tuong"
+     }
+    ],
+    "result": []
+   },
+   {
+    "id": "001481",
+    "error": null,
+    "truth": [
+     {
+      "name": "KHOAI MỠ",
+      "quantity": 0.552,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_khoai_mon"
+     },
+     {
+      "name": "CẢI BẸ DÚN",
+      "quantity": 0.14,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_cai_be_xanh"
+     },
+     {
+      "name": "TÀU HỦ MỀM OME ICHIBAN 300G ((CB)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_dau_hu_non"
+     }
+    ],
+    "result": [
+     [
+      "KHOAI MỎ",
+      "ing_khoai_mon",
+      552.0,
+      "g",
+      0.81,
+      false
+     ],
+     [
+      "CẢI BỆ DÜN",
+      "ing_cai_thia",
+      140.0,
+      "g",
+      0.79,
+      false
+     ],
+     [
+      "TÀU HỮU MỀM OME ICHIBAN 300G ((CB))",
+      null,
+      300.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001695",
+    "error": null,
+    "truth": [
+     {
+      "name": "T2.Fruzeat + Trà chanh dây",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": []
+   },
+   {
+    "id": "001872",
+    "error": null,
+    "truth": [
+     {
+      "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_duong"
+     },
+     {
+      "name": "MUỐI HẠT THIÊN NHIÊN SOSAL GROUP GÓI",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_muoi"
+     }
+    ],
+    "result": [
+     [
+      "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "ing_duong",
+      20.0,
+      "g",
+      0.89,
+      false
+     ],
+     [
+      "MƯỜI HẠT THIÊN NHIÊN SOSAL GROUP GÓI",
+      "ing_muoi",
+      2.0,
+      "gói",
+      0.74,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "002115",
+    "error": null,
+    "truth": [
+     {
+      "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_duong"
+     },
+     {
+      "name": "MỀ GÀ NHẬP KHẨU",
+      "quantity": 0.296,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "ing_duong",
+      20.0,
+      "g",
+      0.88,
+      false
+     ],
+     [
+      "MẺ GÀ NHẬP KHẨU",
+      null,
+      296.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "000022",
+    "error": null,
+    "truth": [
+     {
+      "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_duong"
+     },
+     {
+      "name": "GÀ TA NGUYÊN CON",
+      "quantity": 0.478,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_ga"
+     }
+    ],
+    "result": [
+     [
+      "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "ing_duong",
+      20.0,
+      "g",
+      0.86,
+      false
+     ],
+     [
+      "GÀ TA NGUYÊN CON",
+      "ing_thit_ga",
+      478.0,
+      "g",
+      0.88,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "000069",
+    "error": null,
+    "truth": [
+     {
+      "name": "BÍ XANH",
+      "quantity": 0.546,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_bi_dao"
+     },
+     {
+      "name": "LÒNG GÀ",
+      "quantity": 0.278,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "TRỨNG VỊT MUỐI 4T/HỘP",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_trung_vit_muoi"
+     },
+     {
+      "name": "KẸO ZEPPIN MATCHA SỮA GÓI 120G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "NƯỚC NGỌT MIRINDA SODA KEM CHAI 1.5L",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "BÍ XANH",
+      "ing_bi_dao",
+      546.0,
+      "g",
+      0.94,
+      false
+     ],
+     [
+      "LÒNG GÀ",
+      "ing_trung_ga",
+      278.0,
+      "g",
+      0.7,
+      true
+     ],
+     [
+      "TRỨNG VỊT MUỐI 4T/HỘP",
+      "ing_trung_vit_muoi",
+      4.0,
+      "quả",
+      0.9,
+      false
+     ],
+     [
+      "KẸO ZEPPIN MATCHA SỮA GÓI 120G",
+      null,
+      120.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "NƯỚC NGỌT MIRINDA SODA KEM CHAI 1.5L",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "000232",
+    "error": null,
+    "truth": [
+     {
+      "name": "SỮA THANH TRÙNG LOTHAMILK CÓ ĐƯỜNG",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     },
+     {
+      "name": "CHUỐI CAU",
+      "quantity": 0.886,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_chuoi"
+     }
+    ],
+    "result": [
+     [
+      "SỮA THANH TRÙNG LOTHAMILK CÓ ĐƯỜNG",
+      "ing_sua_tuoi",
+      2000.0,
+      "ml",
+      0.41,
+      true
+     ],
+     [
+      "CHUỐI CAU",
+      "ing_chuoi",
+      886.0,
+      "g",
+      0.94,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "000709",
+    "error": null,
+    "truth": [
+     {
+      "name": "NẠC DĂM HEO NHẬP KHẨU",
+      "quantity": 0.19,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_nac_dam"
+     },
+     {
+      "name": "NẠC HEO XAY",
+      "quantity": 0.422,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_heo_xay"
+     },
+     {
+      "name": "CÁ ĐIỀU HỔNG LÂM SẠCH",
+      "quantity": 0.444,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_ca_dieu_hong"
+     },
+     {
+      "name": "CHUỐI GIA",
+      "quantity": 0.854,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_chuoi"
+     }
+    ],
+    "result": [
+     [
+      "NẠC DĂM HEO NHẬP KHẨU",
+      "ing_thit_nac_dam",
+      190.0,
+      "g",
+      0.87,
+      false
+     ],
+     [
+      "NẠC HEO XAY",
+      "ing_thit_heo_xay",
+      422.0,
+      "g",
+      0.94,
+      false
+     ],
+     [
+      "CÁ ĐIỀU HỒNG LÀM SẠCH",
+      "ing_ca_dieu_hong",
+      444.0,
+      "g",
+      0.89,
+      false
+     ],
+     [
+      "CHUỐI GIÀ",
+      "ing_chuoi",
+      854.0,
+      "g",
+      0.94,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "000828",
+    "error": null,
+    "truth": [
+     {
+      "name": "SỐT MAYONNAISE OTTOGI CHAI 130G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_sot_mayonnaise"
+     },
+     {
+      "name": "SỐT AJI MAYO NGỌT DIU 130G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_sot_mayonnaise"
+     }
+    ],
+    "result": [
+     [
+      "NRT LIFEBOUY CHĂM SÓC DA 450G",
+      null,
+      450.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "SỐT MAYONNAISE OTTOGI CHAI 130G",
+      "ing_sot_mayonnaise",
+      130.0,
+      "g",
+      0.92,
+      false
+     ],
+     [
+      "SỐT AJI MAYO NGỌT DIU 130G",
+      "ing_sot_mayonnaise",
+      130.0,
+      "g",
+      0.71,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001116",
+    "error": null,
+    "truth": [
+     {
+      "name": "ĐƯỜNG KÍNH TRÀNG TOÀN PHÁT QUÊ 20G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_duong"
+     },
+     {
+      "name": "ĐỦI BÒ NHẬP KHẨU",
+      "quantity": 0.278,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_bo"
+     },
+     {
+      "name": "CHÂN GA",
+      "quantity": 0.48,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_chan_ga"
+     }
+    ],
+    "result": [
+     [
+      "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "ing_duong",
+      20.0,
+      "g",
+      0.87,
+      false
+     ],
+     [
+      "ĐÙI BÒ NHẬP KHẨU",
+      "ing_thit_bo",
+      278.0,
+      "g",
+      0.83,
+      false
+     ],
+     [
+      "CHÂN GÀ",
+      "ing_chan_ga",
+      480.0,
+      "g",
+      0.92,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013pnbza",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145013nwksx",
+    "error": null,
+    "truth": [],
+    "result": [
+     [
+      "Bánh Marine Boy vi gà 88G 36g T20 T2",
+      null,
+      36.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001432",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000200",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014fzozs",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_val_145115hjpun",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000684",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "001165",
+    "error": null,
+    "truth": [],
+    "result": [
+     [
+      "Vũ tru song ngư (Lớp học m)",
+      null,
+      2.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001002",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014pzlbd",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014rzbtj",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000212",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014vjvjt",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000589",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000006",
+    "error": null,
+    "truth": [],
+    "result": []
+   }
+  ]
+ }
+}
