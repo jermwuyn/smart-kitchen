@@ -1,0 +1,1202 @@
+[
+  {
+    "canonicalKey": "ing_thit_heo",
+    "nameVi": "Thịt heo",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_thit_ba_chi",
+    "nameVi": "Thịt ba chỉ",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_thit_heo_xay",
+    "nameVi": "Thịt heo xay",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_thit_nac_dam",
+    "nameVi": "Thịt nạc dăm",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_suon_non",
+    "nameVi": "Sườn non",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_suon_heo",
+    "nameVi": "Sườn heo",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_xuong_heo",
+    "nameVi": "Xương heo",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_gio_heo",
+    "nameVi": "Giò heo",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_tai_heo",
+    "nameVi": "Tai heo",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_gan_heo",
+    "nameVi": "Gan heo",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_mo_heo",
+    "nameVi": "Mỡ heo",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_thit_bo",
+    "nameVi": "Thịt bò",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_bap_bo",
+    "nameVi": "Bắp bò",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_thit_bo_xay",
+    "nameVi": "Thịt bò xay",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_thit_ga",
+    "nameVi": "Thịt gà",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_uc_ga",
+    "nameVi": "Ức gà",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_canh_ga",
+    "nameVi": "Cánh gà",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_dui_ga",
+    "nameVi": "Đùi gà",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_chan_ga",
+    "nameVi": "Chân gà",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_thit_vit",
+    "nameVi": "Thịt vịt",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_thit_ech",
+    "nameVi": "Thịt ếch",
+    "category": "Thịt"
+  },
+  {
+    "canonicalKey": "ing_gio_song",
+    "nameVi": "Giò sống",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_cha_lua",
+    "nameVi": "Chả lụa",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_xuc_xich",
+    "nameVi": "Xúc xích",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_lap_xuong",
+    "nameVi": "Lạp xưởng",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_thit_nguoi",
+    "nameVi": "Thịt nguội",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_thit_xong_khoi",
+    "nameVi": "Thịt xông khói",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_cha_bong",
+    "nameVi": "Chà bông",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_cha_ca",
+    "nameVi": "Chả cá",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_kim_chi",
+    "nameVi": "Kim chi",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_trung_ga",
+    "nameVi": "Trứng gà",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_trung_vit",
+    "nameVi": "Trứng vịt",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_trung_cut",
+    "nameVi": "Trứng cút",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_trung_vit_muoi",
+    "nameVi": "Trứng vịt muối",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_sua_tuoi",
+    "nameVi": "Sữa tươi",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_sua_dac",
+    "nameVi": "Sữa đặc",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_sua_chua",
+    "nameVi": "Sữa chua",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_pho_mai",
+    "nameVi": "Phô mai",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_bo_lat",
+    "nameVi": "Bơ lạt",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_kem_whipping",
+    "nameVi": "Kem whipping",
+    "category": "Trứng, sữa"
+  },
+  {
+    "canonicalKey": "ing_tom",
+    "nameVi": "Tôm",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_tom_kho",
+    "nameVi": "Tôm khô",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_muc",
+    "nameVi": "Mực",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ngheu",
+    "nameVi": "Nghêu",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_cua_bien",
+    "nameVi": "Cua biển",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_cua_dong",
+    "nameVi": "Cua đồng",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_oc_buou",
+    "nameVi": "Ốc bươu",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_bach_tuoc",
+    "nameVi": "Bạch tuộc",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_luon",
+    "nameVi": "Lươn",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_loc",
+    "nameVi": "Cá lóc",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_hoi",
+    "nameVi": "Cá hồi",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_dieu_hong",
+    "nameVi": "Cá diêu hồng",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_thac_lac",
+    "nameVi": "Cá thác lác",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_nuc",
+    "nameVi": "Cá nục",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_thu",
+    "nameVi": "Cá thu",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_ngu",
+    "nameVi": "Cá ngừ",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_ro",
+    "nameVi": "Cá rô",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_tram",
+    "nameVi": "Cá trắm",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_chep",
+    "nameVi": "Cá chép",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_basa",
+    "nameVi": "Cá basa",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_ca_rot",
+    "nameVi": "Cà rốt",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_khoai_tay",
+    "nameVi": "Khoai tây",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_khoai_lang",
+    "nameVi": "Khoai lang",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_khoai_mon",
+    "nameVi": "Khoai môn",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_khoai_mi",
+    "nameVi": "Khoai mì",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cu_cai_trang",
+    "nameVi": "Củ cải trắng",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cu_den",
+    "nameVi": "Củ dền",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cu_san",
+    "nameVi": "Củ sắn",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cu_nang",
+    "nameVi": "Củ năng",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cu_sen",
+    "nameVi": "Củ sen",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_su_hao",
+    "nameVi": "Su hào",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_su_su",
+    "nameVi": "Su su",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_ca_chua",
+    "nameVi": "Cà chua",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_dua_leo",
+    "nameVi": "Dưa leo",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bi_do",
+    "nameVi": "Bí đỏ",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bi_dao",
+    "nameVi": "Bí đao",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bi_ngoi",
+    "nameVi": "Bí ngòi",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bau",
+    "nameVi": "Bầu",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_muop",
+    "nameVi": "Mướp",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_kho_qua",
+    "nameVi": "Khổ qua",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_ca_tim",
+    "nameVi": "Cà tím",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_dau_bap",
+    "nameVi": "Đậu bắp",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_dau_que",
+    "nameVi": "Đậu que",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_dau_dua",
+    "nameVi": "Đậu đũa",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_dau_ha_lan",
+    "nameVi": "Đậu hà lan",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bap",
+    "nameVi": "Bắp",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bap_non",
+    "nameVi": "Bắp non",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_ot_chuong",
+    "nameVi": "Ớt chuông",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bap_cai",
+    "nameVi": "Bắp cải",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bap_cai_tim",
+    "nameVi": "Bắp cải tím",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cai_thao",
+    "nameVi": "Cải thảo",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cai_thia",
+    "nameVi": "Cải thìa",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cai_ngot",
+    "nameVi": "Cải ngọt",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cai_be_xanh",
+    "nameVi": "Cải bẹ xanh",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_cai_bo_xoi",
+    "nameVi": "Cải bó xôi",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bong_cai_xanh",
+    "nameVi": "Bông cải xanh",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bong_cai_trang",
+    "nameVi": "Bông cải trắng",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_rau_muong",
+    "nameVi": "Rau muống",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_rau_mong_toi",
+    "nameVi": "Rau mồng tơi",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_rau_den",
+    "nameVi": "Rau dền",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_rau_ngot",
+    "nameVi": "Rau ngót",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_rau_tan_o",
+    "nameVi": "Rau tần ô",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_xa_lach",
+    "nameVi": "Xà lách",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_xa_lach_xoong",
+    "nameVi": "Xà lách xoong",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_gia_do",
+    "nameVi": "Giá đỗ",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_mang_tuoi",
+    "nameVi": "Măng tươi",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_mang_chua",
+    "nameVi": "Măng chua",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_mang_tay",
+    "nameVi": "Măng tây",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bap_chuoi",
+    "nameVi": "Bắp chuối",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_bac_ha",
+    "nameVi": "Bạc hà",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_can_tay",
+    "nameVi": "Cần tây",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_can_tau",
+    "nameVi": "Cần tàu",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_he",
+    "nameVi": "Hẹ",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_hanh_tay",
+    "nameVi": "Hành tây",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_dua_cai_chua",
+    "nameVi": "Dưa cải chua",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_nam_rom",
+    "nameVi": "Nấm rơm",
+    "category": "Nấm"
+  },
+  {
+    "canonicalKey": "ing_nam_huong",
+    "nameVi": "Nấm hương",
+    "category": "Nấm"
+  },
+  {
+    "canonicalKey": "ing_nam_meo",
+    "nameVi": "Nấm mèo",
+    "category": "Nấm"
+  },
+  {
+    "canonicalKey": "ing_nam_kim_cham",
+    "nameVi": "Nấm kim châm",
+    "category": "Nấm"
+  },
+  {
+    "canonicalKey": "ing_nam_dui_ga",
+    "nameVi": "Nấm đùi gà",
+    "category": "Nấm"
+  },
+  {
+    "canonicalKey": "ing_nam_bao_ngu",
+    "nameVi": "Nấm bào ngư",
+    "category": "Nấm"
+  },
+  {
+    "canonicalKey": "ing_nam_mo",
+    "nameVi": "Nấm mỡ",
+    "category": "Nấm"
+  },
+  {
+    "canonicalKey": "ing_hanh_la",
+    "nameVi": "Hành lá",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_hanh_tim",
+    "nameVi": "Hành tím",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_boa_ro",
+    "nameVi": "Boa rô",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_toi",
+    "nameVi": "Tỏi",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_gung",
+    "nameVi": "Gừng",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_rieng",
+    "nameVi": "Riềng",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_nghe",
+    "nameVi": "Nghệ",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_sa",
+    "nameVi": "Sả",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_ot",
+    "nameVi": "Ớt",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_ngo_ri",
+    "nameVi": "Ngò rí",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_ngo_gai",
+    "nameVi": "Ngò gai",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_rau_om",
+    "nameVi": "Rau om",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_rau_ram",
+    "nameVi": "Rau răm",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_hung_que",
+    "nameVi": "Húng quế",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_hung_lui",
+    "nameVi": "Húng lủi",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_tia_to",
+    "nameVi": "Tía tô",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_thi_la",
+    "nameVi": "Thì là",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_la_lot",
+    "nameVi": "Lá lốt",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_la_chanh",
+    "nameVi": "Lá chanh",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_la_dua",
+    "nameVi": "Lá dứa",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_chanh",
+    "nameVi": "Chanh",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_tac",
+    "nameVi": "Tắc",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_thom",
+    "nameVi": "Thơm",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_khe",
+    "nameVi": "Khế",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_me_chua",
+    "nameVi": "Me",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_chuoi",
+    "nameVi": "Chuối",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_tao",
+    "nameVi": "Táo",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_cam",
+    "nameVi": "Cam",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_xoai",
+    "nameVi": "Xoài",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_xoai_xanh",
+    "nameVi": "Xoài xanh",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_dau_tay",
+    "nameVi": "Dâu tây",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_du_du",
+    "nameVi": "Đu đủ",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_dua_hau",
+    "nameVi": "Dưa hấu",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_nho",
+    "nameVi": "Nho",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_trai_bo",
+    "nameVi": "Trái bơ",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_nuoc_dua_tuoi",
+    "nameVi": "Nước dừa tươi",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_dau_hu",
+    "nameVi": "Đậu hũ",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_dau_hu_non",
+    "nameVi": "Đậu hũ non",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_dau_hu_chien",
+    "nameVi": "Đậu hũ chiên",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_tau_hu_ky",
+    "nameVi": "Tàu hũ ky",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_dau_phong",
+    "nameVi": "Đậu phộng",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_dau_xanh",
+    "nameVi": "Đậu xanh",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_dau_do",
+    "nameVi": "Đậu đỏ",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_dau_den",
+    "nameVi": "Đậu đen",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_hat_me",
+    "nameVi": "Mè",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_hat_sen",
+    "nameVi": "Hạt sen",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_hat_dieu",
+    "nameVi": "Hạt điều",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_gao",
+    "nameVi": "Gạo",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_gao_nep",
+    "nameVi": "Gạo nếp",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_com",
+    "nameVi": "Cơm",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_bot_gao",
+    "nameVi": "Bột gạo",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_bot_nep",
+    "nameVi": "Bột nếp",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_bot_mi",
+    "nameVi": "Bột mì",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_bot_nang",
+    "nameVi": "Bột năng",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_bot_bap",
+    "nameVi": "Bột bắp",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_bot_chien_gion",
+    "nameVi": "Bột chiên giòn",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_bot_chien_xu",
+    "nameVi": "Bột chiên xù",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_bun",
+    "nameVi": "Bún",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_mien",
+    "nameVi": "Miến",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_banh_pho",
+    "nameVi": "Bánh phở",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_banh_trang",
+    "nameVi": "Bánh tráng",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_banh_mi",
+    "nameVi": "Bánh mì",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_mi_trung",
+    "nameVi": "Mì trứng",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_mi_goi",
+    "nameVi": "Mì gói",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_mi_y",
+    "nameVi": "Mì ý",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_nui",
+    "nameVi": "Nui",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_hu_tieu",
+    "nameVi": "Hủ tiếu",
+    "category": "Gạo, bột, bún mì"
+  },
+  {
+    "canonicalKey": "ing_duong",
+    "nameVi": "Đường",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_duong_phen",
+    "nameVi": "Đường phèn",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_muoi",
+    "nameVi": "Muối",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_tieu",
+    "nameVi": "Tiêu",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_hat_nem",
+    "nameVi": "Hạt nêm",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_hat_nem_chay",
+    "nameVi": "Hạt nêm chay",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_bot_ngot",
+    "nameVi": "Bột ngọt",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_bot_canh",
+    "nameVi": "Bột canh",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_mam",
+    "nameVi": "Nước mắm",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_tuong",
+    "nameVi": "Nước tương",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_dau_hao",
+    "nameVi": "Dầu hào",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_dau_an",
+    "nameVi": "Dầu ăn",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_dau_me",
+    "nameVi": "Dầu mè",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_dau_dieu",
+    "nameVi": "Dầu điều",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_dau_olive",
+    "nameVi": "Dầu olive",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_giam",
+    "nameVi": "Giấm",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_tuong_ot",
+    "nameVi": "Tương ớt",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_tuong_ca",
+    "nameVi": "Tương cà",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_sot_mayonnaise",
+    "nameVi": "Sốt mayonnaise",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_sa_te",
+    "nameVi": "Sa tế",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_ot_bot",
+    "nameVi": "Ớt bột",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_bot_nghe",
+    "nameVi": "Bột nghệ",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_bot_ca_ri",
+    "nameVi": "Bột cà ri",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_ngu_vi_huong",
+    "nameVi": "Ngũ vị hương",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_hoa_hoi",
+    "nameVi": "Hoa hồi",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_que",
+    "nameVi": "Quế",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_cot_chanh",
+    "nameVi": "Nước cốt chanh",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_cot_dua",
+    "nameVi": "Nước cốt dừa",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_cot_me",
+    "nameVi": "Nước cốt me",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_mau",
+    "nameVi": "Nước màu",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_mam_tom",
+    "nameVi": "Mắm tôm",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_mam_nem",
+    "nameVi": "Mắm nêm",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_mam_ruoc",
+    "nameVi": "Mắm ruốc",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_chao",
+    "nameVi": "Chao",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_mat_ong",
+    "nameVi": "Mật ong",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_ruou_trang",
+    "nameVi": "Rượu trắng",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_hanh_phi",
+    "nameVi": "Hành phi",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_bot_no",
+    "nameVi": "Bột nở",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_men_no",
+    "nameVi": "Men nở",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_vani",
+    "nameVi": "Vani",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_duong_bot",
+    "nameVi": "Đường bột",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_duong_nau",
+    "nameVi": "Đường nâu",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_dua_nao",
+    "nameVi": "Dừa nạo",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_bot_cacao",
+    "nameVi": "Bột cacao",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_chocolate_den",
+    "nameVi": "Chocolate đen",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_muoi_no",
+    "nameVi": "Muối nở",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_kem_pho_mai",
+    "nameVi": "Kem phô mai",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_bot_rau_cau",
+    "nameVi": "Bột rau câu",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_gelatine",
+    "nameVi": "Gelatine",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_bot_tra_xanh",
+    "nameVi": "Bột trà xanh",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_bot_bang",
+    "nameVi": "Bột báng",
+    "category": "Làm bánh"
+  }
+]
