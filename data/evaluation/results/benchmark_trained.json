@@ -30,20 +30,20 @@
    "rejected_images": 0,
    "auto_accepted": 87,
    "auto_accepted_correct": 0.9425,
-   "seconds_median": 1.4976,
-   "seconds_p95": 4.5133,
-   "seconds_max": 6.1007
+   "seconds_median": 1.4406,
+   "seconds_p95": 4.4371,
+   "seconds_max": 6.0752
   },
   "photo": {
    "photos": 160,
    "rejected_images": 0,
    "real_scene": {
     "items": 174,
-    "recall": 0.7644,
-    "precision": 1.0,
-    "wrong_items": 0,
+    "recall": 0.8391,
+    "precision": 0.9865,
+    "wrong_items": 2,
     "unknown_names": 0,
-    "auto_accepted": 107,
+    "auto_accepted": 108,
     "auto_accepted_correct": 1.0
    },
    "single_item": {
@@ -57,16 +57,16 @@
    },
    "all": {
     "items": 282,
-    "recall": 0.8475,
-    "precision": 0.9917,
-    "wrong_items": 2,
+    "recall": 0.8936,
+    "precision": 0.9844,
+    "wrong_items": 4,
     "unknown_names": 0,
-    "auto_accepted": 215,
+    "auto_accepted": 216,
     "auto_accepted_correct": 0.9907
    },
-   "seconds_median": 0.4957,
-   "seconds_p95": 1.5561,
-   "seconds_max": 2.6774
+   "seconds_median": 0.5067,
+   "seconds_p95": 7.1867,
+   "seconds_max": 8.9501
   },
   "name": {
    "names": 178,
@@ -4621,6 +4621,12 @@
       "ing_tao",
       2.0,
       0.89
+     ],
+     [
+      "Cherry tomato",
+      "ing_ca_chua",
+      10.0,
+      0.61
      ]
     ]
    },
@@ -4701,7 +4707,7 @@
       "milk",
       "ing_sua_tuoi",
       3000.0,
-      0.89
+      0.9
      ]
     ]
    },
@@ -4823,7 +4829,7 @@
      [
       "pumpkin",
       "ing_bi_do",
-      12000.0,
+      14400.0,
       0.74
      ],
      [
@@ -4849,7 +4855,7 @@
       "orange",
       "ing_cam",
       1.0,
-      0.76
+      0.75
      ],
      [
       "banana",
@@ -4953,13 +4959,31 @@
       "button mushroom",
       "ing_nam_mo",
       15.0,
-      0.78
+      0.79
+     ],
+     [
+      "cabbage",
+      "ing_bap_cai",
+      900.0,
+      0.45
+     ],
+     [
+      "bell pepper",
+      "ing_ot_chuong",
+      1.0,
+      0.39
      ],
      [
       "pineapple",
       "ing_thom",
       1.0,
       0.64
+     ],
+     [
+      "Green onion",
+      "ing_hanh_la",
+      10.0,
+      0.51
      ]
     ]
    },
@@ -4983,7 +5007,7 @@
       "sweet potato",
       "ing_khoai_lang",
       1.0,
-      0.71
+      0.72
      ]
     ]
    },
@@ -5052,13 +5076,13 @@
       "broccoli",
       "ing_bong_cai_xanh",
       350.0,
-      0.67
+      0.68
      ],
      [
       "tomato",
       "ing_ca_chua",
       5.0,
-      0.9
+      0.89
      ],
      [
       "orange",
@@ -5101,13 +5125,19 @@
       "biscuits",
       "ing_banh_quy",
       48.0,
-      0.68
+      0.66
      ],
      [
       "banana",
       "ing_chuoi",
       1.0,
       0.99
+     ],
+     [
+      "Chocolate",
+      "ing_chocolate_den",
+      100.0,
+      0.54
      ]
     ]
    },
@@ -5140,37 +5170,43 @@
       "beetroot",
       "ing_cu_den",
       1.0,
-      0.73
+      0.74
      ],
      [
       "button mushroom",
       "ing_nam_mo",
       15.0,
-      0.8
+      0.81
      ],
      [
       "leek",
       "ing_boa_ro",
       100.0,
-      0.72
+      0.55
+     ],
+     [
+      "bread",
+      "ing_banh_mi",
+      1.0,
+      0.61
      ],
      [
       "cheese",
       "ing_pho_mai",
       20.0,
-      0.71
+      0.78
      ],
      [
       "broccoli",
       "ing_bong_cai_xanh",
       350.0,
-      0.76
+      0.78
      ],
      [
       "eggs",
       "ing_trung_ga",
       1.0,
-      0.78
+      0.8
      ]
     ]
    },
@@ -5191,19 +5227,31 @@
       "strawberry",
       "ing_dau_tay",
       306.0,
-      0.76
+      0.75
+     ],
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.63
      ],
      [
       "banana",
       "ing_chuoi",
       4.0,
-      0.66
+      0.93
+     ],
+     [
+      "apple",
+      "ing_tao",
+      4.0,
+      0.73
      ],
      [
       "pineapple",
       "ing_thom",
       1.0,
-      0.76
+      0.99
      ]
     ]
    },
@@ -5333,6 +5381,18 @@
       "ing_tao",
       1.0,
       0.91
+     ],
+     [
+      "Green beans",
+      "ing_dau_que",
+      24.0,
+      0.63
+     ],
+     [
+      "Cheese",
+      "ing_pho_mai",
+      20.0,
+      0.49
      ]
     ]
    },
@@ -5356,7 +5416,7 @@
       "banana",
       "ing_chuoi",
       3.0,
-      0.98
+      0.99
      ],
      [
       "grapes",
@@ -5382,13 +5442,19 @@
       "banana",
       "ing_chuoi",
       20.0,
-      0.94
+      0.93
      ],
      [
       "cucumber",
       "ing_dua_leo",
       20.0,
-      0.76
+      0.78
+     ],
+     [
+      "Potato",
+      "ing_khoai_tay",
+      15.0,
+      0.56
      ]
     ]
    },
@@ -5412,31 +5478,31 @@
       "orange",
       "ing_cam",
       4.0,
-      0.77
+      0.76
      ],
      [
       "lime",
       "ing_chanh",
       3.0,
-      0.73
+      0.72
      ],
      [
       "banana",
       "ing_chuoi",
-      11.0,
+      12.0,
       0.97
      ],
      [
       "apple",
       "ing_tao",
       12.0,
-      0.62
+      0.64
      ],
      [
       "pineapple",
       "ing_thom",
       3.0,
-      0.95
+      0.96
      ],
      [
       "grapes",
@@ -5522,13 +5588,31 @@
       "onion",
       "ing_hanh_tay",
       1.0,
-      0.7
+      0.71
+     ],
+     [
+      "potato",
+      "ing_khoai_tay",
+      1.0,
+      0.57
+     ],
+     [
+      "apple",
+      "ing_tao",
+      4.0,
+      0.6
+     ],
+     [
+      "lettuce",
+      "ing_xa_lach",
+      500.0,
+      0.6
      ],
      [
       "zucchini",
       "ing_bi_ngoi",
       1.0,
-      0.65
+      0.66
      ],
      [
       "avocado",
@@ -5537,10 +5621,10 @@
       0.84
      ],
      [
-      "strawberry",
+      "Strawberry",
       "ing_dau_tay",
       18.0,
-      0.98
+      0.66
      ]
     ]
    },
@@ -5603,7 +5687,13 @@
       "bell pepper",
       "ing_ot_chuong",
       1.0,
-      0.78
+      0.77
+     ],
+     [
+      "Orange",
+      "ing_cam",
+      2.0,
+      0.54
      ]
     ]
    },
@@ -5638,13 +5728,13 @@
       "avocado",
       "ing_trai_bo",
       1.0,
-      0.9
+      0.91
      ],
      [
       "mango",
       "ing_xoai",
       1.0,
-      0.64
+      0.62
      ]
     ]
    },
@@ -5659,7 +5749,7 @@
      [
       "bell pepper",
       "ing_ot_chuong",
-      17.0,
+      18.0,
       0.99
      ]
     ]
@@ -5686,7 +5776,7 @@
       "broccoli",
       "ing_bong_cai_xanh",
       1400.0,
-      0.76
+      0.75
      ],
      [
       "carrot",
@@ -5715,7 +5805,7 @@
       "carrot",
       "ing_ca_rot",
       20.0,
-      0.9
+      0.89
      ],
      [
       "onion",
@@ -5897,6 +5987,18 @@
       "ing_xa_lach",
       250.0,
       0.72
+     ],
+     [
+      "Broccoli",
+      "ing_bong_cai_xanh",
+      700.0,
+      0.53
+     ],
+     [
+      "Chili pepper",
+      "ing_ot",
+      8.0,
+      0.49
      ]
     ]
    },
@@ -5925,6 +6027,12 @@
       "ing_can_tay",
       300.0,
       0.78
+     ],
+     [
+      "Carrot",
+      "ing_ca_rot",
+      3.0,
+      0.63
      ]
     ]
    },
@@ -5970,7 +6078,7 @@
       "carrot",
       "ing_ca_rot",
       12.0,
-      0.81
+      0.8
      ],
      [
       "celery",
@@ -5988,13 +6096,19 @@
       "cucumber",
       "ing_dua_leo",
       3.0,
-      0.73
+      0.74
      ],
      [
       "beetroot",
       "ing_cu_den",
       1.0,
       0.96
+     ],
+     [
+      "Parsley",
+      "ing_ngo_tay",
+      40.0,
+      0.56
      ]
     ]
    },
@@ -6011,7 +6125,7 @@
       "kiwi",
       "ing_kiwi",
       3.0,
-      0.97
+      0.98
      ],
      [
       "apple",
@@ -6098,7 +6212,19 @@
       "grapes",
       "ing_nho",
       10000.0,
-      0.96
+      0.97
+     ],
+     [
+      "Watermelon",
+      "ing_dua_hau",
+      1.0,
+      0.57
+     ],
+     [
+      "Mango",
+      "ing_xoai",
+      1.0,
+      0.51
      ]
     ]
    },
@@ -6184,7 +6310,25 @@
       "celery",
       "ing_can_tay",
       1200.0,
-      0.73
+      0.7
+     ],
+     [
+      "Broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.68
+     ],
+     [
+      "Cauliflower",
+      "ing_bong_cai_trang",
+      600.0,
+      0.67
+     ],
+     [
+      "Cabbage",
+      "ing_bap_cai",
+      900.0,
+      0.6
      ]
     ]
    },
@@ -6582,7 +6726,7 @@
       "zucchini",
       "ing_bi_ngoi",
       1.0,
-      0.94
+      0.95
      ]
     ]
    },
@@ -6710,7 +6854,7 @@
       "wheat flour",
       "ing_bot_mi",
       1.0,
-      1.0
+      0.99
      ]
     ]
    },
@@ -6742,7 +6886,7 @@
       "sugar",
       "ing_duong",
       1.0,
-      0.91
+      0.9
      ]
     ]
    },
@@ -6966,7 +7110,7 @@
       "chili",
       "ing_ot",
       8.0,
-      1.0
+      0.99
      ]
     ]
    },
@@ -7062,7 +7206,7 @@
       "green mango",
       "ing_xoai_xanh",
       1.0,
-      0.95
+      0.94
      ]
     ]
    },
@@ -7206,7 +7350,7 @@
       "grass carp",
       "ing_ca_tram",
       400.0,
-      0.93
+      0.92
      ]
     ]
    },
@@ -7286,7 +7430,7 @@
       "carp",
       "ing_ca_chep",
       900.0,
-      0.81
+      0.83
      ]
     ]
    },
@@ -7350,7 +7494,7 @@
       "salmon",
       "ing_ca_hoi",
       200.0,
-      1.0
+      0.99
      ]
     ]
    },
@@ -7574,7 +7718,7 @@
       "green peas",
       "ing_dau_ha_lan",
       5.0,
-      1.0
+      0.99
      ]
     ]
    },
@@ -7686,7 +7830,7 @@
       "cilantro",
       "ing_ngo_ri",
       40.0,
-      1.0
+      0.99
      ]
     ]
    },

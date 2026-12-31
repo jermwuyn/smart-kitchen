@@ -112,7 +112,7 @@ class AiService:
             raise FileNotFoundError(lora[viec])
         if self._vm is None:
             dung = {v: d for v, d in lora.items() if "trained" in self.ch[v] and (d / "adapter_config.json").exists()}
-            self._vm = LocalReader(VisionModel(dung), self.ch["models_dir"])
+            self._vm = LocalReader(VisionModel(dung), self.ch["models_dir"], self.ch.get("second_look"))
         if ban == "base":
             return lambda anh, v, r=self._vm: r(anh, v, goc=True)
         return self._vm

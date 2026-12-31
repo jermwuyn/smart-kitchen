@@ -170,3 +170,25 @@ def test_loc_khong_bo_nham_do_an(ten):
                                  "Túi nilon", "Dầu gội Clear 650g", "Nước rửa chén Sunlight"])
 def test_loc_hang_khong_phai_do_an(ten):
     assert khong_phai_do_an(ten)
+
+
+def test_nhin_lai_chi_khi_nhieu_mon_va_luon_can_xem_lai(tmp_path):
+    from ai_service.readers import LocalReader
+
+    class GiaLap:
+        adapters = {"photo": "x"}
+        so = 2
+
+        def doc_anh(self, ds, viec, goc=False):
+            return [[{"name": m, "ingredient_id": m, "quantity": 1, "p": 0.99} for m in ("ing_ca_chua", "ing_ca_rot")[:self.so]]]
+
+        def nhin_lai(self, anh, da_co):
+            return [{"name": "egg", "ingredient_id": "ing_trung_ga", "quantity": 1, "p": 0.9, "yes": 0.99},
+                    {"name": "x", "ingredient_id": "ing_tom", "quantity": 1, "p": 0.9, "yes": 0.4}]
+
+    vm = GiaLap()
+    doc = LocalReader(vm, tmp_path, {"min_items": 2, "confirm": 0.7})
+    kq = doc(None, "photo")
+    assert [m["ingredient_id"] for m in kq] == ["ing_ca_chua", "ing_ca_rot", "ing_trung_ga"] and kq[-1]["p"] < 0.75
+    vm.so = 1
+    assert len(doc(None, "photo")) == 1

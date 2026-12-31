@@ -9,7 +9,7 @@ import re
 
 from PIL import Image
 
-from .ingredients import ma_tu_ten_anh
+from .ingredients import ma_tu_ten_anh, tu_dien
 
 MODEL_GOC = "Qwen/Qwen3.5-2B"
 O_VUONG = 32  # model chia ảnh thành các ô 32x32
@@ -169,7 +169,41 @@ class VisionModel:
             kq.append((tok.decode(ids), chac))
         return kq
 
-    def doc_anh(self, ds_anh, viec, toi_da=700, goc=False):
+    def doc_anh(self, ds_anh, viec, toi_da=None, goc=False):
         """Nhận danh sách ảnh PIL, trả về danh sách món của từng ảnh."""
+        toi_da = toi_da or {"receipt": 700, "photo": 250}[viec]  # chặn model gốc lặp lại mãi một tên
         ds = [tin_nhan(thu_nho(a, viec), viec) for a in ds_anh]
         return [doc_tra_loi(viec, chu, chac) for chu, chac in self.hoi(ds, None if goc else viec, toi_da)]
+
+    def xac_nhan(self, anh, ten):
+        """Hỏi model gốc từng món "có thấy rõ X không?", trả xác suất "Yes" của từng món."""
+        torch, ra = self.torch, []
+        yes, no = (self.xu_ly.tokenizer.encode(t, add_special_tokens=False)[0] for t in ("Yes", "No"))
+        for i in range(0, len(ten), 6):
+            tn = [[{"role": "user", "content": [
+                {"type": "image", "image": anh},
+                {"type": "text", "text": f"Is there real {t} clearly visible in this photo? Answer Yes or No."}]}]
+                for t in ten[i:i + 6]]
+            vao = self.dau_vao(tn).to(self.may)
+            with torch.inference_mode():
+                cuoi = self.model(**vao, logits_to_keep=1).logits[:, -1].float()
+            ra += torch.softmax(cuoi[:, [yes, no]], -1)[:, 0].tolist()
+        return ra
+
+    def nhin_lai(self, anh, da_co):
+        """Nhìn lại bằng model gốc để tìm món bản đã học bỏ sót trong cảnh nhiều món.
+
+        Trả các món chưa có trong da_co, kèm "yes": xác suất model gốc xác nhận có thấy món đó.
+        """
+        them = {m["ingredient_id"]: m for m in self.doc_anh([anh], "photo", toi_da=110, goc=True)[0]
+                if m["ingredient_id"] and m["ingredient_id"] not in da_co}
+        if not them:
+            return []
+        self.gop(None)
+        ten = [tu_dien()[ma]["nameEn"] for ma in them]
+        if self.adapters:
+            with self.model.disable_adapter():
+                p = self.xac_nhan(thu_nho(anh, "photo"), ten)
+        else:
+            p = self.xac_nhan(thu_nho(anh, "photo"), ten)
+        return [{**m, "yes": x} for m, x in zip(them.values(), p)]

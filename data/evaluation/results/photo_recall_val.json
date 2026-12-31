@@ -1,0 +1,3482 @@
+{
+ "lvis/9511": {
+  "label": [
+   "ing_chuoi",
+   "ing_kiwi",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chuoi",
+   "ing_kiwi",
+   "ing_tao"
+  ],
+  "second_look": []
+ },
+ "lvis/9768": {
+  "label": [
+   "ing_chanh",
+   "ing_chuoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chanh",
+   "ing_chuoi"
+  ],
+  "second_look": []
+ },
+ "lvis/11527": {
+  "label": [
+   "ing_ca_chua",
+   "ing_trung_ga"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_chua",
+   "ing_trung_ga"
+  ],
+  "second_look": []
+ },
+ "lvis/26812": {
+  "label": [
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chanh",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "second_look": [
+   [
+    "ing_cam",
+    0.095,
+    0.12
+   ]
+  ]
+ },
+ "lvis/28582": {
+  "label": [
+   "ing_bong_cai_xanh",
+   "ing_hanh_la"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bong_cai_xanh",
+   "ing_hanh_la"
+  ],
+  "second_look": [
+   [
+    "ing_hanh_tay",
+    0.679,
+    0.102
+   ]
+  ]
+ },
+ "lvis/38933": {
+  "label": [
+   "ing_bong_cai_xanh",
+   "ing_ca_rot",
+   "ing_can_tay",
+   "ing_tao"
+  ],
+  "added_by_model": [
+   "ing_xa_lach"
+  ],
+  "trained": [
+   "ing_ca_rot",
+   "ing_tao"
+  ],
+  "second_look": [
+   [
+    "ing_bi_do",
+    0.223,
+    0.182
+   ],
+   [
+    "ing_bong_cai_xanh",
+    0.679,
+    0.271
+   ],
+   [
+    "ing_can_tay",
+    0.798,
+    0.4
+   ],
+   [
+    "ing_hanh_tay",
+    0.881,
+    0.308
+   ],
+   [
+    "ing_cu_cai_trang",
+    0.469,
+    0.394
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.622,
+    0.307
+   ]
+  ]
+ },
+ "lvis/42215": {
+  "label": [
+   "ing_cam",
+   "ing_chanh"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cam",
+   "ing_chanh"
+  ],
+  "second_look": []
+ },
+ "lvis/64779": {
+  "label": [
+   "ing_bong_cai_xanh",
+   "ing_ca_rot",
+   "ing_can_tay",
+   "ing_dua_leo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bong_cai_xanh",
+   "ing_ca_rot",
+   "ing_can_tay"
+  ],
+  "second_look": [
+   [
+    "ing_dua_leo",
+    0.893,
+    0.291
+   ]
+  ]
+ },
+ "lvis/76349": {
+  "label": [
+   "ing_cam"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cam"
+  ],
+  "second_look": []
+ },
+ "lvis/78827": {
+  "label": [
+   "ing_chuoi",
+   "ing_trai_bo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chuoi",
+   "ing_trai_bo"
+  ],
+  "second_look": [
+   [
+    "ing_xoai",
+    0.852,
+    0.9
+   ],
+   [
+    "ing_cam",
+    0.562,
+    0.69
+   ],
+   [
+    "ing_thom",
+    0.0,
+    0.045
+   ],
+   [
+    "ing_du_du",
+    0.026,
+    0.104
+   ],
+   [
+    "ing_dua_tuoi",
+    0.008,
+    0.106
+   ]
+  ]
+ },
+ "lvis/104355": {
+  "label": [
+   "ing_bap",
+   "ing_bong_cai_xanh",
+   "ing_ca_chua",
+   "ing_nam_mo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bap",
+   "ing_nam_mo"
+  ],
+  "second_look": [
+   [
+    "ing_bong_cai_xanh",
+    0.867,
+    0.374
+   ],
+   [
+    "ing_ca_chua",
+    0.835,
+    0.125
+   ],
+   [
+    "ing_ca_tim",
+    0.042,
+    0.173
+   ]
+  ]
+ },
+ "lvis/107144": {
+  "label": [
+   "ing_thit_nguoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_pho_mai"
+  ],
+  "second_look": [
+   [
+    "ing_muoi",
+    0.245,
+    0.078
+   ],
+   [
+    "ing_khoai_tay",
+    0.016,
+    0.03
+   ],
+   [
+    "ing_toi",
+    0.042,
+    0.124
+   ],
+   [
+    "ing_hanh_tay",
+    0.053,
+    0.119
+   ],
+   [
+    "ing_banh_mi",
+    0.023,
+    0.048
+   ],
+   [
+    "ing_bo_lat",
+    0.107,
+    0.079
+   ],
+   [
+    "ing_trung_ga",
+    0.095,
+    0.087
+   ],
+   [
+    "ing_sua_tuoi",
+    0.085,
+    0.057
+   ],
+   [
+    "ing_sua_chua",
+    0.182,
+    0.055
+   ]
+  ]
+ },
+ "lvis/110493": {
+  "label": [
+   "ing_hanh_la",
+   "ing_trung_ga"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_banh_mi",
+   "ing_trung_ga"
+  ],
+  "second_look": []
+ },
+ "lvis/114259": {
+  "label": [
+   "ing_chuoi",
+   "ing_dau_tay",
+   "ing_nho"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chuoi",
+   "ing_dau_tay",
+   "ing_nho",
+   "ing_pho_mai"
+  ],
+  "second_look": [
+   [
+    "ing_thit_ga",
+    0.042,
+    0.375
+   ]
+  ]
+ },
+ "lvis/133050": {
+  "label": [
+   "ing_ca_rot",
+   "ing_can_tay",
+   "ing_hanh_tay"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_rot",
+   "ing_can_tay"
+  ],
+  "second_look": [
+   [
+    "ing_hanh_tay",
+    0.852,
+    0.65
+   ],
+   [
+    "ing_khoai_tay",
+    0.002,
+    0.057
+   ]
+  ]
+ },
+ "lvis/139099": {
+  "label": [
+   "ing_dua_hau"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dua_hau"
+  ],
+  "second_look": [
+   [
+    "ing_tao",
+    0.531,
+    0.261
+   ],
+   [
+    "ing_chuoi",
+    0.349,
+    0.145
+   ]
+  ]
+ },
+ "lvis/143557": {
+  "label": [
+   "ing_bap",
+   "ing_ca_rot"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bap",
+   "ing_ca_rot"
+  ],
+  "second_look": [
+   [
+    "ing_bi_do",
+    0.679,
+    0.202
+   ]
+  ]
+ },
+ "lvis/145155": {
+  "label": [
+   "ing_bong_cai_xanh",
+   "ing_nho"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bong_cai_xanh",
+   "ing_khoai_tay"
+  ],
+  "second_look": [
+   [
+    "ing_gao",
+    0.679,
+    0.288
+   ]
+  ]
+ },
+ "lvis/162213": {
+  "label": [
+   "ing_ca_rot",
+   "ing_hanh_tay"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_rot",
+   "ing_hanh_tay"
+  ],
+  "second_look": []
+ },
+ "lvis/165162": {
+  "label": [
+   "ing_trung_ga"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_trung_ga"
+  ],
+  "second_look": []
+ },
+ "lvis/178520": {
+  "label": [
+   "ing_ca_rot",
+   "ing_thit_nguoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_rot",
+   "ing_thit_nguoi"
+  ],
+  "second_look": []
+ },
+ "lvis/184590": {
+  "label": [
+   "ing_ca_rot",
+   "ing_xa_lach"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_rot",
+   "ing_xa_lach"
+  ],
+  "second_look": [
+   [
+    "ing_hanh_tay",
+    0.531,
+    0.185
+   ],
+   [
+    "ing_cu_cai_trang",
+    0.469,
+    0.233
+   ],
+   [
+    "ing_hanh_la",
+    0.915,
+    0.071
+   ],
+   [
+    "ing_ngo_tay",
+    0.777,
+    0.117
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.378,
+    0.104
+   ],
+   [
+    "ing_khoai_tay",
+    0.033,
+    0.071
+   ],
+   [
+    "ing_bong_cai_xanh",
+    0.5,
+    0.072
+   ],
+   [
+    "ing_bap_cai",
+    0.798,
+    0.039
+   ],
+   [
+    "ing_toi",
+    0.047,
+    0.103
+   ]
+  ]
+ },
+ "lvis/186586": {
+  "label": [
+   "ing_ca_rot",
+   "ing_khoai_tay"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_rot",
+   "ing_khoai_tay"
+  ],
+  "second_look": [
+   [
+    "ing_tao",
+    0.378,
+    0.751
+   ]
+  ]
+ },
+ "lvis/190805": {
+  "label": [
+   "ing_xa_lach"
+  ],
+  "added_by_model": [
+   "ing_chuoi"
+  ],
+  "trained": [
+   "ing_xa_lach"
+  ],
+  "second_look": [
+   [
+    "ing_chuoi",
+    0.932,
+    0.615
+   ],
+   [
+    "ing_ca_tim",
+    0.777,
+    0.165
+   ],
+   [
+    "ing_dua_leo",
+    0.777,
+    0.106
+   ],
+   [
+    "ing_hanh_tay",
+    0.651,
+    0.09
+   ],
+   [
+    "ing_cu_cai_trang",
+    0.867,
+    0.227
+   ],
+   [
+    "ing_dau_que",
+    0.852,
+    0.031
+   ],
+   [
+    "ing_bap_cai",
+    0.5,
+    0.063
+   ],
+   [
+    "ing_ca_chua",
+    0.562,
+    0.131
+   ],
+   [
+    "ing_tao",
+    0.562,
+    0.198
+   ],
+   [
+    "ing_thom",
+    0.378,
+    0.11
+   ],
+   [
+    "ing_khoai_tay",
+    0.095,
+    0.1
+   ],
+   [
+    "ing_ca_rot",
+    0.068,
+    0.132
+   ],
+   [
+    "ing_bong_cai_trang",
+    0.095,
+    0.054
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.593,
+    0.127
+   ],
+   [
+    "ing_bong_cai_xanh",
+    0.245,
+    0.105
+   ],
+   [
+    "ing_dau_ha_lan",
+    0.731,
+    0.052
+   ]
+  ]
+ },
+ "lvis/192301": {
+  "label": [
+   "ing_cam",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cam",
+   "ing_tao"
+  ],
+  "second_look": [
+   [
+    "ing_chanh",
+    0.407,
+    0.113
+   ],
+   [
+    "ing_thom",
+    0.0,
+    0.046
+   ],
+   [
+    "ing_xoai",
+    0.001,
+    0.053
+   ],
+   [
+    "ing_trai_bo",
+    0.0,
+    0.065
+   ],
+   [
+    "ing_ca_chua",
+    0.002,
+    0.115
+   ],
+   [
+    "ing_hanh_tay",
+    0.0,
+    0.152
+   ],
+   [
+    "ing_toi",
+    0.0,
+    0.399
+   ],
+   [
+    "ing_khoai_tay",
+    0.0,
+    0.284
+   ],
+   [
+    "ing_ca_rot",
+    0.0,
+    0.292
+   ],
+   [
+    "ing_can_tay",
+    0.0,
+    0.242
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.001,
+    0.253
+   ],
+   [
+    "ing_bong_cai_xanh",
+    0.0,
+    0.44
+   ],
+   [
+    "ing_bong_cai_trang",
+    0.0,
+    0.252
+   ],
+   [
+    "ing_bap_cai",
+    0.0,
+    0.193
+   ],
+   [
+    "ing_dua_leo",
+    0.0,
+    0.092
+   ],
+   [
+    "ing_bi_ngoi",
+    0.004,
+    0.206
+   ]
+  ]
+ },
+ "lvis/199958": {
+  "label": [
+   "ing_ca_rot",
+   "ing_cam",
+   "ing_hanh_la",
+   "ing_sua_chua"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_rot",
+   "ing_cam"
+  ],
+  "second_look": [
+   [
+    "ing_boa_ro",
+    0.881,
+    0.314
+   ],
+   [
+    "ing_bo_lat",
+    0.531,
+    0.049
+   ],
+   [
+    "ing_sua_chua",
+    0.679,
+    0.106
+   ],
+   [
+    "ing_muoi",
+    0.593,
+    0.112
+   ],
+   [
+    "ing_tieu",
+    0.182,
+    0.429
+   ],
+   [
+    "ing_dau_an",
+    0.003,
+    0.089
+   ]
+  ]
+ },
+ "lvis/208304": {
+  "label": [
+   "ing_ca_rot",
+   "ing_dau_olive",
+   "ing_hanh_tay",
+   "ing_ot_chuong"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_rot",
+   "ing_hanh_tay",
+   "ing_ot_chuong"
+  ],
+  "second_look": [
+   [
+    "ing_nam_mo",
+    0.531,
+    0.353
+   ],
+   [
+    "ing_toi",
+    0.622,
+    0.448
+   ],
+   [
+    "ing_dau_ha_lan",
+    0.818,
+    0.232
+   ],
+   [
+    "ing_dau_olive",
+    0.755,
+    0.343
+   ],
+   [
+    "ing_giam",
+    0.407,
+    0.186
+   ],
+   [
+    "ing_nuoc_tuong",
+    0.438,
+    0.219
+   ],
+   [
+    "ing_ruou_vang",
+    0.777,
+    0.109
+   ],
+   [
+    "ing_hung_que",
+    0.002,
+    0.032
+   ],
+   [
+    "ing_muoi",
+    0.029,
+    0.084
+   ],
+   [
+    "ing_tieu",
+    0.006,
+    0.351
+   ],
+   [
+    "ing_bo_lat",
+    0.007,
+    0.079
+   ]
+  ]
+ },
+ "lvis/217448": {
+  "label": [
+   "ing_ca_rot",
+   "ing_hanh_la",
+   "ing_khoai_tay"
+  ],
+  "added_by_model": [
+   "ing_boa_ro",
+   "ing_khoai_lang",
+   "ing_ngo_tay"
+  ],
+  "trained": [
+   "ing_boa_ro",
+   "ing_ca_rot",
+   "ing_hanh_tay",
+   "ing_khoai_lang",
+   "ing_khoai_tay"
+  ],
+  "second_look": [
+   [
+    "ing_ngo_tay",
+    0.905,
+    0.139
+   ],
+   [
+    "ing_toi",
+    0.076,
+    0.213
+   ],
+   [
+    "ing_hanh_tim",
+    0.777,
+    0.108
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.407,
+    0.104
+   ]
+  ]
+ },
+ "lvis/254431": {
+  "label": [
+   "ing_ca_tim",
+   "ing_cam",
+   "ing_chanh",
+   "ing_chuoi",
+   "ing_dua_leo",
+   "ing_gung",
+   "ing_trai_bo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_tim",
+   "ing_chuoi",
+   "ing_gung"
+  ],
+  "second_look": [
+   [
+    "ing_cam",
+    0.867,
+    0.566
+   ],
+   [
+    "ing_chanh",
+    0.245,
+    0.233
+   ],
+   [
+    "ing_toi",
+    0.777,
+    0.482
+   ],
+   [
+    "ing_trai_bo",
+    0.706,
+    0.233
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.852,
+    0.435
+   ],
+   [
+    "ing_dua_leo",
+    0.706,
+    0.44
+   ],
+   [
+    "ing_cu_cai_trang",
+    0.245,
+    0.5
+   ],
+   [
+    "ing_hung_que",
+    0.562,
+    0.357
+   ],
+   [
+    "ing_tao",
+    0.706,
+    0.251
+   ],
+   [
+    "ing_khoai_tay",
+    0.005,
+    0.187
+   ],
+   [
+    "ing_hanh_tay",
+    0.037,
+    0.121
+   ]
+  ]
+ },
+ "lvis/294346": {
+  "label": [
+   "ing_sua_tuoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_sua_tuoi"
+  ],
+  "second_look": []
+ },
+ "lvis/298629": {
+  "label": [
+   "ing_bi_do"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bi_do"
+  ],
+  "second_look": [
+   [
+    "ing_cam",
+    0.349,
+    0.234
+   ],
+   [
+    "ing_khoai_tay",
+    0.002,
+    0.069
+   ],
+   [
+    "ing_ca_rot",
+    0.002,
+    0.172
+   ],
+   [
+    "ing_hanh_tay",
+    0.009,
+    0.198
+   ],
+   [
+    "ing_toi",
+    0.023,
+    0.444
+   ],
+   [
+    "ing_ca_chua",
+    0.011,
+    0.142
+   ],
+   [
+    "ing_dua_leo",
+    0.002,
+    0.107
+   ],
+   [
+    "ing_xa_lach",
+    0.001,
+    0.063
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.018,
+    0.49
+   ],
+   [
+    "ing_bong_cai_xanh",
+    0.012,
+    0.437
+   ],
+   [
+    "ing_bong_cai_trang",
+    0.002,
+    0.389
+   ],
+   [
+    "ing_bap_cai",
+    0.001,
+    0.181
+   ],
+   [
+    "ing_bap",
+    0.012,
+    0.227
+   ],
+   [
+    "ing_tieu",
+    0.294,
+    0.172
+   ]
+  ]
+ },
+ "lvis/318618": {
+  "label": [
+   "ing_cam",
+   "ing_chanh"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cam",
+   "ing_chanh"
+  ],
+  "second_look": []
+ },
+ "lvis/323475": {
+  "label": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "second_look": [
+   [
+    "ing_xoai",
+    0.076,
+    0.247
+   ]
+  ]
+ },
+ "lvis/332122": {
+  "label": [
+   "ing_chanh"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "second_look": [
+   [
+    "ing_khoai_tay",
+    0.006,
+    0.209
+   ],
+   [
+    "ing_ca_chua",
+    0.002,
+    0.146
+   ]
+  ]
+ },
+ "lvis/344259": {
+  "label": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_tao",
+   "ing_trung_ga"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "second_look": []
+ },
+ "lvis/347405": {
+  "label": [
+   "ing_banh_mi",
+   "ing_trai_bo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_trai_bo"
+  ],
+  "second_look": []
+ },
+ "lvis/349017": {
+  "label": [
+   "ing_bo_dau_phong"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bo_dau_phong"
+  ],
+  "second_look": [
+   [
+    "ing_bot_mi",
+    0.016,
+    0.083
+   ],
+   [
+    "ing_muoi",
+    0.02,
+    0.154
+   ],
+   [
+    "ing_duong",
+    0.095,
+    0.408
+   ],
+   [
+    "ing_banh_mi",
+    0.731,
+    0.095
+   ],
+   [
+    "ing_trung_ga",
+    0.009,
+    0.063
+   ],
+   [
+    "ing_bo_lat",
+    0.165,
+    0.16
+   ],
+   [
+    "ing_sua_tuoi",
+    0.018,
+    0.094
+   ],
+   [
+    "ing_dau_an",
+    0.009,
+    0.058
+   ],
+   [
+    "ing_khoai_tay",
+    0.001,
+    0.081
+   ],
+   [
+    "ing_hanh_tay",
+    0.005,
+    0.123
+   ],
+   [
+    "ing_ca_rot",
+    0.004,
+    0.217
+   ],
+   [
+    "ing_ca_chua",
+    0.001,
+    0.202
+   ]
+  ]
+ },
+ "lvis/353055": {
+  "label": [
+   "ing_chanh",
+   "ing_kiwi",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chanh",
+   "ing_kiwi",
+   "ing_tao"
+  ],
+  "second_look": []
+ },
+ "lvis/355589": {
+  "label": [
+   "ing_banh_mi",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_banh_mi",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "second_look": [
+   [
+    "ing_pho_mai",
+    0.294,
+    0.155
+   ],
+   [
+    "ing_gao",
+    0.378,
+    0.139
+   ],
+   [
+    "ing_dau_hu",
+    0.014,
+    0.023
+   ],
+   [
+    "ing_sua_chua",
+    0.5,
+    0.252
+   ],
+   [
+    "ing_bi_ngoi",
+    0.0,
+    0.071
+   ]
+  ]
+ },
+ "lvis/362306": {
+  "label": [
+   "ing_dau_que"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_que"
+  ],
+  "second_look": []
+ },
+ "lvis/368679": {
+  "label": [
+   "ing_bo_lat"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bo_lat",
+   "ing_cam"
+  ],
+  "second_look": [
+   [
+    "ing_chuoi",
+    0.867,
+    0.394
+   ],
+   [
+    "ing_thit_xong_khoi",
+    0.852,
+    0.25
+   ],
+   [
+    "ing_bo_dau_phong",
+    0.011,
+    0.047
+   ],
+   [
+    "ing_nuoc_tuong",
+    0.003,
+    0.019
+   ]
+  ]
+ },
+ "lvis/372058": {
+  "label": [
+   "ing_chuoi",
+   "ing_sua_tuoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chuoi",
+   "ing_sua_tuoi"
+  ],
+  "second_look": []
+ },
+ "lvis/372966": {
+  "label": [
+   "ing_bi_ngoi",
+   "ing_ca_rot",
+   "ing_ca_tim",
+   "ing_ot_chuong"
+  ],
+  "added_by_model": [
+   "ing_ca_chua",
+   "ing_dau_tay",
+   "ing_xa_lach"
+  ],
+  "trained": [
+   "ing_bi_ngoi",
+   "ing_ca_chua",
+   "ing_ca_rot",
+   "ing_ca_tim",
+   "ing_dau_tay",
+   "ing_dua_leo",
+   "ing_xa_lach"
+  ],
+  "second_look": []
+ },
+ "lvis/374451": {
+  "label": [
+   "ing_banh_mi",
+   "ing_ca_chua",
+   "ing_ca_hoi",
+   "ing_trung_ga",
+   "ing_xa_lach"
+  ],
+  "added_by_model": [
+   "ing_ngo_tay"
+  ],
+  "trained": [
+   "ing_banh_mi",
+   "ing_ca_chua",
+   "ing_trung_ga"
+  ],
+  "second_look": [
+   [
+    "ing_xa_lach",
+    0.893,
+    0.207
+   ],
+   [
+    "ing_ngo_tay",
+    0.947,
+    0.332
+   ],
+   [
+    "ing_muoi",
+    0.107,
+    0.113
+   ],
+   [
+    "ing_dau_an",
+    0.003,
+    0.096
+   ],
+   [
+    "ing_toi",
+    0.005,
+    0.057
+   ],
+   [
+    "ing_hanh_tay",
+    0.004,
+    0.061
+   ],
+   [
+    "ing_khoai_tay",
+    0.0,
+    0.062
+   ],
+   [
+    "ing_ca_rot",
+    0.0,
+    0.102
+   ],
+   [
+    "ing_can_tay",
+    0.029,
+    0.107
+   ],
+   [
+    "ing_dua_leo",
+    0.001,
+    0.052
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.294,
+    0.111
+   ],
+   [
+    "ing_bong_cai_xanh",
+    0.029,
+    0.101
+   ],
+   [
+    "ing_mang_tay",
+    0.002,
+    0.174
+   ],
+   [
+    "ing_bong_cai_trang",
+    0.0,
+    0.054
+   ],
+   [
+    "ing_bap_cai",
+    0.068,
+    0.093
+   ],
+   [
+    "ing_cu_cai_trang",
+    0.005,
+    0.121
+   ],
+   [
+    "ing_cu_den",
+    0.01,
+    0.113
+   ]
+  ]
+ },
+ "lvis/381031": {
+  "label": [
+   "ing_bo_dau_phong",
+   "ing_sua_chua",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bo_dau_phong",
+   "ing_tao"
+  ],
+  "second_look": [
+   [
+    "ing_sua_chua",
+    0.679,
+    0.264
+   ],
+   [
+    "ing_banh_mi",
+    0.294,
+    0.517
+   ]
+  ]
+ },
+ "lvis/385864": {
+  "label": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_kiwi",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_kiwi",
+   "ing_tao"
+  ],
+  "second_look": []
+ },
+ "lvis/388853": {
+  "label": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "second_look": []
+ },
+ "lvis/389731": {
+  "label": [
+   "ing_bong_cai_trang",
+   "ing_bong_cai_xanh",
+   "ing_ca_rot"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bong_cai_trang",
+   "ing_bong_cai_xanh",
+   "ing_ca_rot"
+  ],
+  "second_look": []
+ },
+ "lvis/390757": {
+  "label": [
+   "ing_bong_cai_xanh",
+   "ing_chanh"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bong_cai_xanh",
+   "ing_chanh"
+  ],
+  "second_look": [
+   [
+    "ing_khoai_tay",
+    0.0,
+    0.146
+   ],
+   [
+    "ing_hanh_tay",
+    0.002,
+    0.094
+   ],
+   [
+    "ing_toi",
+    0.029,
+    0.315
+   ]
+  ]
+ },
+ "lvis/396284": {
+  "label": [
+   "ing_ca_rot",
+   "ing_cam"
+  ],
+  "added_by_model": [
+   "ing_dui_ga",
+   "ing_hanh_tay"
+  ],
+  "trained": [
+   "ing_ca_rot",
+   "ing_cam",
+   "ing_hanh_tay"
+  ],
+  "second_look": [
+   [
+    "ing_dui_ga",
+    0.953,
+    0.14
+   ],
+   [
+    "ing_toi",
+    0.798,
+    0.813
+   ],
+   [
+    "ing_nuoc_dung",
+    0.378,
+    0.173
+   ],
+   [
+    "ing_muoi",
+    0.269,
+    0.084
+   ],
+   [
+    "ing_tieu",
+    0.068,
+    0.852
+   ],
+   [
+    "ing_khoai_tay",
+    0.002,
+    0.034
+   ],
+   [
+    "ing_banh_mi",
+    0.012,
+    0.048
+   ],
+   [
+    "ing_ca_chua",
+    0.002,
+    0.072
+   ]
+  ]
+ },
+ "lvis/419942": {
+  "label": [
+   "ing_chuoi",
+   "ing_dau_tay"
+  ],
+  "added_by_model": [
+   "ing_hanh_nhan"
+  ],
+  "trained": [
+   "ing_chuoi",
+   "ing_dau_tay"
+  ],
+  "second_look": [
+   [
+    "ing_hanh_nhan",
+    0.924,
+    0.931
+   ]
+  ]
+ },
+ "lvis/430396": {
+  "label": [
+   "ing_chanh",
+   "ing_chuoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chanh",
+   "ing_chuoi"
+  ],
+  "second_look": []
+ },
+ "lvis/443320": {
+  "label": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cam",
+   "ing_chuoi",
+   "ing_tao"
+  ],
+  "second_look": []
+ },
+ "lvis/464265": {
+  "label": [
+   "ing_xa_lach"
+  ],
+  "added_by_model": [
+   "ing_tao"
+  ],
+  "trained": [
+   "ing_cam",
+   "ing_tao"
+  ],
+  "second_look": [
+   [
+    "ing_mang_tay",
+    0.798,
+    0.23
+   ],
+   [
+    "ing_dua_leo",
+    0.622,
+    0.071
+   ],
+   [
+    "ing_nho",
+    0.165,
+    0.157
+   ],
+   [
+    "ing_chanh",
+    0.438,
+    0.24
+   ],
+   [
+    "ing_hanh_tay",
+    0.349,
+    0.226
+   ],
+   [
+    "ing_bi_do",
+    0.076,
+    0.056
+   ],
+   [
+    "ing_ca_chua",
+    0.085,
+    0.633
+   ],
+   [
+    "ing_dua_hau",
+    0.679,
+    0.249
+   ]
+  ]
+ },
+ "lvis/470414": {
+  "label": [
+   "ing_trung_ga"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_trung_ga"
+  ],
+  "second_look": [
+   [
+    "ing_dau_an",
+    0.223,
+    0.102
+   ],
+   [
+    "ing_muoi",
+    0.085,
+    0.197
+   ],
+   [
+    "ing_tieu",
+    0.777,
+    0.502
+   ],
+   [
+    "ing_banh_mi",
+    0.011,
+    0.074
+   ]
+  ]
+ },
+ "lvis/483545": {
+  "label": [
+   "ing_bong_cai_xanh",
+   "ing_ca_chua",
+   "ing_ca_rot"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bong_cai_xanh",
+   "ing_ca_chua",
+   "ing_ca_rot",
+   "ing_hanh_tay",
+   "ing_ot_chuong"
+  ],
+  "second_look": [
+   [
+    "ing_tieu",
+    0.01,
+    0.214
+   ],
+   [
+    "ing_dau_bap",
+    0.852,
+    0.606
+   ],
+   [
+    "ing_thi_la",
+    0.777,
+    0.229
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.407,
+    0.243
+   ]
+  ]
+ },
+ "lvis/488832": {
+  "label": [
+   "ing_banh_mi",
+   "ing_ca_chua",
+   "ing_xa_lach"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_chua",
+   "ing_xa_lach"
+  ],
+  "second_look": [
+   [
+    "ing_pho_mai",
+    0.755,
+    0.489
+   ],
+   [
+    "ing_banh_mi",
+    0.932,
+    0.581
+   ]
+  ]
+ },
+ "lvis/504165": {
+  "label": [
+   "ing_sua_tuoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_sua_tuoi"
+  ],
+  "second_look": [
+   [
+    "ing_banh_mi",
+    0.047,
+    0.047
+   ]
+  ]
+ },
+ "lvis/507318": {
+  "label": [
+   "ing_chuoi",
+   "ing_dau_tay",
+   "ing_kiwi",
+   "ing_nho"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chuoi",
+   "ing_dau_tay",
+   "ing_kiwi",
+   "ing_nho",
+   "ing_xoai"
+  ],
+  "second_look": []
+ },
+ "lvis/512330": {
+  "label": [
+   "ing_dua_leo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bi_ngoi"
+  ],
+  "second_look": [
+   [
+    "ing_ca_chua",
+    0.706,
+    0.048
+   ],
+   [
+    "ing_dua_leo",
+    0.651,
+    0.068
+   ],
+   [
+    "ing_hanh_tay",
+    0.095,
+    0.073
+   ],
+   [
+    "ing_khoai_tay",
+    0.148,
+    0.232
+   ],
+   [
+    "ing_trung_ga",
+    0.438,
+    0.107
+   ],
+   [
+    "ing_toi",
+    0.119,
+    0.074
+   ]
+  ]
+ },
+ "lvis/533808": {
+  "label": [
+   "ing_trung_ga"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_trung_ga"
+  ],
+  "second_look": [
+   [
+    "ing_sua_tuoi",
+    0.622,
+    0.229
+   ]
+  ]
+ },
+ "lvis/535699": {
+  "label": [
+   "ing_chuoi",
+   "ing_dau_tay"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_chuoi",
+   "ing_dau_tay",
+   "ing_pho_mai"
+  ],
+  "second_look": [
+   [
+    "ing_chocolate_den",
+    0.5,
+    0.196
+   ]
+  ]
+ },
+ "lvis/547743": {
+  "label": [
+   "ing_bong_cai_xanh",
+   "ing_ca_chua",
+   "ing_cam",
+   "ing_khoai_tay",
+   "ing_trai_bo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bong_cai_xanh",
+   "ing_ca_chua",
+   "ing_cam",
+   "ing_chuoi",
+   "ing_dua_leo",
+   "ing_hanh_tay",
+   "ing_khoai_tay",
+   "ing_tao"
+  ],
+  "second_look": [
+   [
+    "ing_xoai",
+    0.835,
+    0.424
+   ],
+   [
+    "ing_trai_bo",
+    0.915,
+    0.793
+   ]
+  ]
+ },
+ "lvis/550239": {
+  "label": [
+   "ing_dau_tay"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_tay"
+  ],
+  "second_look": []
+ },
+ "lvis/553507": {
+  "label": [
+   "ing_ca_rot",
+   "ing_khoai_tay"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_rot",
+   "ing_khoai_tay"
+  ],
+  "second_look": [
+   [
+    "ing_cu_den",
+    0.679,
+    0.216
+   ],
+   [
+    "ing_bi_do",
+    0.014,
+    0.076
+   ],
+   [
+    "ing_ngo_ri",
+    0.852,
+    0.08
+   ],
+   [
+    "ing_dau_tay",
+    0.562,
+    0.17
+   ]
+  ]
+ },
+ "lvis/559497": {
+  "label": [
+   "ing_bong_cai_xanh",
+   "ing_ca_rot",
+   "ing_xa_lach"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_rot",
+   "ing_xa_lach"
+  ],
+  "second_look": [
+   [
+    "ing_bong_cai_xanh",
+    0.932,
+    0.22
+   ],
+   [
+    "ing_khoai_lang",
+    0.852,
+    0.158
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.378,
+    0.32
+   ],
+   [
+    "ing_hanh_tay",
+    0.014,
+    0.158
+   ],
+   [
+    "ing_khoai_tay",
+    0.095,
+    0.333
+   ]
+  ]
+ },
+ "lvis/566385": {
+  "label": [
+   "ing_thom"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_thom"
+  ],
+  "second_look": [
+   [
+    "ing_chuoi",
+    0.835,
+    0.194
+   ]
+  ]
+ },
+ "lvis/566687": {
+  "label": [
+   "ing_bong_cai_xanh",
+   "ing_hanh_la",
+   "ing_ot_chuong"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bong_cai_xanh",
+   "ing_ot_chuong"
+  ],
+  "second_look": [
+   [
+    "ing_dau_hu",
+    0.777,
+    0.246
+   ],
+   [
+    "ing_hanh_la",
+    0.438,
+    0.117
+   ],
+   [
+    "ing_ca_tim",
+    0.321,
+    0.256
+   ],
+   [
+    "ing_nam_mo",
+    0.321,
+    0.132
+   ],
+   [
+    "ing_dau_ha_lan",
+    0.755,
+    0.159
+   ],
+   [
+    "ing_hanh_tay",
+    0.029,
+    0.08
+   ],
+   [
+    "ing_khoai_tay",
+    0.076,
+    0.129
+   ],
+   [
+    "ing_ca_chua",
+    0.182,
+    0.087
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.02,
+    0.1
+   ],
+   [
+    "ing_ca_rot",
+    0.018,
+    0.102
+   ],
+   [
+    "ing_can_tay",
+    0.294,
+    0.182
+   ],
+   [
+    "ing_toi",
+    0.023,
+    0.086
+   ]
+  ]
+ },
+ "kaggle/sea_lemongrass_099": {
+  "label": [
+   "ing_sa"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_sa"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_rice_012": {
+  "label": [
+   "ing_gao"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_gao"
+  ],
+  "second_look": []
+ },
+ "kaggle/fish_pangas_091": {
+  "label": [
+   "ing_ca_basa"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_basa"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_lemongrass_014": {
+  "label": [
+   "ing_sa"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_sa"
+  ],
+  "second_look": []
+ },
+ "kaggle/spices_lada_032": {
+  "label": [
+   "ing_tieu"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_tieu"
+  ],
+  "second_look": [
+   [
+    "ing_dau_phong",
+    0.033,
+    0.025
+   ]
+  ]
+ },
+ "kaggle/spices_lengkuas_079": {
+  "label": [
+   "ing_rieng"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_rieng"
+  ],
+  "second_look": [
+   [
+    "ing_gung",
+    0.958,
+    0.124
+   ]
+  ]
+ },
+ "kaggle/spices_asam-jawa_040": {
+  "label": [
+   "ing_me_chua"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_me_chua"
+  ],
+  "second_look": []
+ },
+ "kaggle/seafood_salmon_099": {
+  "label": [
+   "ing_ca_hoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_hoi"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_basil_090": {
+  "label": [
+   "ing_hung_que"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_hung_que"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_spinach_066": {
+  "label": [
+   "ing_cai_bo_xoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cai_bo_xoi"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_vinegar_093": {
+  "label": [
+   "ing_giam"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_giam"
+  ],
+  "second_look": [
+   [
+    "ing_tao",
+    0.777,
+    0.405
+   ]
+  ]
+ },
+ "kaggle/grocery_asparagus_014": {
+  "label": [
+   "ing_mang_tay"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_mang_tay"
+  ],
+  "second_look": [
+   [
+    "ing_cam",
+    0.852,
+    0.251
+   ],
+   [
+    "ing_khoai_tay",
+    0.001,
+    0.073
+   ]
+  ]
+ },
+ "kaggle/fish_koi_005": {
+  "label": [
+   "ing_ca_ro"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_ro"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_papaya_001": {
+  "label": [
+   "ing_du_du"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_du_du"
+  ],
+  "second_look": [
+   [
+    "ing_chanh",
+    0.438,
+    0.337
+   ]
+  ]
+ },
+ "kaggle/spices_lengkuas_059": {
+  "label": [
+   "ing_rieng"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_rieng"
+  ],
+  "second_look": [
+   [
+    "ing_gung",
+    0.967,
+    0.181
+   ]
+  ]
+ },
+ "kaggle/food51_pumpkin_040": {
+  "label": [
+   "ing_bi_do"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bi_do"
+  ],
+  "second_look": [
+   [
+    "ing_cai_bo_xoi",
+    0.0,
+    0.133
+   ],
+   [
+    "ing_ca_chua",
+    0.002,
+    0.145
+   ],
+   [
+    "ing_dua_hau",
+    0.002,
+    0.13
+   ]
+  ]
+ },
+ "kaggle/sea_cucumber_070": {
+  "label": [
+   "ing_dua_leo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dua_leo"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_greenmango_088": {
+  "label": [
+   "ing_xoai_xanh"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_xoai"
+  ],
+  "second_look": [
+   [
+    "ing_dua_leo",
+    0.269,
+    0.212
+   ],
+   [
+    "ing_xa_lach",
+    0.798,
+    0.168
+   ],
+   [
+    "ing_toi",
+    0.053,
+    0.133
+   ],
+   [
+    "ing_hanh_tay",
+    0.119,
+    0.193
+   ],
+   [
+    "ing_khoai_tay",
+    0.001,
+    0.252
+   ],
+   [
+    "ing_ca_chua",
+    0.002,
+    0.242
+   ],
+   [
+    "ing_ca_rot",
+    0.001,
+    0.115
+   ],
+   [
+    "ing_bong_cai_xanh",
+    0.378,
+    0.164
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.622,
+    0.39
+   ],
+   [
+    "ing_bong_cai_trang",
+    0.005,
+    0.105
+   ],
+   [
+    "ing_bap_cai",
+    0.622,
+    0.216
+   ],
+   [
+    "ing_cu_cai_trang",
+    0.023,
+    0.304
+   ],
+   [
+    "ing_cu_den",
+    0.001,
+    0.151
+   ]
+  ]
+ },
+ "kaggle/seafood_shrimp_010": {
+  "label": [
+   "ing_tom"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_tom"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_peas_078": {
+  "label": [
+   "ing_dau_ha_lan"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_ha_lan"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_spinach_003": {
+  "label": [
+   "ing_cai_bo_xoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cai_bo_xoi"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_garlic_000": {
+  "label": [
+   "ing_toi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_toi"
+  ],
+  "second_look": [
+   [
+    "ing_khoai_tay",
+    0.245,
+    0.197
+   ],
+   [
+    "ing_hanh_tay",
+    0.438,
+    0.249
+   ]
+  ]
+ },
+ "kaggle/food51_amaranth_001": {
+  "label": [
+   "ing_rau_den"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_rau_den"
+  ],
+  "second_look": [
+   [
+    "ing_khoai_tay",
+    0.001,
+    0.059
+   ],
+   [
+    "ing_hanh_tay",
+    0.005,
+    0.105
+   ],
+   [
+    "ing_toi",
+    0.001,
+    0.3
+   ],
+   [
+    "ing_ca_chua",
+    0.005,
+    0.131
+   ],
+   [
+    "ing_dua_leo",
+    0.0,
+    0.082
+   ],
+   [
+    "ing_ca_rot",
+    0.001,
+    0.166
+   ],
+   [
+    "ing_can_tay",
+    0.002,
+    0.117
+   ]
+  ]
+ },
+ "kaggle/meat_beef_047": {
+  "label": [
+   "ing_thit_bo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_thit_bo"
+  ],
+  "second_look": [
+   [
+    "ing_thit_heo",
+    0.182,
+    0.059
+   ],
+   [
+    "ing_ruou_vang",
+    0.0,
+    0.172
+   ],
+   [
+    "ing_men_no",
+    0.003,
+    0.074
+   ]
+  ]
+ },
+ "kaggle/spices_wijen_074": {
+  "label": [
+   "ing_hat_me"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_hat_me"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_bottle-gourd_039": {
+  "label": [
+   "ing_bau"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bau"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_corn_013": {
+  "label": [
+   "ing_bap"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bap"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_waterspinach_042": {
+  "label": [
+   "ing_rau_muong"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_rau_muong"
+  ],
+  "second_look": []
+ },
+ "kaggle/fish_mirror-carp_090": {
+  "label": [
+   "ing_ca_chep"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_chep"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_zucchini_010": {
+  "label": [
+   "ing_bi_ngoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bi_ngoi"
+  ],
+  "second_look": []
+ },
+ "kaggle/spices_lada_076": {
+  "label": [
+   "ing_tieu"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_tieu"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_shallots_025": {
+  "label": [
+   "ing_hanh_tim"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_hanh_tim"
+  ],
+  "second_look": [
+   [
+    "ing_hanh_tay",
+    0.867,
+    0.199
+   ]
+  ]
+ },
+ "kaggle/spices_kayu-manis_047": {
+  "label": [
+   "ing_que"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_que"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_ginger_017": {
+  "label": [
+   "ing_gung"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_gung"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_ginger_032": {
+  "label": [
+   "ing_gung"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_gung"
+  ],
+  "second_look": [
+   [
+    "ing_bong_cai_trang",
+    0.706,
+    0.501
+   ]
+  ]
+ },
+ "kaggle/spices_lada_033": {
+  "label": [
+   "ing_tieu"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_tieu"
+  ],
+  "second_look": []
+ },
+ "kaggle/fish_grass-carp_058": {
+  "label": [
+   "ing_ca_tram"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_tram"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_ginger_000": {
+  "label": [
+   "ing_gung"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_gung"
+  ],
+  "second_look": [
+   [
+    "ing_hanh_la",
+    0.94,
+    0.342
+   ],
+   [
+    "ing_gao",
+    0.053,
+    0.303
+   ]
+  ]
+ },
+ "kaggle/spices_lada_085": {
+  "label": [
+   "ing_tieu"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_tieu"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_sponge-gourd_013": {
+  "label": [
+   "ing_muop"
+  ],
+  "added_by_model": [],
+  "trained": [],
+  "second_look": []
+ },
+ "kaggle/grocery_honey_049": {
+  "label": [
+   "ing_mat_ong"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_mat_ong"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_greenmango_081": {
+  "label": [
+   "ing_xoai_xanh"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_xoai_xanh"
+  ],
+  "second_look": [
+   [
+    "ing_xoai",
+    0.438,
+    0.33
+   ]
+  ]
+ },
+ "kaggle/food51_bottle-gourd_043": {
+  "label": [
+   "ing_bau"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bau"
+  ],
+  "second_look": []
+ },
+ "kaggle/spices_lengkuas_078": {
+  "label": [
+   "ing_rieng"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_rieng"
+  ],
+  "second_look": [
+   [
+    "ing_toi",
+    0.009,
+    0.116
+   ]
+  ]
+ },
+ "kaggle/fish_grass-carp_039": {
+  "label": [
+   "ing_ca_tram"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_tram"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_waterspinach_001": {
+  "label": [
+   "ing_rau_muong"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_rau_muong"
+  ],
+  "second_look": []
+ },
+ "kaggle/spices_asam-jawa_083": {
+  "label": [
+   "ing_me_chua"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_me_chua"
+  ],
+  "second_look": []
+ },
+ "kaggle/meat_beef_017": {
+  "label": [
+   "ing_thit_bo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_thit_bo"
+  ],
+  "second_look": []
+ },
+ "kaggle/fish_koi_049": {
+  "label": [
+   "ing_ca_ro"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_ro"
+  ],
+  "second_look": []
+ },
+ "kaggle/fish_mirror-carp_014": {
+  "label": [
+   "ing_ca_chep"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_chep"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_lemongrass_001": {
+  "label": [
+   "ing_sa"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_sa"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_shallots_074": {
+  "label": [
+   "ing_hanh_tim"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_hanh_tim"
+  ],
+  "second_look": [
+   [
+    "ing_hanh_tay",
+    0.905,
+    0.198
+   ]
+  ]
+ },
+ "kaggle/food51_pumpkin_025": {
+  "label": [
+   "ing_bi_do"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bi_do"
+  ],
+  "second_look": [
+   [
+    "ing_xoai",
+    0.004,
+    0.026
+   ],
+   [
+    "ing_cam",
+    0.378,
+    0.159
+   ],
+   [
+    "ing_chanh",
+    0.008,
+    0.115
+   ],
+   [
+    "ing_thom",
+    0.0,
+    0.12
+   ],
+   [
+    "ing_dau_tay",
+    0.0,
+    0.155
+   ],
+   [
+    "ing_tao",
+    0.0,
+    0.242
+   ],
+   [
+    "ing_chuoi",
+    0.0,
+    0.531
+   ]
+  ]
+ },
+ "kaggle/food51_okra_026": {
+  "label": [
+   "ing_dau_bap"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_bap"
+  ],
+  "second_look": []
+ },
+ "kaggle/spices_daun-ketumbar_029": {
+  "label": [
+   "ing_ngo_ri"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ngo_ri"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_peas_054": {
+  "label": [
+   "ing_dau_ha_lan"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_ha_lan"
+  ],
+  "second_look": []
+ },
+ "kaggle/meat_pork_033": {
+  "label": [
+   "ing_thit_heo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_thit_heo"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_longbean_053": {
+  "label": [
+   "ing_dau_dua"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_dua"
+  ],
+  "second_look": [
+   [
+    "ing_dau_que",
+    0.991,
+    0.294
+   ]
+  ]
+ },
+ "kaggle/spices_bunga-lawang_096": {
+  "label": [
+   "ing_hoa_hoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_hoa_hoi"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_greenmango_046": {
+  "label": [
+   "ing_xoai_xanh"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_xoai_xanh"
+  ],
+  "second_look": [
+   [
+    "ing_xoai",
+    0.867,
+    0.624
+   ]
+  ]
+ },
+ "kaggle/fish_mirror-carp_015": {
+  "label": [
+   "ing_ca_chep"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_chep"
+  ],
+  "second_look": []
+ },
+ "kaggle/seafood_salmon_042": {
+  "label": [
+   "ing_ca_hoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_hoi"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_zucchini_006": {
+  "label": [
+   "ing_bi_ngoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bi_ngoi"
+  ],
+  "second_look": [
+   [
+    "ing_ca_tim",
+    0.798,
+    0.835
+   ]
+  ]
+ },
+ "kaggle/grocery_flour_088": {
+  "label": [
+   "ing_bot_mi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bot_mi"
+  ],
+  "second_look": [
+   [
+    "ing_banh_mi",
+    0.042,
+    0.072
+   ]
+  ]
+ },
+ "kaggle/seafood_shrimp_102": {
+  "label": [
+   "ing_tom"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_tom"
+  ],
+  "second_look": []
+ },
+ "kaggle/spices_daun-ketumbar_073": {
+  "label": [
+   "ing_ngo_ri"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ngo_ri"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_longbean_068": {
+  "label": [
+   "ing_dau_dua"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_dua"
+  ],
+  "second_look": [
+   [
+    "ing_dau_que",
+    0.99,
+    0.253
+   ]
+  ]
+ },
+ "kaggle/grocery_red-beet_021": {
+  "label": [
+   "ing_cu_den"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cu_den"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_beetroot_044": {
+  "label": [
+   "ing_cu_den"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cu_den"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_shallots_058": {
+  "label": [
+   "ing_hanh_tim"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_hanh_tim"
+  ],
+  "second_look": [
+   [
+    "ing_hanh_tay",
+    0.967,
+    0.686
+   ]
+  ]
+ },
+ "kaggle/spices_daun-jeruk_049": {
+  "label": [
+   "ing_la_chanh"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_la_chanh"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_bottle-gourd_013": {
+  "label": [
+   "ing_bau"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bau"
+  ],
+  "second_look": [
+   [
+    "ing_muop",
+    0.798,
+    0.045
+   ]
+  ]
+ },
+ "kaggle/fish_koi_058": {
+  "label": [
+   "ing_ca_ro"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_ro"
+  ],
+  "second_look": []
+ },
+ "kaggle/spices_daun-ketumbar_084": {
+  "label": [
+   "ing_ngo_ri"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ngo_ri"
+  ],
+  "second_look": []
+ },
+ "kaggle/fish_pangas_015": {
+  "label": [
+   "ing_ca_basa"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_basa"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_bitter-gourd_022": {
+  "label": [
+   "ing_kho_qua"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_kho_qua"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_sugar_080": {
+  "label": [
+   "ing_duong"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_duong"
+  ],
+  "second_look": [
+   [
+    "ing_chanh",
+    0.622,
+    0.089
+   ],
+   [
+    "ing_dau_an",
+    0.438,
+    0.238
+   ]
+  ]
+ },
+ "kaggle/sea_longbean_077": {
+  "label": [
+   "ing_dau_dua"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_dua"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_longbean_031": {
+  "label": [
+   "ing_dau_dua"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_dua"
+  ],
+  "second_look": [
+   [
+    "ing_dau_que",
+    0.98,
+    0.223
+   ]
+  ]
+ },
+ "kaggle/fish_mirror-carp_087": {
+  "label": [
+   "ing_ca_chep"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_chep"
+  ],
+  "second_look": []
+ },
+ "kaggle/fish_koi_055": {
+  "label": [
+   "ing_ca_ro"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_ro"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_bottle-gourd_089": {
+  "label": [
+   "ing_bau"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bau"
+  ],
+  "second_look": [
+   [
+    "ing_muop",
+    0.818,
+    0.153
+   ]
+  ]
+ },
+ "kaggle/sea_cucumber_072": {
+  "label": [
+   "ing_dua_leo"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dua_leo"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_peas_029": {
+  "label": [
+   "ing_dau_ha_lan"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_dau_ha_lan"
+  ],
+  "second_look": [
+   [
+    "ing_khoai_tay",
+    0.0,
+    0.097
+   ]
+  ]
+ },
+ "kaggle/grocery_papaya_012": {
+  "label": [
+   "ing_du_du"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_du_du"
+  ],
+  "second_look": [
+   [
+    "ing_xoai",
+    0.068,
+    0.33
+   ],
+   [
+    "ing_chanh",
+    0.378,
+    0.278
+   ]
+  ]
+ },
+ "kaggle/fish_shol_057": {
+  "label": [
+   "ing_ca_loc"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_loc"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_lemongrass_029": {
+  "label": [
+   "ing_sa"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_sa"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_goldenmango_017": {
+  "label": [
+   "ing_xoai"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_xoai"
+  ],
+  "second_look": []
+ },
+ "kaggle/food51_spinach_077": {
+  "label": [
+   "ing_cai_bo_xoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_cai_bo_xoi"
+  ],
+  "second_look": []
+ },
+ "kaggle/seafood_yellowfin_tuna_119": {
+  "label": [
+   "ing_ca_ngu"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_ngu"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_flour_009": {
+  "label": [
+   "ing_bot_mi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bot_mi"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_redchilipepper_080": {
+  "label": [
+   "ing_ot"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ot"
+  ],
+  "second_look": []
+ },
+ "kaggle/fish_mirror-carp_012": {
+  "label": [
+   "ing_ca_chep"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_tram"
+  ],
+  "second_look": []
+ },
+ "kaggle/sea_basil_000": {
+  "label": [
+   "ing_hung_que"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_hung_que"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_aubergine_007": {
+  "label": [
+   "ing_ca_tim"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_tim"
+  ],
+  "second_look": [
+   [
+    "ing_ot_chuong",
+    0.798,
+    0.147
+   ],
+   [
+    "ing_khoai_tay",
+    0.001,
+    0.12
+   ],
+   [
+    "ing_hanh_tay",
+    0.002,
+    0.153
+   ],
+   [
+    "ing_toi",
+    0.001,
+    0.453
+   ],
+   [
+    "ing_ca_chua",
+    0.438,
+    0.187
+   ],
+   [
+    "ing_bap",
+    0.001,
+    0.143
+   ],
+   [
+    "ing_dau_ha_lan",
+    0.0,
+    0.065
+   ],
+   [
+    "ing_bong_cai_xanh",
+    0.0,
+    0.172
+   ],
+   [
+    "ing_bap_cai",
+    0.001,
+    0.103
+   ],
+   [
+    "ing_ca_rot",
+    0.0,
+    0.359
+   ],
+   [
+    "ing_can_tay",
+    0.001,
+    0.147
+   ],
+   [
+    "ing_cai_bo_xoi",
+    0.001,
+    0.188
+   ],
+   [
+    "ing_mang_tay",
+    0.0,
+    0.186
+   ]
+  ]
+ },
+ "kaggle/spices_daun-ketumbar_002": {
+  "label": [
+   "ing_ngo_ri"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ngo_ri"
+  ],
+  "second_look": []
+ },
+ "kaggle/spices_wijen_027": {
+  "label": [
+   "ing_hat_me"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_hat_me"
+  ],
+  "second_look": []
+ },
+ "kaggle/grocery_zucchini_014": {
+  "label": [
+   "ing_bi_ngoi"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_bi_ngoi"
+  ],
+  "second_look": [
+   [
+    "ing_cam",
+    0.982,
+    0.947
+   ]
+  ]
+ },
+ "kaggle/grocery_pasta_073": {
+  "label": [
+   "ing_mi_y"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_mi_y"
+  ],
+  "second_look": []
+ },
+ "kaggle/fish_grass-carp_015": {
+  "label": [
+   "ing_ca_tram"
+  ],
+  "added_by_model": [],
+  "trained": [
+   "ing_ca_tram"
+  ],
+  "second_look": []
+ }
+}

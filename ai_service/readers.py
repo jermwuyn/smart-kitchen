@@ -58,8 +58,9 @@ class GeminiReader:
 class LocalReader:
     """Qwen3.5-2B chạy trên máy: có LoRA là bản tự train, không có là bản gốc (T35)."""
 
-    def __init__(self, vision_model, thu_muc_models):
+    def __init__(self, vision_model, thu_muc_models, nhin_lai=None):
         self.vm = vision_model
+        self.nhin_lai = nhin_lai  # {"min_items", "confirm"} hoặc None để tắt
         self.hc = {}
         for viec in ("receipt", "photo"):
             f = thu_muc_models / f"{viec}_lora" / "calibration.json"
@@ -69,10 +70,14 @@ class LocalReader:
     def __call__(self, anh, viec, goc=False):
         mon = self.vm.doc_anh([anh], viec, goc=goc)[0]
         hc = None if goc else self.hc.get(viec)
-        if hc:  # món quá không chắc thì bỏ, mức bỏ chọn trên tập val
-            mon = [m for m in mon if m["p"] is None or m["p"] >= hc.get("drop_raw", 0)]
         for m in mon:
             m["p"] = hieu_chinh(m["p"], hc)
+        # Cảnh nhiều món: model đã học hay bỏ sót, nên nhìn lại bằng model gốc. Món tìm thêm luôn cần người xem lại.
+        da_co = {m["ingredient_id"] for m in mon if m.get("ingredient_id")} if viec == "photo" else ()
+        if not goc and self.nhin_lai and viec in self.vm.adapters and len(da_co) >= self.nhin_lai["min_items"]:
+            for m in self.vm.nhin_lai(anh, da_co):
+                if m["yes"] >= self.nhin_lai["confirm"]:
+                    mon.append({**m, "p": min(0.7, m["yes"] * 0.7)})
         return mon
 
 
