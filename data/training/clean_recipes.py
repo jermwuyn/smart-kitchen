@@ -41,6 +41,9 @@ GOP_THEM = {
     "nước chanh": "nước cốt chanh",
     "chả cá thác lác": "chả cá",
     "quả bơ": "trái bơ",
+    "bơ trái": "trái bơ",
+    "bơ chín": "trái bơ",
+    "bơ tươi": "trái bơ",
     "tỏi phi": "tỏi",
     "ớt khô": "ớt",
     "sốt cà chua": "tương cà",
@@ -57,6 +60,20 @@ DON_VI = re.compile(
     r"|chén|bát|ly|cốc|gói|hộp|lon|chai|hũ|bịch|quả|trái|củ|cây|con|miếng|tép|nhánh|bó|cái|ít)\s+")
 
 
+# Các chữ chỉ cách cắt, sơ chế, kích cỡ. Nếu phần đuôi của một tên chỉ gồm các chữ này
+# thì vẫn là nguyên liệu đó: "cà rốt cắt hạt lựu" -> "cà rốt". Không có "khô", "xanh",
+# "muối", "chiên" vì đổi hẳn món: mực khô khác mực, đu đủ xanh khác đu đủ chín.
+CHU_MO_TA = set("""cắt thái xắt chặt chẻ bào băm bằm bắm xay giã đập dập giập bể nhuyễn nhỏ lớn to
+    vừa mỏng dày sợi lát khoanh khúc miếng khối vuông que thanh múi cau rối chỉ hạt lựu răng cưa
+    lột bóc gọt cạo bỏ tách vỏ đuôi đầu ruột lưng rút lọc xương không da phi lê philê phi-lê phile file fillet
+    filet làm rửa sạch nguyên con củ trái cây cọng tép tươi sống luộc chín già non ngâm nở mềm để ráo
+    loại size đã sẵn""".split())
+KHONG_BO = {  # nhìn giống chữ mô tả nhưng là món khác
+    "bắp trái non", "sườn heo non", "trứng non", "trứng gà non", "cá rô phi",
+    "đu đủ bào", "đu đủ sợi", "chuối bào", "bơ nhỏ",
+}
+
+
 def doc_ma():
     """Trả về bảng tra: tên chuẩn viết thường -> mã, ví dụ "thịt heo" -> ing_thit_heo."""
     ds = json.loads((NGUYEN_LIEU / "ingredient_ids.json").read_text(encoding="utf-8"))
@@ -66,7 +83,22 @@ def doc_ma():
 def noi_ma(ten, bang_ma):
     """Đổi một tên thô thành danh sách mã. Không nối được thì trả về danh sách rỗng."""
     cac_ten = TACH_DOI.get(ten) or [GOP_THEM.get(ten) or ten_chuan(ten)]
-    return [bang_ma[t] for t in cac_ten if t in bang_ma]
+    cac_ma = [bang_ma[t] for t in cac_ten if t in bang_ma]
+    return cac_ma or bo_duoi(ten, bang_ma)
+
+
+def bo_duoi(ten, bang_ma):
+    """Bỏ dần các chữ mô tả ở cuối tên cho đến khi gặp một tên đã có mã."""
+    chu = ten.split()
+    while len(chu) > 1 and chu[-1] in CHU_MO_TA and " ".join(chu) not in KHONG_BO:
+        if chu[0] == "thịt" and chu[-1] in {"xay", "băm", "bằm"}:
+            return []  # thịt xay có mã riêng, không đoán là thịt nguyên miếng
+        chu.pop()
+        ngan = " ".join(chu)
+        chuan = GOP_THEM.get(ngan) or ten_chuan(ngan)
+        if chuan in bang_ma:
+            return [bang_ma[chuan]]
+    return []
 
 
 def tach_ten_mon(o, bang_ma):
