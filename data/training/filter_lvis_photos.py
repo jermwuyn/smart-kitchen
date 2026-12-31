@@ -69,20 +69,21 @@ def tai_anh(dong):
     return False
 
 
-def cham_diem(bang):
+def cham_diem(bang, thu_muc=ANH, dung=LA_NGUYEN_LIEU, sai=KHONG_PHAI):
+    """Ghi vào mỗi dòng điểm raw_score: ảnh giống nhóm câu `dung` hơn nhóm `sai` đến đâu."""
     may = "cuda" if torch.cuda.is_available() else "cpu"
     print("Chấm điểm bằng CLIP trên", may)
     model = CLIPModel.from_pretrained(MODEL).to(may).eval()
     xu_ly = CLIPProcessor.from_pretrained(MODEL)
-    cau = LA_NGUYEN_LIEU + KHONG_PHAI
+    cau = dung + sai
     for i in range(0, len(bang), MOI_LUOT):
         nhom = bang[i:i + MOI_LUOT]
-        anh = [Image.open(ANH / f"{d['image_id']}.jpg").convert("RGB") for d in nhom]
+        anh = [Image.open(thu_muc / f"{d['image_id']}.jpg").convert("RGB") for d in nhom]
         vao = xu_ly(text=cau, images=anh, return_tensors="pt", padding=True).to(may)
         with torch.no_grad():
             xac_suat = model(**vao).logits_per_image.softmax(dim=1)
-        # cộng xác suất của các câu thuộc nhóm "nguyên liệu"
-        for d, diem in zip(nhom, xac_suat[:, :len(LA_NGUYEN_LIEU)].sum(dim=1).tolist()):
+        # cộng xác suất của các câu thuộc nhóm `dung`
+        for d, diem in zip(nhom, xac_suat[:, :len(dung)].sum(dim=1).tolist()):
             d["raw_score"] = round(diem, 3)
         if i // MOI_LUOT % 10 == 0:
             print(f"  {min(i + MOI_LUOT, len(bang))}/{len(bang)}")

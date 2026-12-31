@@ -1,0 +1,1146 @@
+﻿image_id,ingredient_ids,has_fridge,raw_score,license,url
+902,ing_chuoi ing_tao,False,0.831,Attribution License,http://images.cocodataset.org/train2017/000000000902.jpg
+2624,ing_ca_rot ing_chuoi ing_dau_que,False,0.994,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000002624.jpg
+2902,ing_cam ing_chuoi ing_tao ing_trai_bo,False,0.985,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000002902.jpg
+3234,ing_bong_cai_xanh ing_dua_leo,False,0.706,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000003234.jpg
+3464,ing_cam,False,0.918,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000003464.jpg
+5469,ing_bong_cai_xanh ing_cam ing_hanh_tay ing_khoai_tay ing_tao ing_xa_lach,False,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000005469.jpg
+6614,ing_nho ing_tao,False,0.993,Attribution-NoDerivs License,http://images.cocodataset.org/val2017/000000006614.jpg
+7179,ing_bap ing_ca_chua ing_ca_rot ing_ot_chuong,False,0.988,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000007179.jpg
+7367,ing_chanh ing_chuoi,False,0.85,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000007367.jpg
+7934,ing_chuoi ing_tao,False,0.99,Attribution License,http://images.cocodataset.org/train2017/000000007934.jpg
+8473,ing_cam ing_khoai_lang ing_khoai_tay,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000008473.jpg
+8562,ing_bi_ngoi ing_dua_leo ing_tao,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000008562.jpg
+8691,ing_thom,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000008691.jpg
+8789,ing_bong_cai_xanh ing_ot_chuong,False,0.986,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000008789.jpg
+9185,ing_cam ing_tao,False,0.983,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000009185.jpg
+9511,ing_chuoi ing_kiwi ing_tao,False,0.749,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000009511.jpg
+9768,ing_chanh ing_chuoi,False,0.989,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000009768.jpg
+9866,ing_cam ing_tao,False,0.95,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000009866.jpg
+10196,ing_ca_chua ing_cam ing_tao,False,0.994,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000010196.jpg
+10403,ing_cam ing_chanh ing_chuoi ing_dua_tuoi ing_thom,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000010403.jpg
+10407,ing_bap ing_bo_lat ing_bong_cai_xanh ing_ca_rot,False,0.874,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000010407.jpg
+11172,ing_banh_mi,False,0.886,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000011172.jpg
+11527,ing_ca_chua ing_trung_ga,False,0.789,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000011527.jpg
+11677,ing_dua_hau,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000011677.jpg
+12428,ing_chanh ing_tao,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000012428.jpg
+12464,ing_dau_tay ing_nho,False,0.685,Attribution License,http://images.cocodataset.org/train2017/000000012464.jpg
+12570,ing_bo_dau_phong,False,0.681,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000012570.jpg
+12902,ing_cam,False,0.617,Attribution License,http://images.cocodataset.org/train2017/000000012902.jpg
+13145,ing_cam,False,0.917,Attribution License,http://images.cocodataset.org/train2017/000000013145.jpg
+13428,ing_bong_cai_xanh ing_hanh_tay,False,0.94,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000013428.jpg
+13731,ing_chuoi ing_khoai_tay,False,0.792,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000013731.jpg
+14034,ing_bo_dau_phong ing_ca_chua ing_chuoi,False,0.929,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000014034.jpg
+14483,ing_cam,False,0.983,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000014483.jpg
+15653,ing_ca_chua ing_ca_rot ing_toi,False,0.989,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000015653.jpg
+16161,ing_cam ing_chuoi,False,0.975,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000016161.jpg
+17216,ing_ca_rot ing_can_tay,False,0.727,Attribution License,http://images.cocodataset.org/train2017/000000017216.jpg
+17909,ing_banh_mi ing_sua_chua ing_sua_tuoi,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000017909.jpg
+17953,ing_hanh_la ing_mang_tay ing_ot_chuong ing_xa_lach,False,0.862,Attribution License,http://images.cocodataset.org/train2017/000000017953.jpg
+18292,ing_cam,False,0.757,Attribution License,http://images.cocodataset.org/train2017/000000018292.jpg
+18461,ing_banh_mi ing_tao,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000018461.jpg
+20418,ing_ca_rot ing_khoai_tay,False,0.624,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000020418.jpg
+21260,ing_ca_chua ing_cam ing_chuoi ing_dua_leo,False,0.991,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000021260.jpg
+21397,ing_banh_mi ing_ca_chua,False,0.868,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000021397.jpg
+21447,ing_ca_chua ing_chuoi ing_kiwi ing_tao,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000021447.jpg
+21921,ing_chuoi ing_dau_tay,False,0.987,Attribution License,http://images.cocodataset.org/train2017/000000021921.jpg
+23047,ing_sua_chua,False,0.818,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000023047.jpg
+23247,ing_trung_ga,True,0.987,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000023247.jpg
+23363,ing_cam,False,0.979,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000023363.jpg
+23781,ing_bong_cai_xanh ing_ca_rot ing_dau_ha_lan ing_dau_tay ing_dua_leo ing_khoai_tay ing_mang_tay,False,0.997,Attribution License,http://images.cocodataset.org/val2017/000000023781.jpg
+24234,ing_sua_chua ing_sua_tuoi,True,0.998,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000024234.jpg
+25722,ing_ca_chua ing_dua_hau,False,0.982,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000025722.jpg
+26041,ing_chuoi ing_tao,False,0.96,Attribution License,http://images.cocodataset.org/train2017/000000026041.jpg
+26454,ing_banh_mi ing_bong_cai_xanh ing_ca_tim,False,0.974,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000026454.jpg
+26662,ing_ca_rot ing_can_tay,True,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000026662.jpg
+26764,ing_cam,False,0.772,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000026764.jpg
+26812,ing_chuoi ing_tao,False,0.926,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000026812.jpg
+28582,ing_bong_cai_xanh ing_hanh_la,False,0.989,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000028582.jpg
+28864,ing_chuoi ing_tao,False,0.925,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000028864.jpg
+29154,ing_bong_cai_trang ing_ca_rot ing_hanh_tay,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000029154.jpg
+29799,ing_bi_do,False,0.966,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000029799.jpg
+30674,ing_chanh ing_dua_hau,False,0.989,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000030674.jpg
+31000,ing_cam,False,0.887,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000031000.jpg
+31247,ing_bap ing_bong_cai_xanh ing_ca_chua ing_hanh_tay,False,0.986,Attribution License,http://images.cocodataset.org/train2017/000000031247.jpg
+31796,ing_ca_chua ing_tao,False,0.851,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000031796.jpg
+33946,ing_cam ing_chuoi ing_tao,False,0.904,Attribution License,http://images.cocodataset.org/train2017/000000033946.jpg
+34086,ing_ca_rot ing_tao,False,0.967,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000034086.jpg
+34121,ing_chuoi ing_gung,False,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000034121.jpg
+35368,ing_chanh ing_chuoi,False,0.986,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000035368.jpg
+35514,ing_cam,False,0.911,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000035514.jpg
+35741,ing_xa_lach,False,0.998,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000035741.jpg
+35820,ing_chuoi ing_tao,False,0.813,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000035820.jpg
+36068,ing_bi_do ing_cam,False,1.0,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000036068.jpg
+36255,ing_cam ing_tao,False,0.967,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000036255.jpg
+36758,ing_thit_nguoi,False,0.788,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000036758.jpg
+37958,ing_cam,False,0.901,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000037958.jpg
+38083,ing_bong_cai_xanh ing_ca_rot ing_dau_ha_lan ing_dau_tay ing_dua_leo ing_khoai_tay,False,0.997,Attribution License,http://images.cocodataset.org/train2017/000000038083.jpg
+38134,ing_cam,False,0.966,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000038134.jpg
+38668,ing_cam,False,0.982,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000038668.jpg
+38710,ing_bong_cai_xanh ing_xa_lach,False,0.853,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000038710.jpg
+38862,ing_cam,False,0.998,Attribution License,http://images.cocodataset.org/train2017/000000038862.jpg
+38933,ing_bong_cai_xanh ing_ca_rot ing_can_tay ing_tao,False,0.986,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000038933.jpg
+39150,ing_ca_rot ing_can_tay,False,0.981,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000039150.jpg
+40426,ing_dau_tay,False,0.784,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000040426.jpg
+41438,ing_cam ing_chuoi ing_tao,False,0.968,Attribution License,http://images.cocodataset.org/train2017/000000041438.jpg
+41688,ing_chuoi ing_thom,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000041688.jpg
+42215,ing_cam ing_chanh,False,0.988,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000042215.jpg
+42540,ing_banh_mi ing_chuoi ing_dau_tay,False,0.676,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000042540.jpg
+42641,ing_cam ing_chuoi ing_tao,False,0.975,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000042641.jpg
+42740,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot ing_ot_chuong,False,0.694,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000042740.jpg
+42808,ing_ca_rot ing_khoai_tay,False,0.763,Attribution License,http://images.cocodataset.org/train2017/000000042808.jpg
+42828,ing_cam ing_nho ing_tao,False,0.991,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000042828.jpg
+43251,ing_chuoi ing_thom,False,0.989,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000043251.jpg
+43338,ing_cam ing_chuoi,False,0.991,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000043338.jpg
+43560,ing_banh_mi ing_tao,False,0.739,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000043560.jpg
+43892,ing_chanh ing_chuoi ing_tao,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000043892.jpg
+44080,ing_cam ing_chanh ing_chuoi,False,0.992,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000044080.jpg
+44112,ing_sua_tuoi,True,0.999,Attribution License,http://images.cocodataset.org/train2017/000000044112.jpg
+44267,ing_bo_lat,True,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000044267.jpg
+44606,ing_cam ing_chuoi ing_tao,False,0.993,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000044606.jpg
+44993,ing_cam ing_chuoi,False,0.996,Attribution License,http://images.cocodataset.org/train2017/000000044993.jpg
+45472,ing_cam ing_thom,False,0.957,Attribution-NonCommercial License,http://images.cocodataset.org/val2017/000000045472.jpg
+45644,ing_bong_cai_xanh ing_ot_chuong,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000045644.jpg
+47066,ing_bi_do ing_bong_cai_xanh ing_khoai_tay,False,0.999,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000047066.jpg
+47907,ing_cam,False,0.913,Attribution License,http://images.cocodataset.org/train2017/000000047907.jpg
+48273,ing_cam,False,0.977,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000048273.jpg
+48428,ing_chuoi ing_tao,False,0.753,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000048428.jpg
+49676,ing_ot_chuong,False,0.977,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000049676.jpg
+49877,ing_chuoi ing_tao,False,0.99,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000049877.jpg
+50230,ing_ca_rot ing_can_tay,False,0.97,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000050230.jpg
+50578,ing_cam,False,0.903,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000050578.jpg
+50896,ing_cam,False,0.884,Attribution-NonCommercial License,http://images.cocodataset.org/val2017/000000050896.jpg
+51222,ing_cam ing_tao,False,0.965,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000051222.jpg
+52490,ing_bong_cai_xanh ing_ot_chuong ing_xuc_xich,False,0.974,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000052490.jpg
+53417,ing_chanh ing_dua_leo ing_tao,False,0.936,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000053417.jpg
+53744,ing_ca_chua ing_xa_lach,False,0.766,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000053744.jpg
+54218,ing_sua_chua,False,0.973,Attribution License,http://images.cocodataset.org/train2017/000000054218.jpg
+54521,ing_sua_tuoi,True,0.813,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000054521.jpg
+55873,ing_cam ing_chuoi ing_kiwi ing_nho ing_tao,False,0.945,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000055873.jpg
+56364,ing_cam ing_chanh ing_tao,False,0.914,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000056364.jpg
+56478,ing_bong_cai_xanh ing_thit_nguoi,False,0.866,Attribution License,http://images.cocodataset.org/train2017/000000056478.jpg
+56714,ing_cam ing_chuoi ing_tao,False,0.989,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000056714.jpg
+56772,ing_bong_cai_xanh ing_can_tay,False,0.99,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000056772.jpg
+57213,ing_thom,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000057213.jpg
+57353,ing_dua_tuoi,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000057353.jpg
+58008,ing_chuoi ing_tao,False,0.953,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000058008.jpg
+59483,ing_ca_chua ing_cam,False,0.96,Attribution License,http://images.cocodataset.org/train2017/000000059483.jpg
+59708,ing_chuoi ing_trai_bo,False,0.973,Attribution License,http://images.cocodataset.org/train2017/000000059708.jpg
+59996,ing_ca_rot ing_chuoi ing_ot_chuong ing_tao,False,0.974,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000059996.jpg
+60269,ing_bong_cai_trang ing_bong_cai_xanh ing_chanh ing_chuoi ing_hanh_tay,False,0.994,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000060269.jpg
+60855,ing_cam ing_tao,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000060855.jpg
+61133,ing_banh_quy,False,0.929,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000061133.jpg
+61382,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_chua ing_chuoi ing_tao,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000061382.jpg
+61658,ing_bong_cai_trang ing_bong_cai_xanh,False,0.653,Attribution-NonCommercial License,http://images.cocodataset.org/val2017/000000061658.jpg
+62219,ing_cam ing_chanh ing_chuoi ing_kiwi ing_tao,False,0.97,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000062219.jpg
+63409,ing_ca_chua ing_chuoi ing_xa_lach,False,0.996,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000063409.jpg
+63668,ing_bong_cai_trang ing_ca_rot ing_chuoi ing_hanh_tay ing_nam_mo,False,0.974,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000063668.jpg
+63671,ing_bong_cai_trang ing_bong_cai_xanh ing_hanh_tay ing_nam_mo,False,0.945,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000063671.jpg
+64704,ing_xa_lach,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000064704.jpg
+64779,ing_bong_cai_xanh ing_ca_rot ing_can_tay ing_dua_leo,False,0.741,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000064779.jpg
+64836,ing_ca_rot ing_mang_tay,False,0.968,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000064836.jpg
+65836,ing_chuoi ing_dau_tay ing_sua_tuoi,False,0.758,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000065836.jpg
+67261,ing_cam ing_chanh ing_tao,False,0.992,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000067261.jpg
+68059,ing_cam,False,0.925,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000068059.jpg
+68788,ing_cam ing_chuoi,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000068788.jpg
+69215,ing_cam ing_chuoi,False,0.977,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000069215.jpg
+69486,ing_thom,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000069486.jpg
+70213,ing_chanh,False,0.901,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000070213.jpg
+71682,ing_chanh,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000071682.jpg
+72275,ing_chuoi ing_tao,False,0.976,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000072275.jpg
+72729,ing_bong_cai_xanh ing_dau_que ing_hanh_tay,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000072729.jpg
+73019,ing_bi_ngoi ing_bong_cai_xanh,False,0.99,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000073019.jpg
+73326,ing_sua_tuoi,True,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000073326.jpg
+75319,ing_ca_rot ing_khoai_lang,False,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000075319.jpg
+75361,ing_cam ing_tao,False,0.979,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000075361.jpg
+76254,ing_cam ing_kiwi,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000076254.jpg
+76349,ing_cam,False,0.916,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000076349.jpg
+77542,ing_banh_mi ing_cam ing_thit_nguoi,False,0.642,Attribution License,http://images.cocodataset.org/train2017/000000077542.jpg
+78068,ing_bi_do,False,0.968,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000078068.jpg
+78477,ing_cam ing_chanh,False,0.83,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000078477.jpg
+78695,ing_chanh ing_chuoi ing_hanh_tay,False,0.924,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000078695.jpg
+78827,ing_chuoi ing_trai_bo,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000078827.jpg
+79172,ing_cam ing_chuoi ing_tao,False,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000079172.jpg
+79224,ing_cam,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000079224.jpg
+79792,ing_ca_rot ing_khoai_lang,False,0.795,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000079792.jpg
+79992,ing_chuoi ing_dua_tuoi,False,0.958,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000079992.jpg
+80395,ing_chuoi ing_thom,False,0.99,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000080395.jpg
+80495,ing_chuoi ing_tao,False,0.99,Attribution License,http://images.cocodataset.org/train2017/000000080495.jpg
+81323,ing_cam,False,0.947,Attribution License,http://images.cocodataset.org/train2017/000000081323.jpg
+81504,ing_banh_mi ing_bi_do ing_ca_rot ing_cam ing_chuoi ing_tao,False,0.808,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000081504.jpg
+81998,ing_cam ing_tao,False,0.972,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000081998.jpg
+82658,ing_chanh ing_kiwi ing_nho,False,0.959,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000082658.jpg
+83328,ing_cam,False,0.977,Attribution License,http://images.cocodataset.org/train2017/000000083328.jpg
+83531,ing_xuc_xich,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/val2017/000000083531.jpg
+83565,ing_bong_cai_trang ing_ca_chua ing_ca_rot ing_dua_leo ing_tao,False,0.968,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000083565.jpg
+85764,ing_bong_cai_xanh ing_xa_lach,False,0.978,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000085764.jpg
+85902,ing_cam,False,0.696,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000085902.jpg
+86611,ing_ca_rot ing_hanh_tay,False,0.713,Attribution License,http://images.cocodataset.org/train2017/000000086611.jpg
+87018,ing_cam ing_tao,False,0.981,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000087018.jpg
+87064,ing_bong_cai_xanh ing_ca_rot ing_hanh_la ing_khoai_tay ing_xa_lach,False,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000087064.jpg
+87235,ing_chuoi ing_khoai_tay ing_tao,False,0.998,Attribution License,http://images.cocodataset.org/train2017/000000087235.jpg
+87620,ing_cam,False,0.887,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000087620.jpg
+87890,ing_bong_cai_xanh ing_ca_rot ing_ot_chuong ing_xa_lach,False,0.994,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000087890.jpg
+88274,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot,False,0.998,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000088274.jpg
+88560,ing_cam ing_tao,False,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000088560.jpg
+88870,ing_cam ing_tao,False,0.929,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000088870.jpg
+88914,ing_bong_cai_xanh ing_dau_tay ing_hanh_la ing_khoai_tay,False,0.965,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000088914.jpg
+89318,ing_ca_rot ing_can_tay ing_hanh_tay,False,0.867,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000089318.jpg
+89603,ing_bi_do,False,0.764,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000089603.jpg
+90192,ing_cam ing_chuoi ing_dua_hau ing_kiwi ing_thom,False,0.894,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000090192.jpg
+90432,ing_cam ing_tao,False,0.993,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000090432.jpg
+90724,ing_bong_cai_xanh ing_ca_chua ing_chuoi ing_hanh_tay,False,0.97,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000090724.jpg
+90985,ing_ca_chua ing_cam,False,0.981,Attribution License,http://images.cocodataset.org/train2017/000000090985.jpg
+91263,ing_dau_olive,True,0.812,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000091263.jpg
+91766,ing_bong_cai_xanh ing_ca_rot ing_khoai_tay ing_trung_ga ing_xa_lach,False,0.981,Attribution License,http://images.cocodataset.org/train2017/000000091766.jpg
+91780,ing_banh_mi ing_tao,False,0.756,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000091780.jpg
+92031,ing_bong_cai_xanh ing_mang_tay ing_tao,False,0.996,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000092031.jpg
+93612,ing_hanh_tay,False,0.709,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000093612.jpg
+93666,ing_banh_quy ing_chuoi,False,0.645,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000093666.jpg
+94307,ing_ca_rot ing_hanh_tay,False,0.981,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000094307.jpg
+94514,ing_cam ing_tao,False,0.85,Attribution License,http://images.cocodataset.org/train2017/000000094514.jpg
+94564,ing_ca_chua ing_ca_rot ing_ca_tim,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000094564.jpg
+94984,ing_banh_mi,True,0.874,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000094984.jpg
+95427,ing_cam,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000095427.jpg
+97365,ing_banh_quy,False,0.747,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000097365.jpg
+97513,ing_bong_cai_xanh ing_ca_chua,False,0.704,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000097513.jpg
+97890,ing_cam,False,0.991,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000097890.jpg
+98127,ing_cam ing_ot_chuong ing_tao,False,0.79,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000098127.jpg
+98582,ing_banh_mi ing_bong_cai_xanh ing_ca_rot ing_hanh_tay ing_nam_mo,False,0.838,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000098582.jpg
+98729,ing_ca_rot ing_trai_bo ing_xa_lach,False,0.998,Attribution License,http://images.cocodataset.org/train2017/000000098729.jpg
+98904,ing_bo_lat,True,0.904,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000098904.jpg
+99222,ing_ca_chua ing_ca_rot ing_chuoi ing_tao ing_xa_lach,False,0.999,Attribution License,http://images.cocodataset.org/train2017/000000099222.jpg
+99295,ing_banh_quy ing_chuoi ing_tao,False,0.968,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000099295.jpg
+100542,ing_cam ing_chanh ing_chuoi ing_tao,False,0.925,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000100542.jpg
+101559,ing_ca_rot ing_hanh_tay ing_khoai_tay,False,0.988,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000101559.jpg
+101686,ing_chuoi ing_tao,False,0.961,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000101686.jpg
+101690,ing_bong_cai_xanh ing_ot_chuong,False,0.957,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000101690.jpg
+102469,ing_banh_mi ing_xuc_xich,False,0.856,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000102469.jpg
+102724,ing_cam ing_chuoi ing_dau_tay ing_tao ing_thom,False,0.994,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000102724.jpg
+102929,ing_sua_tuoi,False,0.644,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000102929.jpg
+103510,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot ing_can_tay ing_dua_leo ing_ot_chuong,False,0.665,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000103510.jpg
+103575,ing_cam ing_chuoi,False,0.645,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000103575.jpg
+104355,ing_bap ing_bong_cai_xanh ing_ca_chua ing_nam_mo,False,0.985,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000104355.jpg
+104395,ing_cam,False,0.982,Attribution License,http://images.cocodataset.org/train2017/000000104395.jpg
+104568,ing_cam ing_khoai_lang ing_tao ing_xa_lach,False,0.998,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000104568.jpg
+104808,ing_ca_rot ing_hanh_la,False,0.949,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000104808.jpg
+104827,ing_dau_que ing_dua_leo ing_tao,False,0.939,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000104827.jpg
+105066,ing_chuoi ing_dua_hau,False,0.999,Attribution License,http://images.cocodataset.org/train2017/000000105066.jpg
+105576,ing_bap ing_bong_cai_xanh ing_tao ing_toi,False,0.994,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000105576.jpg
+105762,ing_bong_cai_xanh ing_ca_rot ing_ot_chuong,False,0.925,Attribution License,http://images.cocodataset.org/train2017/000000105762.jpg
+105859,ing_cam,False,0.868,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000105859.jpg
+105865,ing_sua_tuoi,True,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000105865.jpg
+106315,ing_cam,False,0.749,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000106315.jpg
+106379,ing_cam,False,0.965,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000106379.jpg
+106639,ing_cam ing_chanh,False,0.613,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000106639.jpg
+106644,ing_cam ing_tao,False,0.891,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000106644.jpg
+106915,ing_bong_cai_xanh ing_ca_rot ing_chuoi ing_hanh_tay ing_ot_chuong ing_tao,False,0.931,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000106915.jpg
+107144,ing_thit_nguoi,False,0.875,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000107144.jpg
+107734,ing_cam ing_chuoi,False,0.956,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000107734.jpg
+108110,ing_ca_rot ing_hanh_tay ing_khoai_tay ing_ot_chuong,False,0.894,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000108110.jpg
+108617,ing_chanh ing_chuoi,False,0.74,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000108617.jpg
+108669,ing_chuoi ing_tao,False,0.973,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000108669.jpg
+108862,ing_cam ing_tao,False,0.962,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000108862.jpg
+109036,ing_cam ing_chuoi ing_tao,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000109036.jpg
+109588,ing_chanh,False,0.705,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000109588.jpg
+110089,ing_xuc_xich,False,0.871,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000110089.jpg
+110324,ing_cam ing_tao,False,0.998,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000110324.jpg
+110493,ing_hanh_la ing_trung_ga,False,0.742,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000110493.jpg
+110540,ing_xa_lach,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000110540.jpg
+110798,ing_chuoi ing_tao,False,0.814,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000110798.jpg
+110999,ing_cam ing_tao,False,0.924,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/val2017/000000110999.jpg
+111361,ing_cam ing_tao,False,0.989,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000111361.jpg
+111525,ing_chanh,False,1.0,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000111525.jpg
+112228,ing_nam_mo,False,0.874,Attribution License,http://images.cocodataset.org/train2017/000000112228.jpg
+112327,ing_ca_rot ing_cam ing_kiwi ing_tao,False,0.906,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000112327.jpg
+112378,ing_chuoi ing_dua_tuoi,False,0.9,Attribution-NonCommercial License,http://images.cocodataset.org/val2017/000000112378.jpg
+113113,ing_ca_chua ing_chanh ing_chuoi ing_ot_chuong ing_tao ing_trai_bo,False,0.997,Attribution License,http://images.cocodataset.org/train2017/000000113113.jpg
+113367,ing_cam ing_chuoi ing_tao,False,0.972,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000113367.jpg
+114153,ing_ca_rot ing_cam,False,0.961,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000114153.jpg
+114259,ing_chuoi ing_dau_tay ing_nho,False,0.784,Attribution License,http://images.cocodataset.org/train2017/000000114259.jpg
+114503,ing_mat_ong,False,0.744,Attribution License,http://images.cocodataset.org/train2017/000000114503.jpg
+114504,ing_dua_leo ing_tao,False,0.933,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000114504.jpg
+114541,ing_banh_mi ing_ca_chua,False,0.821,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000114541.jpg
+116845,ing_hanh_tay ing_tao,False,0.987,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000116845.jpg
+118060,ing_ca_rot ing_can_tay ing_hanh_tay,False,0.981,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000118060.jpg
+118417,ing_trung_ga,False,0.601,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000118417.jpg
+118477,ing_sua_tuoi,False,0.628,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000118477.jpg
+118543,ing_bong_cai_xanh ing_ca_rot ing_hanh_tay ing_tao,False,0.947,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000118543.jpg
+119596,ing_bi_ngoi ing_ca_chua ing_ca_rot ing_dua_hau ing_toi,False,0.989,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000119596.jpg
+120018,ing_bo_lat,True,0.993,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000120018.jpg
+120127,ing_cam ing_chuoi,False,0.949,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000120127.jpg
+120369,ing_cam ing_chuoi,False,0.973,Attribution License,http://images.cocodataset.org/train2017/000000120369.jpg
+121987,ing_chuoi ing_toi,False,0.995,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000121987.jpg
+122047,ing_chanh,False,0.762,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000122047.jpg
+124135,ing_ca_rot ing_tao,False,0.988,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000124135.jpg
+124836,ing_banh_mi ing_dau_que ing_tao,False,0.936,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000124836.jpg
+125499,ing_chuoi ing_dua_hau ing_tao,False,0.992,Attribution License,http://images.cocodataset.org/train2017/000000125499.jpg
+125936,ing_chuoi ing_tao,False,0.977,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000125936.jpg
+126610,ing_bo_lat,True,0.991,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000126610.jpg
+126733,ing_ca_chua ing_ca_tim ing_chuoi ing_dua_leo ing_tao,False,0.939,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000126733.jpg
+126914,ing_cam ing_can_tay ing_nho,False,0.964,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000126914.jpg
+127028,ing_cam ing_tao,False,0.975,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000127028.jpg
+127535,ing_chuoi ing_tao,False,0.984,Attribution License,http://images.cocodataset.org/train2017/000000127535.jpg
+127866,ing_ca_rot ing_chuoi ing_trai_bo,False,0.999,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000127866.jpg
+128170,ing_cam ing_chanh,False,0.813,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000128170.jpg
+128175,ing_cam ing_chuoi ing_tao,False,0.961,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000128175.jpg
+129166,ing_sua_tuoi,True,0.922,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000129166.jpg
+129782,ing_cam ing_tao,False,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000129782.jpg
+130171,ing_ca_rot ing_hanh_tay,False,0.929,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000130171.jpg
+130269,ing_chuoi ing_tao,False,0.974,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000130269.jpg
+130948,ing_bi_do,False,0.87,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000130948.jpg
+132000,ing_bo_dau_phong ing_chuoi,False,0.785,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000132000.jpg
+132538,ing_cam ing_chuoi ing_nho,False,0.894,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000132538.jpg
+133050,ing_ca_rot ing_can_tay ing_hanh_tay,False,0.944,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000133050.jpg
+133161,ing_cam ing_chanh,False,0.978,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000133161.jpg
+134072,ing_chuoi ing_nho,False,0.798,Attribution License,http://images.cocodataset.org/train2017/000000134072.jpg
+134231,ing_bong_cai_trang ing_bong_cai_xanh,False,1.0,Attribution License,http://images.cocodataset.org/train2017/000000134231.jpg
+135460,ing_chuoi ing_sua_tuoi,False,0.721,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000135460.jpg
+135744,ing_chuoi ing_dua_leo,False,0.998,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000135744.jpg
+136711,ing_bong_cai_xanh ing_ca_rot ing_cam ing_chuoi ing_khoai_lang ing_tao ing_xa_lach,False,0.984,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000136711.jpg
+136772,ing_cam ing_dau_tay,False,0.924,Attribution-NonCommercial License,http://images.cocodataset.org/val2017/000000136772.jpg
+137273,ing_chuoi ing_tao,False,0.934,Attribution License,http://images.cocodataset.org/train2017/000000137273.jpg
+137320,ing_ca_chua ing_ca_tim ing_chuoi ing_dua_tuoi ing_tao,False,0.996,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000137320.jpg
+138315,ing_cam ing_chuoi ing_tao,False,0.829,Attribution License,http://images.cocodataset.org/train2017/000000138315.jpg
+139099,ing_dua_hau,False,0.875,Attribution-NoDerivs License,http://images.cocodataset.org/val2017/000000139099.jpg
+139634,ing_chanh,False,0.771,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000139634.jpg
+139734,ing_cam ing_chuoi,False,0.987,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000139734.jpg
+140067,ing_cam ing_chuoi,False,0.983,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000140067.jpg
+140866,ing_bo_lat ing_cam ing_chuoi ing_trung_ga,False,0.829,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000140866.jpg
+141166,ing_cam ing_hanh_tay,False,0.974,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000141166.jpg
+141228,ing_sua_tuoi,True,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000141228.jpg
+141741,ing_cam ing_chuoi ing_tao,False,0.929,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000141741.jpg
+142420,ing_bo_dau_phong ing_trung_ga,True,0.996,Attribution License,http://images.cocodataset.org/train2017/000000142420.jpg
+143236,ing_hanh_tay,False,0.751,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000143236.jpg
+143252,ing_dau_que,False,0.999,Attribution License,http://images.cocodataset.org/train2017/000000143252.jpg
+143557,ing_bap ing_ca_rot,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000143557.jpg
+144484,ing_chuoi ing_mang_tay,False,0.998,Attribution License,http://images.cocodataset.org/train2017/000000144484.jpg
+144633,ing_bong_cai_xanh ing_can_tay,False,0.981,Attribution License,http://images.cocodataset.org/train2017/000000144633.jpg
+144760,ing_chanh ing_chuoi ing_tao,False,0.987,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000144760.jpg
+145155,ing_bong_cai_xanh ing_nho,False,0.754,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000145155.jpg
+145318,ing_chuoi ing_sua_chua,False,0.722,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000145318.jpg
+146711,ing_dua_leo ing_trai_bo,False,0.978,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000146711.jpg
+146841,ing_chuoi ing_khoai_tay,False,1.0,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000146841.jpg
+146917,ing_dua_hau,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000146917.jpg
+147366,ing_thom,False,1.0,Attribution License,http://images.cocodataset.org/train2017/000000147366.jpg
+147618,ing_cam ing_chanh ing_chuoi ing_dua_hau ing_kiwi ing_nho ing_tao ing_thom,False,1.0,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000147618.jpg
+148479,ing_ca_chua ing_chuoi ing_hanh_tay ing_khoai_tay,False,0.988,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000148479.jpg
+148549,ing_chuoi ing_thom,False,0.964,Attribution License,http://images.cocodataset.org/train2017/000000148549.jpg
+149456,ing_bong_cai_trang ing_ca_chua ing_ca_rot ing_dau_ha_lan ing_dua_leo ing_khoai_tay ing_xa_lach,False,0.935,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000149456.jpg
+150442,ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_khoai_tay,False,0.796,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000150442.jpg
+150788,ing_chuoi ing_toi,False,0.978,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000150788.jpg
+151017,ing_hanh_tay,False,0.989,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000151017.jpg
+151375,ing_chuoi ing_thom,False,0.689,Attribution License,http://images.cocodataset.org/train2017/000000151375.jpg
+151482,ing_ca_rot ing_can_tay ing_xa_lach,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000151482.jpg
+152353,ing_kiwi,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000152353.jpg
+152776,ing_ca_rot ing_hanh_la,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000152776.jpg
+153476,ing_bi_do,False,0.7,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000153476.jpg
+154155,ing_tao ing_thom,False,0.991,Attribution License,http://images.cocodataset.org/train2017/000000154155.jpg
+154167,ing_cam ing_chanh,False,0.982,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000154167.jpg
+154279,ing_ca_chua ing_ca_rot,False,0.722,Attribution License,http://images.cocodataset.org/train2017/000000154279.jpg
+155860,ing_chuoi ing_tao,False,0.978,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000155860.jpg
+156242,ing_cam ing_tao,False,1.0,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000156242.jpg
+156772,ing_cam ing_tao,False,0.986,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000156772.jpg
+157249,ing_bi_ngoi ing_ca_chua ing_ca_tim ing_chanh ing_ot_chuong,False,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000157249.jpg
+157288,ing_du_du,False,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000157288.jpg
+157860,ing_cam ing_chanh ing_chuoi,False,0.985,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000157860.jpg
+158660,ing_chuoi ing_tao,False,0.665,Attribution-NoDerivs License,http://images.cocodataset.org/val2017/000000158660.jpg
+158686,ing_bong_cai_xanh ing_ca_rot ing_khoai_lang,False,0.982,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000158686.jpg
+159682,ing_chuoi ing_gung,False,0.992,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000159682.jpg
+160629,ing_thom,False,1.0,Attribution License,http://images.cocodataset.org/train2017/000000160629.jpg
+161705,ing_chanh,False,0.888,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000161705.jpg
+162213,ing_ca_rot ing_hanh_tay,False,0.984,Attribution License,http://images.cocodataset.org/train2017/000000162213.jpg
+162646,ing_bong_cai_xanh ing_ca_chua ing_dau_que ing_dua_leo,False,0.957,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000162646.jpg
+162760,ing_ca_rot ing_khoai_tay,False,0.807,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000162760.jpg
+163180,ing_chuoi ing_tao ing_thom,False,0.612,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000163180.jpg
+163559,ing_khoai_tay,False,0.991,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000163559.jpg
+163852,ing_ca_rot ing_xa_lach,False,0.75,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000163852.jpg
+165142,ing_bap ing_ca_chua ing_ca_rot ing_dau_que ing_khoai_tay ing_xa_lach,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000165142.jpg
+165162,ing_trung_ga,True,1.0,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000165162.jpg
+165373,ing_xuc_xich,False,0.607,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000165373.jpg
+165426,ing_trung_ga,False,0.655,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000165426.jpg
+165639,ing_ca_tim ing_chuoi,False,0.964,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000165639.jpg
+166275,ing_chuoi ing_dua_hau,False,0.984,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000166275.jpg
+166320,ing_mat_ong,False,0.989,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000166320.jpg
+166797,ing_chuoi ing_dau_tay,False,0.991,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000166797.jpg
+167393,ing_bi_ngoi,False,0.971,Attribution License,http://images.cocodataset.org/train2017/000000167393.jpg
+167713,ing_hanh_tay,False,0.976,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000167713.jpg
+167740,ing_cam ing_gung,False,0.956,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000167740.jpg
+168472,ing_cam ing_chuoi ing_tao,False,0.935,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000168472.jpg
+168512,ing_mat_ong,False,0.86,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000168512.jpg
+168595,ing_ca_rot ing_gung ing_tao,False,0.989,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000168595.jpg
+168686,ing_bong_cai_xanh ing_cam,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000168686.jpg
+168963,ing_thom,False,0.961,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000168963.jpg
+169111,ing_cam ing_tao,False,0.987,Attribution License,http://images.cocodataset.org/train2017/000000169111.jpg
+169529,ing_chanh ing_tao,False,0.917,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000169529.jpg
+169573,ing_chuoi ing_mang_tay,False,1.0,Attribution License,http://images.cocodataset.org/train2017/000000169573.jpg
+169794,ing_chuoi ing_tao,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000169794.jpg
+172137,ing_chanh ing_chuoi ing_tao,False,0.749,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000172137.jpg
+172143,ing_ca_rot ing_chanh ing_dua_leo ing_gung ing_ot_chuong ing_tao,False,0.897,Attribution License,http://images.cocodataset.org/train2017/000000172143.jpg
+172622,ing_hanh_la,False,0.938,Attribution License,http://images.cocodataset.org/train2017/000000172622.jpg
+172658,ing_ca_rot ing_xa_lach,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000172658.jpg
+174499,ing_bi_do ing_chanh ing_chuoi,False,0.982,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000174499.jpg
+175116,ing_bong_cai_xanh ing_ca_rot ing_hanh_la ing_hanh_tay ing_khoai_tay ing_ot_chuong,False,0.945,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000175116.jpg
+176085,ing_cam ing_chuoi,False,0.938,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000176085.jpg
+176558,ing_chuoi ing_tao,False,0.613,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000176558.jpg
+177010,ing_bi_ngoi ing_bong_cai_trang ing_bong_cai_xanh ing_chanh ing_hanh_tay ing_tao ing_trai_bo ing_xa_lach,False,0.972,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000177010.jpg
+177449,ing_cam ing_tao,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000177449.jpg
+177658,ing_banh_mi ing_trai_bo ing_xa_lach,False,0.771,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000177658.jpg
+178520,ing_ca_rot ing_thit_nguoi,False,0.726,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000178520.jpg
+178821,ing_can_tay,False,0.943,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000178821.jpg
+181260,ing_ca_rot ing_dua_leo ing_tom,False,0.826,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000181260.jpg
+181468,ing_dua_hau,False,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000181468.jpg
+182050,ing_sua_tuoi,True,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000182050.jpg
+183435,ing_ca_chua ing_ca_rot ing_cam ing_tao,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000183435.jpg
+184590,ing_ca_rot ing_xa_lach,False,0.989,Attribution License,http://images.cocodataset.org/train2017/000000184590.jpg
+184773,ing_cam ing_chuoi ing_thom,False,0.978,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000184773.jpg
+185201,ing_thit_bo,False,0.913,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000185201.jpg
+185436,ing_bong_cai_xanh ing_ca_chua ing_chuoi ing_ot_chuong ing_tao,False,0.941,Attribution License,http://images.cocodataset.org/train2017/000000185436.jpg
+185599,ing_cam ing_tao,False,0.988,Attribution-NonCommercial License,http://images.cocodataset.org/val2017/000000185599.jpg
+186131,ing_ca_rot ing_khoai_tay,False,0.916,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000186131.jpg
+186586,ing_ca_rot ing_khoai_tay,False,0.983,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000186586.jpg
+186892,ing_xuc_xich,False,0.795,Attribution License,http://images.cocodataset.org/train2017/000000186892.jpg
+187400,ing_bo_lat,False,0.986,Attribution License,http://images.cocodataset.org/train2017/000000187400.jpg
+188345,ing_dau_tay,False,0.792,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000188345.jpg
+189078,ing_cam ing_chuoi ing_ot_chuong ing_tao,False,0.981,Attribution License,http://images.cocodataset.org/val2017/000000189078.jpg
+189539,ing_chuoi ing_tao,False,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000189539.jpg
+190469,ing_bong_cai_xanh ing_ca_chua ing_can_tay,False,0.955,Attribution License,http://images.cocodataset.org/train2017/000000190469.jpg
+190486,ing_chuoi ing_kiwi ing_tao,False,0.993,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000190486.jpg
+190805,ing_xa_lach,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000190805.jpg
+191156,ing_ot_chuong ing_trung_ga,False,0.991,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000191156.jpg
+191329,ing_thit_bo,False,0.695,Attribution License,http://images.cocodataset.org/train2017/000000191329.jpg
+191854,ing_cam ing_hanh_tay,False,0.922,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000191854.jpg
+192301,ing_cam ing_tao,False,1.0,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000192301.jpg
+192660,ing_dua_hau ing_thom,False,1.0,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000192660.jpg
+192692,ing_cam ing_chanh,False,0.958,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000192692.jpg
+192744,ing_cam ing_chuoi ing_tao ing_trai_bo,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000192744.jpg
+193673,ing_chuoi ing_trai_bo,False,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000193673.jpg
+193751,ing_chanh ing_chuoi ing_kiwi ing_tao ing_trai_bo,False,0.903,Attribution License,http://images.cocodataset.org/train2017/000000193751.jpg
+194184,ing_chuoi ing_dua_hau,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000194184.jpg
+194974,ing_chanh,False,0.835,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000194974.jpg
+195317,ing_sua_chua,False,0.993,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000195317.jpg
+195508,ing_bong_cai_xanh ing_ca_rot ing_ot_chuong,False,0.921,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000195508.jpg
+196064,ing_ca_rot ing_tao ing_xa_lach,False,0.979,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000196064.jpg
+196663,ing_bong_cai_xanh ing_hanh_tay ing_khoai_tay,False,0.931,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000196663.jpg
+196699,ing_ot_chuong,False,0.613,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000196699.jpg
+198030,ing_chuoi ing_dau_tay ing_tao ing_thom,False,0.921,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000198030.jpg
+198764,ing_chuoi ing_trai_bo,False,0.975,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000198764.jpg
+199133,ing_cam ing_sua_tuoi ing_tao,False,0.928,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000199133.jpg
+199698,ing_chuoi ing_du_du ing_thom,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000199698.jpg
+199958,ing_ca_rot ing_cam ing_hanh_la ing_sua_chua,False,0.938,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000199958.jpg
+200495,ing_chanh,False,0.959,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000200495.jpg
+200862,ing_bong_cai_xanh ing_ca_rot ing_chanh ing_xa_lach,False,0.99,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000200862.jpg
+202178,ing_bap ing_ca_chua ing_chuoi ing_dau_tay ing_hanh_tay ing_kiwi ing_thom ing_trai_bo,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000202178.jpg
+202782,ing_cam,True,0.964,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000202782.jpg
+202888,ing_chuoi ing_thom,False,0.987,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000202888.jpg
+203095,ing_ca_rot ing_hanh_la ing_hanh_tay ing_tao,False,0.94,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/val2017/000000203095.jpg
+203163,ing_sua_tuoi,True,0.929,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000203163.jpg
+203618,ing_kiwi ing_thom,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000203618.jpg
+203881,ing_chanh ing_chuoi,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000203881.jpg
+204174,ing_cam ing_chanh ing_chuoi ing_tao ing_trai_bo,False,0.991,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000204174.jpg
+204241,ing_ca_rot ing_cam ing_chanh ing_khoai_tay ing_trai_bo ing_xa_lach,False,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000204241.jpg
+204683,ing_chuoi ing_tao,False,0.601,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000204683.jpg
+204757,ing_tom,False,0.846,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000204757.jpg
+204830,ing_bong_cai_xanh ing_ca_rot ing_can_tay ing_hanh_tay,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000204830.jpg
+205308,ing_xa_lach,False,0.622,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000205308.jpg
+205461,ing_thom ing_trai_bo,False,1.0,Attribution License,http://images.cocodataset.org/train2017/000000205461.jpg
+205477,ing_bap ing_chuoi ing_tao,False,0.985,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000205477.jpg
+205571,ing_ca_chua ing_ca_rot ing_hanh_tay ing_tao,False,0.978,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000205571.jpg
+205861,ing_bong_cai_xanh ing_ca_rot ing_dau_ha_lan ing_dau_tay ing_xa_lach,False,0.99,Attribution License,http://images.cocodataset.org/train2017/000000205861.jpg
+206068,ing_cam ing_chuoi ing_kiwi ing_nho,False,0.973,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000206068.jpg
+206926,ing_dau_que ing_hanh_tay,False,0.88,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000206926.jpg
+207738,ing_cam ing_chanh ing_chuoi ing_nho ing_tao,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000207738.jpg
+208304,ing_ca_rot ing_dau_olive ing_hanh_tay ing_ot_chuong,False,0.933,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000208304.jpg
+208548,ing_dua_hau,False,0.834,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000208548.jpg
+208712,ing_cam ing_chuoi ing_tao,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000208712.jpg
+209441,ing_chuoi ing_tao,False,0.943,Attribution License,http://images.cocodataset.org/train2017/000000209441.jpg
+209449,ing_bong_cai_xanh ing_hanh_tay,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000209449.jpg
+211138,ing_banh_mi ing_tom,False,0.628,Attribution License,http://images.cocodataset.org/train2017/000000211138.jpg
+211243,ing_chuoi ing_sua_tuoi ing_tao,False,0.951,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000211243.jpg
+211445,ing_ca_chua ing_cam ing_chuoi ing_trai_bo,False,0.963,Attribution License,http://images.cocodataset.org/train2017/000000211445.jpg
+211756,ing_cam ing_chanh,False,0.837,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000211756.jpg
+212197,ing_bap ing_chuoi,False,0.893,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000212197.jpg
+212462,ing_cam ing_chuoi ing_thom,False,0.956,Attribution License,http://images.cocodataset.org/train2017/000000212462.jpg
+212533,ing_thom,False,0.645,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000212533.jpg
+213935,ing_cam ing_tao,False,0.988,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/val2017/000000213935.jpg
+215592,ing_cam ing_tao,False,0.867,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000215592.jpg
+215901,ing_cam ing_chuoi ing_tao,False,0.683,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000215901.jpg
+216710,ing_ca_chua ing_nam_mo ing_trung_ga,False,0.76,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000216710.jpg
+217238,ing_bo_lat,False,0.829,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000217238.jpg
+217448,ing_ca_rot ing_hanh_la ing_khoai_tay,False,0.992,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000217448.jpg
+217753,ing_cam ing_nho,False,0.995,Attribution-NoDerivs License,http://images.cocodataset.org/val2017/000000217753.jpg
+218334,ing_chuoi ing_tao,False,0.899,Attribution License,http://images.cocodataset.org/train2017/000000218334.jpg
+218846,ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_ot_chuong,False,0.991,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000218846.jpg
+218990,ing_chuoi ing_hanh_tay ing_kiwi ing_nam_mo ing_tao,False,0.987,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000218990.jpg
+220216,ing_ca_chua ing_khoai_tay ing_ot ing_tao,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000220216.jpg
+221894,ing_ca_rot ing_tao,False,0.989,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000221894.jpg
+223599,ing_dua_hau,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000223599.jpg
+224289,ing_chuoi ing_tao,False,0.932,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000224289.jpg
+224759,ing_bong_cai_xanh ing_ca_rot ing_khoai_lang,False,0.918,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000224759.jpg
+225129,ing_bong_cai_xanh ing_ca_chua ing_dau_que ing_dua_leo ing_ot_chuong,False,0.988,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000225129.jpg
+226102,ing_chanh,False,0.835,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000226102.jpg
+226170,ing_bong_cai_xanh ing_ca_rot ing_dau_ha_lan,False,0.971,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000226170.jpg
+226552,ing_cam ing_tao,False,0.996,Attribution License,http://images.cocodataset.org/train2017/000000226552.jpg
+227185,ing_chuoi ing_mat_ong,False,0.987,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000227185.jpg
+227958,ing_dua_hau,False,1.0,Attribution License,http://images.cocodataset.org/train2017/000000227958.jpg
+229530,ing_dua_hau,False,0.999,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000229530.jpg
+230152,ing_cam ing_chuoi,False,0.96,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000230152.jpg
+230272,ing_sua_tuoi,False,0.829,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000230272.jpg
+230381,ing_dua_leo,False,1.0,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000230381.jpg
+231339,ing_trung_ga,True,0.957,Attribution-NonCommercial License,http://images.cocodataset.org/val2017/000000231339.jpg
+231500,ing_dua_leo,False,0.883,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000231500.jpg
+232341,ing_chuoi ing_tao,False,0.968,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000232341.jpg
+233366,ing_cam ing_chuoi ing_dua_hau ing_tao ing_thom,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000233366.jpg
+233556,ing_ca_rot ing_dua_leo,False,0.957,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000233556.jpg
+234083,ing_dua_hau ing_ot_chuong ing_sua_tuoi,False,0.962,Attribution License,http://images.cocodataset.org/train2017/000000234083.jpg
+234328,ing_sua_tuoi,True,0.997,Attribution License,http://images.cocodataset.org/train2017/000000234328.jpg
+234614,ing_cam ing_chuoi ing_hanh_la,False,0.989,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000234614.jpg
+235352,ing_can_tay ing_sua_tuoi,True,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000235352.jpg
+235790,ing_tom,False,0.676,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000235790.jpg
+236316,ing_tao ing_thit_bo ing_trai_bo,False,0.639,Attribution License,http://images.cocodataset.org/train2017/000000236316.jpg
+236323,ing_bo_lat,False,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000236323.jpg
+236425,ing_chuoi ing_tao,False,0.886,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000236425.jpg
+236484,ing_chuoi ing_thom,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000236484.jpg
+237077,ing_dau_olive,False,0.994,Attribution License,http://images.cocodataset.org/train2017/000000237077.jpg
+238007,ing_bong_cai_xanh ing_ca_rot ing_nam_mo,False,0.79,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000238007.jpg
+238187,ing_chuoi ing_tao,False,0.849,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000238187.jpg
+238858,ing_cam ing_tao,False,0.976,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000238858.jpg
+238989,ing_chanh ing_chuoi,False,0.933,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000238989.jpg
+239038,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_can_tay ing_nam_mo,False,0.984,Attribution License,http://images.cocodataset.org/train2017/000000239038.jpg
+240273,ing_chuoi ing_tao,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000240273.jpg
+240323,ing_ca_rot ing_trai_bo,False,0.777,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000240323.jpg
+240485,ing_cam ing_xa_lach,False,0.915,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000240485.jpg
+241209,ing_dua_leo,False,0.821,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000241209.jpg
+241312,ing_bong_cai_xanh ing_khoai_tay ing_nam_mo ing_tao ing_toi,False,0.68,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000241312.jpg
+242368,ing_bong_cai_trang ing_bong_cai_xanh,False,0.978,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000242368.jpg
+243090,ing_bo_lat,True,0.999,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000243090.jpg
+243173,ing_sua_tuoi,True,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000243173.jpg
+243910,ing_bo_lat ing_chuoi,False,0.861,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000243910.jpg
+244401,ing_bong_cai_xanh ing_ca_rot ing_xa_lach,False,0.97,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000244401.jpg
+244853,ing_bong_cai_xanh ing_chanh ing_khoai_tay ing_xa_lach,False,0.984,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000244853.jpg
+245242,ing_banh_mi ing_ca_rot,False,0.956,Attribution License,http://images.cocodataset.org/train2017/000000245242.jpg
+246069,ing_bong_cai_xanh ing_ca_rot ing_can_tay ing_hanh_tay ing_toi,True,0.984,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000246069.jpg
+246199,ing_cam ing_chuoi,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000246199.jpg
+246382,ing_cam ing_chuoi ing_dau_tay ing_tao,False,0.732,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000246382.jpg
+247603,ing_cam ing_chanh ing_hanh_tay ing_trai_bo,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000247603.jpg
+248370,ing_ca_rot ing_ca_tim ing_dua_leo ing_mang_tay,False,0.999,Attribution License,http://images.cocodataset.org/train2017/000000248370.jpg
+249365,ing_bong_cai_trang ing_ca_rot ing_chanh ing_hanh_la ing_hanh_tay,False,0.881,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000249365.jpg
+249556,ing_ca_rot ing_cam ing_chanh ing_hanh_la ing_xa_lach,False,0.965,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000249556.jpg
+249682,ing_bong_cai_xanh ing_hanh_la,False,0.981,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000249682.jpg
+249947,ing_bong_cai_trang ing_bong_cai_xanh ing_can_tay,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000249947.jpg
+249974,ing_chuoi ing_tao,False,0.991,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000249974.jpg
+250043,ing_chuoi ing_thom ing_trai_bo,False,0.983,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000250043.jpg
+250698,ing_ca_chua ing_ca_rot ing_dua_leo,False,0.836,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000250698.jpg
+250909,ing_chuoi ing_tao,False,0.99,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000250909.jpg
+250958,ing_cam ing_tao,False,0.981,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000250958.jpg
+251537,ing_ca_rot ing_can_tay,False,0.901,Attribution-NoDerivs License,http://images.cocodataset.org/val2017/000000251537.jpg
+252137,ing_ca_rot ing_can_tay ing_hanh_tay ing_khoai_tay,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000252137.jpg
+252381,ing_bong_cai_xanh ing_mang_tay,False,0.783,Attribution License,http://images.cocodataset.org/train2017/000000252381.jpg
+252787,ing_chuoi ing_tao,False,0.653,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000252787.jpg
+253233,ing_ca_rot ing_cam ing_hanh_la,False,0.987,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000253233.jpg
+253890,ing_cam ing_tao,False,0.902,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000253890.jpg
+254117,ing_ca_rot ing_tao,False,0.991,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000254117.jpg
+254143,ing_cam ing_chuoi ing_ot_chuong,False,0.81,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000254143.jpg
+254431,ing_ca_tim ing_cam ing_chanh ing_chuoi ing_dua_leo ing_gung ing_trai_bo,False,0.989,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000254431.jpg
+254882,ing_cam ing_chanh ing_tao,False,0.997,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000254882.jpg
+255089,ing_cam ing_chanh,False,0.889,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000255089.jpg
+256197,ing_banh_mi ing_thit_nguoi,False,0.689,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000256197.jpg
+256337,ing_trung_ga,True,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000256337.jpg
+256575,ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_dua_leo,False,0.831,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000256575.jpg
+258883,ing_hanh_tay,False,0.734,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000258883.jpg
+259216,ing_chuoi ing_tao,False,1.0,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000259216.jpg
+259465,ing_bong_cai_trang ing_can_tay ing_ot_chuong,False,0.703,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000259465.jpg
+259594,ing_dua_leo,False,0.716,Attribution License,http://images.cocodataset.org/train2017/000000259594.jpg
+260293,ing_chanh,False,0.901,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000260293.jpg
+260347,ing_chuoi ing_tao ing_xa_lach,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000260347.jpg
+260359,ing_bong_cai_trang ing_ca_tim,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000260359.jpg
+260418,ing_chuoi ing_tao,False,0.943,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000260418.jpg
+260512,ing_xuc_xich,False,0.613,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000260512.jpg
+260580,ing_cam ing_chuoi ing_tao,False,0.977,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000260580.jpg
+260715,ing_cam ing_chuoi ing_tao ing_thom ing_trai_bo,False,0.996,Attribution License,http://images.cocodataset.org/train2017/000000260715.jpg
+261503,ing_chuoi ing_tao,False,0.989,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000261503.jpg
+261720,ing_ca_rot ing_can_tay ing_dua_leo ing_gung,False,0.985,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000261720.jpg
+262748,ing_chuoi ing_dua_hau ing_kiwi,False,0.714,Attribution License,http://images.cocodataset.org/train2017/000000262748.jpg
+263178,ing_chanh ing_chuoi ing_trai_bo,False,0.994,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000263178.jpg
+263574,ing_bi_do ing_ca_chua ing_dua_leo ing_ot_chuong ing_tao ing_toi,False,0.994,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000263574.jpg
+263723,ing_ot_chuong,False,0.603,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000263723.jpg
+263744,ing_cam ing_chuoi ing_tao,False,0.987,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000263744.jpg
+263783,ing_kiwi ing_tao,False,0.966,Attribution License,http://images.cocodataset.org/train2017/000000263783.jpg
+264395,ing_trung_ga,False,0.876,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000264395.jpg
+265070,ing_sua_chua,False,0.966,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000265070.jpg
+265597,ing_bo_lat ing_sua_tuoi,True,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000265597.jpg
+265713,ing_cam ing_chuoi,False,0.742,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000265713.jpg
+265839,ing_cam ing_dua_leo ing_tao,False,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000265839.jpg
+266550,ing_bong_cai_xanh ing_mang_tay,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000266550.jpg
+267349,ing_cam ing_nho ing_tao,False,0.955,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000267349.jpg
+267788,ing_bi_ngoi ing_chuoi ing_tao,False,0.864,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000267788.jpg
+268809,ing_chuoi ing_du_du ing_nam_mo,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000268809.jpg
+269592,ing_ca_chua ing_tao,False,0.908,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000269592.jpg
+270554,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot,False,0.991,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000270554.jpg
+270579,ing_cam ing_chanh ing_tao ing_trai_bo,False,0.993,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000270579.jpg
+270651,ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_dau_hu ing_ot_chuong,False,0.62,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000270651.jpg
+272111,ing_chanh,False,0.891,Attribution License,http://images.cocodataset.org/train2017/000000272111.jpg
+273317,ing_bong_cai_trang,False,1.0,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000273317.jpg
+273442,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot ing_dau_que,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000273442.jpg
+275035,ing_chanh ing_dua_hau ing_kiwi ing_nho,False,0.992,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000275035.jpg
+275175,ing_bong_cai_xanh ing_ot_chuong,False,0.982,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000275175.jpg
+275700,ing_cam ing_tao,False,0.977,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000275700.jpg
+276069,ing_banh_quy ing_ca_rot,False,0.721,Attribution License,http://images.cocodataset.org/train2017/000000276069.jpg
+276781,ing_chuoi ing_tao,False,0.954,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000276781.jpg
+279027,ing_khoai_tay,False,0.918,Attribution License,http://images.cocodataset.org/train2017/000000279027.jpg
+280666,ing_thom,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000280666.jpg
+280819,ing_chuoi ing_thom ing_trai_bo,False,0.831,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000280819.jpg
+282583,ing_chuoi ing_tao,False,0.929,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000282583.jpg
+284025,ing_cam ing_chanh ing_chuoi,False,0.992,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000284025.jpg
+284448,ing_cam ing_dau_tay ing_xa_lach,False,0.895,Attribution License,http://images.cocodataset.org/train2017/000000284448.jpg
+284545,ing_bong_cai_xanh ing_ca_tim ing_toi,False,0.958,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000284545.jpg
+286914,ing_chuoi ing_dau_tay ing_dua_hau,False,0.845,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000286914.jpg
+287094,ing_ca_rot ing_chanh ing_tao,False,0.994,Attribution License,http://images.cocodataset.org/train2017/000000287094.jpg
+287667,ing_ca_rot ing_hanh_tay,False,0.735,Attribution License,http://images.cocodataset.org/val2017/000000287667.jpg
+287867,ing_thit_nguoi ing_trung_ga,False,0.88,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000287867.jpg
+288723,ing_bong_cai_xanh ing_ca_rot ing_hanh_tay,False,0.905,Attribution License,http://images.cocodataset.org/train2017/000000288723.jpg
+289170,ing_chuoi ing_tao,False,0.972,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000289170.jpg
+289187,ing_chuoi ing_tao,False,0.995,Attribution License,http://images.cocodataset.org/train2017/000000289187.jpg
+289309,ing_cam ing_chanh ing_chuoi ing_tao ing_thom,False,0.891,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000289309.jpg
+290034,ing_thom,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000290034.jpg
+290425,ing_ca_rot ing_dua_leo ing_ot_chuong,False,0.933,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000290425.jpg
+290864,ing_bong_cai_xanh ing_can_tay,False,1.0,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000290864.jpg
+291236,ing_chuoi ing_tao,False,0.88,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000291236.jpg
+291347,ing_chuoi ing_kiwi ing_nho ing_tao,False,0.855,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000291347.jpg
+292533,ing_bong_cai_xanh ing_khoai_tay ing_xa_lach,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000292533.jpg
+293012,ing_chuoi ing_tao,False,0.984,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000293012.jpg
+294035,ing_sua_tuoi,True,0.935,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000294035.jpg
+294323,ing_bo_lat,True,0.998,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000294323.jpg
+294346,ing_sua_tuoi,True,0.942,Attribution License,http://images.cocodataset.org/train2017/000000294346.jpg
+295049,ing_cam ing_dau_tay ing_tao,False,0.895,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000295049.jpg
+295269,ing_banh_quy,False,0.738,Attribution License,http://images.cocodataset.org/train2017/000000295269.jpg
+295837,ing_bi_do,True,0.752,Attribution License,http://images.cocodataset.org/train2017/000000295837.jpg
+296322,ing_chuoi ing_nho,False,0.989,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000296322.jpg
+296471,ing_trung_ga,True,0.979,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000296471.jpg
+296892,ing_bo_dau_phong ing_chuoi,False,0.843,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000296892.jpg
+297764,ing_bo_lat ing_chuoi,False,0.779,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000297764.jpg
+298189,ing_ca_chua ing_ca_rot,False,0.728,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000298189.jpg
+298629,ing_bi_do,False,0.909,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000298629.jpg
+300221,ing_bong_cai_trang ing_can_tay,False,1.0,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000300221.jpg
+302019,ing_banh_mi,True,0.907,Attribution License,http://images.cocodataset.org/train2017/000000302019.jpg
+302216,ing_ca_rot ing_can_tay ing_chanh ing_tao,False,0.982,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000302216.jpg
+302885,ing_dua_hau ing_tao,False,0.993,Attribution License,http://images.cocodataset.org/train2017/000000302885.jpg
+303476,ing_bong_cai_xanh ing_ca_chua ing_hanh_tay ing_khoai_tay ing_ot_chuong ing_tao,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000303476.jpg
+303508,ing_ca_chua ing_ca_rot ing_ca_tim ing_chuoi ing_dua_hau ing_dua_leo ing_khoai_tay,False,0.989,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000303508.jpg
+303597,ing_ca_rot ing_dua_leo,False,0.99,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000303597.jpg
+305000,ing_thom,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000305000.jpg
+305991,ing_banh_mi ing_thit_nguoi,False,0.745,Attribution License,http://images.cocodataset.org/train2017/000000305991.jpg
+308504,ing_bong_cai_xanh ing_ca_rot ing_ca_tim ing_ot,False,0.987,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000308504.jpg
+310664,ing_toi,False,0.817,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000310664.jpg
+311087,ing_bong_cai_xanh ing_hanh_tay,False,0.907,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000311087.jpg
+311567,ing_chanh ing_chuoi ing_dua_leo ing_gung,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000311567.jpg
+312038,ing_chuoi ing_tao,False,0.603,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000312038.jpg
+312577,ing_sua_tuoi,True,0.69,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000312577.jpg
+312896,ing_trai_bo ing_trung_ga,False,0.657,Attribution License,http://images.cocodataset.org/train2017/000000312896.jpg
+313113,ing_trung_ga,False,0.838,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000313113.jpg
+313465,ing_ca_rot ing_chanh,False,0.893,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000313465.jpg
+314167,ing_chuoi ing_dau_tay,False,0.77,Attribution License,http://images.cocodataset.org/train2017/000000314167.jpg
+314370,ing_sua_tuoi ing_trung_ga,False,0.994,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000314370.jpg
+314738,ing_bi_ngoi ing_bong_cai_xanh,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000314738.jpg
+315743,ing_hanh_tay,False,0.863,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000315743.jpg
+316741,ing_banh_mi ing_sua_tuoi,True,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000316741.jpg
+317512,ing_ot,False,0.855,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000317512.jpg
+318618,ing_cam ing_chanh,False,0.798,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000318618.jpg
+318999,ing_thit_nguoi,False,0.648,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000318999.jpg
+319024,ing_sua_tuoi,True,0.921,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000319024.jpg
+319650,ing_cam ing_chanh,False,0.69,Attribution License,http://images.cocodataset.org/train2017/000000319650.jpg
+320390,ing_cam ing_tao,False,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000320390.jpg
+320707,ing_cam ing_chuoi ing_tao,False,0.905,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000320707.jpg
+320972,ing_cam ing_chanh ing_chuoi,False,0.829,Attribution License,http://images.cocodataset.org/train2017/000000320972.jpg
+321062,ing_cam ing_chanh ing_tao,False,0.985,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000321062.jpg
+321973,ing_chuoi ing_thom,False,0.85,Attribution License,http://images.cocodataset.org/train2017/000000321973.jpg
+322625,ing_ca_rot ing_dau_que,False,0.791,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000322625.jpg
+323054,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot ing_tao,False,0.996,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000323054.jpg
+323114,ing_bo_lat ing_ca_rot ing_dau_que,False,0.986,Attribution License,http://images.cocodataset.org/train2017/000000323114.jpg
+323475,ing_cam ing_chuoi ing_tao,False,0.912,Attribution License,http://images.cocodataset.org/train2017/000000323475.jpg
+323515,ing_ca_rot ing_can_tay ing_dua_leo ing_ot_chuong,False,0.845,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000323515.jpg
+323553,ing_bong_cai_xanh ing_dau_ha_lan ing_dau_que,False,0.949,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000323553.jpg
+323592,ing_can_tay ing_hanh_tay ing_khoai_tay ing_ot_chuong ing_tao,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000323592.jpg
+324645,ing_nho ing_tao,False,0.968,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000324645.jpg
+325143,ing_cam ing_chuoi,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000325143.jpg
+325545,ing_ca_rot ing_gung ing_hanh_tay,False,0.99,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000325545.jpg
+325548,ing_cam ing_chanh,False,0.96,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000325548.jpg
+326780,ing_bap ing_bong_cai_trang ing_hanh_tay ing_nam_mo ing_xa_lach,False,0.986,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000326780.jpg
+327578,ing_ca_chua ing_cam ing_nho,False,0.82,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000327578.jpg
+329533,ing_cam ing_chuoi ing_tao ing_thom,False,1.0,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000329533.jpg
+329653,ing_dau_tay,False,0.81,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000329653.jpg
+330420,ing_ca_chua ing_hanh_tay,False,0.642,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000330420.jpg
+330607,ing_sua_tuoi,False,0.998,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000330607.jpg
+330914,ing_banh_mi ing_chuoi,False,0.662,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000330914.jpg
+331216,ing_ca_rot ing_ot,False,0.703,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000331216.jpg
+331224,ing_dau_que,False,0.801,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000331224.jpg
+331230,ing_kiwi ing_tao,False,0.774,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000331230.jpg
+331505,ing_chuoi ing_tao,False,0.95,Attribution License,http://images.cocodataset.org/train2017/000000331505.jpg
+331569,ing_dau_tay,False,0.949,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000331569.jpg
+331799,ing_chuoi ing_dua_hau,False,0.654,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000331799.jpg
+332122,ing_chanh,False,0.658,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000332122.jpg
+332891,ing_chuoi ing_tao ing_trai_bo,False,0.956,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000332891.jpg
+333075,ing_chuoi ing_toi,False,0.653,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000333075.jpg
+333978,ing_dau_tay ing_sua_tuoi,True,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000333978.jpg
+334208,ing_ca_chua ing_ca_rot ing_chuoi,False,0.998,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000334208.jpg
+335690,ing_banh_mi ing_cam,False,0.962,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000335690.jpg
+335810,ing_cam ing_chuoi,False,0.968,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000335810.jpg
+335992,ing_cam ing_tao,False,0.99,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000335992.jpg
+336697,ing_chuoi ing_tao,False,0.918,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000336697.jpg
+337065,ing_ca_rot ing_khoai_tay,False,0.953,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000337065.jpg
+337264,ing_dau_olive,False,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000337264.jpg
+337660,ing_chanh ing_chuoi,False,0.801,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000337660.jpg
+338050,ing_banh_mi ing_bong_cai_xanh,False,0.786,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000338050.jpg
+338472,ing_cam ing_chanh ing_kiwi,False,0.968,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000338472.jpg
+338988,ing_bi_ngoi ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot ing_dua_leo ing_hanh_la,False,0.9,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000338988.jpg
+340419,ing_khoai_tay,False,0.681,Attribution License,http://images.cocodataset.org/train2017/000000340419.jpg
+340529,ing_cam ing_chuoi,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000340529.jpg
+340653,ing_bong_cai_xanh ing_ca_rot ing_can_tay,False,0.991,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000340653.jpg
+340958,ing_chanh ing_chuoi ing_tao,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000340958.jpg
+341628,ing_ca_rot ing_khoai_tay ing_mang_tay ing_tao ing_xa_lach,False,0.991,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000341628.jpg
+341985,ing_chuoi ing_tao,False,0.988,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000341985.jpg
+342377,ing_ca_rot ing_ca_tim,True,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000342377.jpg
+342478,ing_chuoi ing_tao,False,0.875,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000342478.jpg
+343410,ing_bong_cai_xanh ing_ca_chua ing_hanh_tay,False,0.809,Attribution License,http://images.cocodataset.org/train2017/000000343410.jpg
+344065,ing_cam ing_chuoi,False,0.964,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000344065.jpg
+344259,ing_cam ing_chuoi ing_tao ing_trung_ga,False,0.794,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000344259.jpg
+344521,ing_bong_cai_xanh ing_cam ing_chuoi ing_dau_tay ing_kiwi ing_tao,False,0.943,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000344521.jpg
+344758,ing_cam ing_chuoi ing_tao,False,0.603,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000344758.jpg
+346433,ing_chuoi ing_dua_leo ing_trai_bo,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000346433.jpg
+346841,ing_cam ing_tao ing_thom,False,0.932,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000346841.jpg
+346940,ing_bo_lat,False,0.797,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000346940.jpg
+347370,ing_chanh,False,0.97,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/val2017/000000347370.jpg
+347405,ing_banh_mi ing_trai_bo,False,0.972,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000347405.jpg
+347884,ing_sua_tuoi,False,0.962,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000347884.jpg
+349017,ing_bo_dau_phong,False,0.78,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000349017.jpg
+349153,ing_bong_cai_xanh ing_ca_rot ing_cam ing_tao,False,0.973,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000349153.jpg
+350842,ing_cam ing_chanh ing_chuoi ing_tao,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000350842.jpg
+351654,ing_dua_leo,False,0.682,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000351654.jpg
+351686,ing_chuoi ing_gung ing_kiwi ing_tao,False,0.982,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000351686.jpg
+351989,ing_bap ing_bi_ngoi ing_bong_cai_xanh ing_ca_chua ing_ot_chuong,False,0.987,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000351989.jpg
+352478,ing_bong_cai_trang ing_bong_cai_xanh ing_xa_lach,False,0.995,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000352478.jpg
+352618,ing_cam ing_chuoi,False,0.875,Attribution License,http://images.cocodataset.org/val2017/000000352618.jpg
+352724,ing_chuoi ing_sua_chua,False,0.827,Attribution License,http://images.cocodataset.org/train2017/000000352724.jpg
+353055,ing_chanh ing_kiwi ing_tao,False,0.963,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000353055.jpg
+353130,ing_bi_ngoi ing_bong_cai_trang ing_ca_rot ing_cam ing_chuoi ing_hanh_tay ing_kiwi ing_tao ing_trai_bo,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000353130.jpg
+353221,ing_bi_do ing_mang_tay ing_ot_chuong,False,0.997,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000353221.jpg
+353558,ing_chuoi ing_tao,False,0.697,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000353558.jpg
+355426,ing_hanh_tay,False,0.615,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000355426.jpg
+355589,ing_banh_mi ing_chuoi ing_tao,False,0.994,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000355589.jpg
+356673,ing_ca_rot ing_tao,False,0.722,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000356673.jpg
+357925,ing_chuoi ing_tao,False,0.927,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000357925.jpg
+358312,ing_cam ing_ot_chuong ing_tao,False,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000358312.jpg
+358384,ing_bong_cai_xanh ing_ca_rot ing_cam ing_ot_chuong,False,0.892,Attribution License,http://images.cocodataset.org/train2017/000000358384.jpg
+358576,ing_ca_chua ing_chanh ing_tao,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000358576.jpg
+359521,ing_bo_dau_phong ing_chuoi,False,0.965,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000359521.jpg
+359762,ing_hanh_tay ing_nam_mo,False,0.882,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000359762.jpg
+360948,ing_chuoi ing_tao,False,0.976,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000360948.jpg
+361356,ing_ca_tim ing_cam ing_thom,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000361356.jpg
+361481,ing_ca_rot ing_ot_chuong,False,0.619,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000361481.jpg
+361572,ing_cam ing_thom,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000361572.jpg
+362072,ing_chuoi ing_tao,False,0.985,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000362072.jpg
+362306,ing_dau_que,False,0.792,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000362306.jpg
+363486,ing_xa_lach,False,0.682,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000363486.jpg
+363554,ing_can_tay ing_chuoi ing_tao,False,0.866,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000363554.jpg
+364803,ing_bi_ngoi ing_ca_rot ing_ca_tim ing_hanh_tay,False,0.992,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000364803.jpg
+365517,ing_bong_cai_trang ing_cam ing_can_tay ing_chuoi ing_hanh_tay ing_tao,False,0.985,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000365517.jpg
+366025,ing_thom,False,0.975,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000366025.jpg
+366793,ing_bong_cai_xanh ing_ca_chua ing_trai_bo,False,0.873,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000366793.jpg
+368096,ing_cam ing_chanh,False,0.856,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000368096.jpg
+368196,ing_cam ing_tao,False,0.956,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000368196.jpg
+368668,ing_chuoi ing_nho ing_sua_chua,False,0.857,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000368668.jpg
+368679,ing_bo_lat,False,0.691,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000368679.jpg
+369546,ing_bong_cai_xanh ing_ca_chua ing_ca_tim ing_dau_que ing_dua_leo,False,0.979,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000369546.jpg
+369631,ing_banh_mi ing_tao,False,0.93,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000369631.jpg
+369770,ing_ca_chua ing_chanh,False,0.664,Attribution License,http://images.cocodataset.org/train2017/000000369770.jpg
+370399,ing_bong_cai_trang ing_bong_cai_xanh ing_dau_ha_lan ing_xa_lach,False,0.925,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000370399.jpg
+370748,ing_ca_rot ing_can_tay ing_hanh_tay,False,0.613,Attribution License,http://images.cocodataset.org/train2017/000000370748.jpg
+371138,ing_chuoi ing_thom,False,0.964,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000371138.jpg
+371315,ing_ca_chua ing_dua_leo,False,0.732,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000371315.jpg
+371472,ing_chuoi ing_thom,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000371472.jpg
+372058,ing_chuoi ing_sua_tuoi,False,0.613,Attribution License,http://images.cocodataset.org/train2017/000000372058.jpg
+372966,ing_bi_ngoi ing_ca_rot ing_ca_tim ing_ot_chuong,False,0.969,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000372966.jpg
+373511,ing_ca_chua ing_ca_rot ing_can_tay,False,0.959,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000373511.jpg
+373577,ing_bong_cai_xanh ing_xa_lach,False,0.682,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000373577.jpg
+373666,ing_ca_chua ing_cam ing_chanh ing_chuoi ing_hanh_tay ing_trai_bo,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000373666.jpg
+373974,ing_dua_hau,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000373974.jpg
+374087,ing_bong_cai_xanh ing_chuoi ing_hanh_tay ing_khoai_lang ing_tao ing_xa_lach,False,0.985,Attribution License,http://images.cocodataset.org/train2017/000000374087.jpg
+374218,ing_bong_cai_xanh ing_ot_chuong,False,0.801,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000374218.jpg
+374451,ing_banh_mi ing_ca_chua ing_ca_hoi ing_trung_ga ing_xa_lach,False,0.873,Attribution License,http://images.cocodataset.org/train2017/000000374451.jpg
+374934,ing_bong_cai_trang,False,0.841,Attribution License,http://images.cocodataset.org/train2017/000000374934.jpg
+375415,ing_cam ing_chuoi ing_hanh_tay ing_ot_chuong ing_tao,False,0.653,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000375415.jpg
+375741,ing_bo_lat ing_chuoi ing_sua_tuoi,False,0.954,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000375741.jpg
+376307,ing_ca_rot ing_chuoi ing_du_du ing_dua_leo ing_thom,False,1.0,Attribution-NoDerivs License,http://images.cocodataset.org/val2017/000000376307.jpg
+378278,ing_cam ing_chanh ing_nho ing_tao,False,0.979,Attribution License,http://images.cocodataset.org/train2017/000000378278.jpg
+378790,ing_cam ing_chuoi,False,0.89,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000378790.jpg
+378873,ing_ot_chuong,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000378873.jpg
+379987,ing_bong_cai_xanh ing_hanh_la,False,0.985,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000379987.jpg
+380138,ing_hanh_tay ing_nam_mo,False,0.645,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000380138.jpg
+381031,ing_bo_dau_phong ing_sua_chua ing_tao,False,0.675,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000381031.jpg
+381204,ing_cam ing_tao,False,0.974,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000381204.jpg
+381642,ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_can_tay,False,0.714,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000381642.jpg
+382017,ing_bong_cai_trang ing_ca_rot,False,0.97,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000382017.jpg
+382210,ing_bong_cai_xanh ing_ca_rot ing_xa_lach,False,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000382210.jpg
+382503,ing_ca_chua ing_can_tay ing_chuoi ing_dua_hau ing_hanh_la ing_khoai_tay ing_thom,False,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000382503.jpg
+383185,ing_chuoi ing_dau_olive,False,0.947,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000383185.jpg
+383341,ing_cam ing_chuoi,False,0.694,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000383341.jpg
+383888,ing_bong_cai_trang ing_ca_chua ing_ca_rot ing_hanh_tay ing_thit_nguoi,False,0.957,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000383888.jpg
+383979,ing_chanh ing_tom,False,0.748,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000383979.jpg
+384486,ing_bi_ngoi ing_bong_cai_xanh ing_dau_que ing_dau_tay,False,0.981,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000384486.jpg
+384523,ing_ca_rot ing_chanh,False,0.929,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000384523.jpg
+384750,ing_ca_rot ing_hanh_tay,False,0.995,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000384750.jpg
+385036,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot ing_khoai_tay ing_xa_lach,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000385036.jpg
+385627,ing_ca_rot ing_hanh_tay ing_khoai_tay,False,0.96,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000385627.jpg
+385864,ing_cam ing_chuoi ing_kiwi ing_tao,False,0.924,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000385864.jpg
+386092,ing_ca_rot ing_cam ing_tao,False,0.971,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000386092.jpg
+386210,ing_thom,False,0.964,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000386210.jpg
+388853,ing_cam ing_chuoi ing_tao,False,0.975,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000388853.jpg
+389152,ing_cam ing_chuoi ing_tao,False,0.812,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000389152.jpg
+389472,ing_cam ing_chuoi,False,0.967,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000389472.jpg
+389731,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot,False,0.854,Attribution License,http://images.cocodataset.org/train2017/000000389731.jpg
+390757,ing_bong_cai_xanh ing_chanh,False,0.653,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000390757.jpg
+390999,ing_trung_ga,False,0.81,Attribution License,http://images.cocodataset.org/train2017/000000390999.jpg
+391733,ing_trung_ga,False,0.986,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000391733.jpg
+392458,ing_chuoi ing_dua_tuoi,False,0.893,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000392458.jpg
+392506,ing_dua_leo,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000392506.jpg
+392629,ing_bo_dau_phong ing_cam,False,0.64,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000392629.jpg
+392839,ing_bi_ngoi ing_ca_rot ing_xa_lach,False,0.979,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000392839.jpg
+392850,ing_chanh ing_chuoi ing_tao,False,0.971,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000392850.jpg
+393089,ing_trung_ga,False,0.66,Attribution License,http://images.cocodataset.org/train2017/000000393089.jpg
+395169,ing_chuoi ing_tao,False,0.645,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000395169.jpg
+395904,ing_bi_do,False,0.901,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000395904.jpg
+396284,ing_ca_rot ing_cam,False,0.838,Attribution License,http://images.cocodataset.org/train2017/000000396284.jpg
+396608,ing_chuoi ing_tao,False,0.613,Attribution License,http://images.cocodataset.org/train2017/000000396608.jpg
+400406,ing_chanh ing_chuoi,False,0.838,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000400406.jpg
+400752,ing_ca_chua ing_ca_rot ing_chuoi ing_tao,False,0.986,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000400752.jpg
+400792,ing_ca_chua ing_chanh ing_chuoi,False,0.991,Attribution License,http://images.cocodataset.org/train2017/000000400792.jpg
+401083,ing_cam ing_tao,False,0.99,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000401083.jpg
+401821,ing_dau_tay,False,0.879,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000401821.jpg
+403951,ing_bi_do ing_cam ing_chanh,False,0.997,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000403951.jpg
+404296,ing_cam ing_chuoi,False,0.827,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000404296.jpg
+404758,ing_dau_que,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000404758.jpg
+404869,ing_ca_rot ing_khoai_tay,False,0.991,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000404869.jpg
+405196,ing_bong_cai_xanh ing_ca_rot ing_hanh_tay ing_ot_chuong ing_trung_ga,False,0.656,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000405196.jpg
+406199,ing_ca_rot ing_ot_chuong,False,0.694,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000406199.jpg
+406368,ing_xa_lach,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000406368.jpg
+406426,ing_bi_ngoi ing_bong_cai_xanh ing_hanh_tay ing_khoai_tay,False,0.992,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000406426.jpg
+406616,ing_ca_rot ing_tao,False,0.989,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000406616.jpg
+406743,ing_kiwi ing_nho ing_tao,False,0.972,Attribution License,http://images.cocodataset.org/train2017/000000406743.jpg
+406957,ing_ca_rot ing_nam_mo,False,0.934,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000406957.jpg
+407717,ing_cam ing_chuoi,False,0.961,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000407717.jpg
+408143,ing_nam_mo,False,0.932,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000408143.jpg
+409414,ing_ca_rot ing_chanh,False,0.801,Attribution License,http://images.cocodataset.org/train2017/000000409414.jpg
+409424,ing_cam ing_tao,False,0.992,Attribution-NoDerivs License,http://images.cocodataset.org/val2017/000000409424.jpg
+409884,ing_bap ing_bi_ngoi ing_bong_cai_xanh ing_ca_chua ing_ca_rot,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000409884.jpg
+410278,ing_chanh,False,0.692,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000410278.jpg
+410655,ing_bong_cai_xanh ing_tao ing_xa_lach,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000410655.jpg
+411455,ing_ca_chua ing_chuoi ing_trai_bo,False,0.993,Attribution License,http://images.cocodataset.org/train2017/000000411455.jpg
+411666,ing_sua_tuoi,True,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000411666.jpg
+412194,ing_chanh ing_hanh_tay ing_tao,False,0.99,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000412194.jpg
+412330,ing_chuoi ing_tao ing_thom,False,0.992,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000412330.jpg
+413120,ing_dua_leo,False,0.777,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000413120.jpg
+415222,ing_cam ing_chuoi ing_tao,False,0.658,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000415222.jpg
+415275,ing_ca_rot ing_ca_tim,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000415275.jpg
+415378,ing_cam ing_chuoi,False,0.827,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000415378.jpg
+415447,ing_cam ing_tao,False,0.992,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000415447.jpg
+416604,ing_bong_cai_trang ing_ca_rot,False,0.779,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000416604.jpg
+416641,ing_bong_cai_xanh ing_hanh_tay ing_khoai_tay,False,0.992,Attribution License,http://images.cocodataset.org/train2017/000000416641.jpg
+417144,ing_cam ing_chanh ing_tao ing_thom,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000417144.jpg
+417410,ing_ca_chua ing_chuoi ing_toi,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000417410.jpg
+417458,ing_chanh ing_chuoi ing_tao,False,0.945,Attribution License,http://images.cocodataset.org/train2017/000000417458.jpg
+418009,ing_dau_que ing_ot_chuong,False,0.66,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000418009.jpg
+418151,ing_bong_cai_xanh ing_thom,False,0.8,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000418151.jpg
+418825,ing_chanh ing_dau_tay ing_hanh_la,False,0.888,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000418825.jpg
+418985,ing_cam ing_chuoi ing_dau_tay,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000418985.jpg
+419053,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot ing_cam,False,0.994,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000419053.jpg
+419350,ing_dua_hau,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000419350.jpg
+419867,ing_banh_quy ing_chuoi,False,0.981,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000419867.jpg
+419907,ing_bo_lat ing_chuoi,False,0.894,Attribution License,http://images.cocodataset.org/train2017/000000419907.jpg
+419942,ing_chuoi ing_dau_tay,False,0.946,Attribution License,http://images.cocodataset.org/train2017/000000419942.jpg
+420253,ing_bong_cai_xanh ing_ca_chua ing_chanh ing_dua_leo ing_hanh_la ing_tao,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000420253.jpg
+420523,ing_chuoi ing_dau_tay,False,0.739,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000420523.jpg
+420713,ing_bap ing_ca_rot ing_chuoi ing_hanh_tay ing_nho ing_ot_chuong,False,0.993,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000420713.jpg
+420750,ing_chuoi ing_trai_bo,False,0.996,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000420750.jpg
+421578,ing_chanh,False,0.672,Attribution License,http://images.cocodataset.org/train2017/000000421578.jpg
+423618,ing_ca_rot ing_can_tay,False,0.946,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000423618.jpg
+423761,ing_ca_tim ing_thom,False,0.927,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000423761.jpg
+424174,ing_cam ing_chanh ing_chuoi ing_gung ing_tao,False,0.974,Attribution License,http://images.cocodataset.org/train2017/000000424174.jpg
+425218,ing_sua_tuoi,False,0.996,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000425218.jpg
+426838,ing_bong_cai_xanh ing_ca_rot ing_khoai_tay,False,0.94,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000426838.jpg
+426888,ing_banh_mi ing_cam ing_chuoi,False,0.707,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000426888.jpg
+427335,ing_cam ing_ot_chuong ing_tao,False,0.971,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000427335.jpg
+427464,ing_chanh ing_chuoi ing_thom,False,1.0,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000427464.jpg
+428304,ing_chuoi ing_tao,False,0.981,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000428304.jpg
+428407,ing_chuoi ing_tao,False,0.983,Attribution License,http://images.cocodataset.org/train2017/000000428407.jpg
+428502,ing_chuoi ing_tao,False,0.959,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000428502.jpg
+429281,ing_chuoi ing_thom,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/val2017/000000429281.jpg
+429408,ing_banh_mi ing_bap ing_xa_lach,False,0.678,Attribution License,http://images.cocodataset.org/train2017/000000429408.jpg
+430396,ing_chanh ing_chuoi,False,0.916,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000430396.jpg
+431044,ing_chuoi ing_tao,False,0.956,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000431044.jpg
+431323,ing_hanh_tay,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000431323.jpg
+431370,ing_bong_cai_xanh ing_hanh_tay ing_nam_mo,False,0.791,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000431370.jpg
+431553,ing_ot_chuong,False,0.906,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000431553.jpg
+431972,ing_dua_hau,True,0.65,Attribution License,http://images.cocodataset.org/train2017/000000431972.jpg
+433214,ing_ca_rot ing_can_tay,False,0.957,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000433214.jpg
+433705,ing_ca_chua ing_ca_rot ing_hanh_tay,False,0.993,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000433705.jpg
+434039,ing_chuoi ing_tao,False,0.992,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000434039.jpg
+434201,ing_cam ing_tao,False,0.964,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000434201.jpg
+434485,ing_dua_hau ing_tao ing_thom,False,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000434485.jpg
+434496,ing_dua_leo ing_xa_lach,False,0.75,Attribution License,http://images.cocodataset.org/train2017/000000434496.jpg
+435046,ing_bap ing_bong_cai_xanh,False,0.984,Attribution License,http://images.cocodataset.org/train2017/000000435046.jpg
+435458,ing_ca_rot ing_hanh_tay,False,0.968,Attribution License,http://images.cocodataset.org/train2017/000000435458.jpg
+435576,ing_ca_rot ing_khoai_tay,False,0.977,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000435576.jpg
+436092,ing_chuoi ing_tao,False,0.976,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000436092.jpg
+436117,ing_ca_chua ing_ca_rot ing_can_tay ing_chuoi ing_dau_que ing_dau_tay ing_dua_leo ing_khoai_tay,False,0.987,Attribution License,http://images.cocodataset.org/train2017/000000436117.jpg
+436195,ing_chuoi ing_khoai_lang ing_tao,False,0.994,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000436195.jpg
+436354,ing_ca_chua ing_chuoi ing_dua_leo ing_trai_bo,False,0.967,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000436354.jpg
+436564,ing_xa_lach,False,0.891,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000436564.jpg
+436665,ing_bi_ngoi ing_ca_rot ing_dua_leo,False,0.987,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000436665.jpg
+437464,ing_bong_cai_xanh ing_ot_chuong,False,0.663,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000437464.jpg
+438594,ing_bong_cai_trang ing_bong_cai_xanh,False,0.994,Attribution License,http://images.cocodataset.org/train2017/000000438594.jpg
+439178,ing_bong_cai_xanh ing_hanh_la ing_xa_lach,False,0.991,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000439178.jpg
+439855,ing_bong_cai_trang,False,0.98,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000439855.jpg
+439859,ing_cam ing_chanh ing_kiwi ing_tao,False,0.981,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000439859.jpg
+440381,ing_chuoi ing_tao,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000440381.jpg
+440991,ing_bong_cai_xanh ing_ca_rot ing_hanh_la,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000440991.jpg
+441385,ing_bi_do,False,0.705,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000441385.jpg
+441541,ing_ca_rot ing_gung ing_khoai_tay,False,0.985,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000441541.jpg
+441605,ing_ca_rot ing_cam,False,0.989,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000441605.jpg
+442301,ing_banh_mi ing_ca_rot,False,0.721,Attribution License,http://images.cocodataset.org/train2017/000000442301.jpg
+442877,ing_trung_ga ing_xa_lach,False,0.684,Attribution License,http://images.cocodataset.org/train2017/000000442877.jpg
+443320,ing_cam ing_chuoi ing_tao,False,0.969,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000443320.jpg
+443397,ing_chuoi ing_hanh_nhan ing_sua_chua,False,0.675,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000443397.jpg
+443635,ing_sua_tuoi,True,0.999,Attribution License,http://images.cocodataset.org/train2017/000000443635.jpg
+444107,ing_thom,False,0.611,Attribution License,http://images.cocodataset.org/train2017/000000444107.jpg
+444392,ing_bong_cai_xanh ing_hanh_la,False,0.918,Attribution License,http://images.cocodataset.org/train2017/000000444392.jpg
+444694,ing_bong_cai_xanh ing_ca_rot ing_can_tay,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000444694.jpg
+445007,ing_dau_olive,False,0.996,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000445007.jpg
+446265,ing_ca_rot ing_hanh_tay ing_khoai_tay ing_mang_tay,False,0.994,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000446265.jpg
+446623,ing_bong_cai_trang ing_can_tay ing_chanh ing_hanh_la ing_thom ing_xa_lach,False,0.969,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000446623.jpg
+446812,ing_sua_tuoi,True,0.986,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000446812.jpg
+446864,ing_ot_chuong,False,0.656,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000446864.jpg
+447378,ing_bong_cai_xanh ing_khoai_lang ing_toi,False,0.996,Attribution License,http://images.cocodataset.org/train2017/000000447378.jpg
+448854,ing_chanh,False,0.963,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000448854.jpg
+449467,ing_ca_rot ing_cam ing_hanh_la ing_mang_tay,False,0.992,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000449467.jpg
+449942,ing_bong_cai_xanh ing_ot_chuong ing_toi,False,0.771,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000449942.jpg
+450305,ing_chanh,False,1.0,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000450305.jpg
+450914,ing_cam ing_chuoi ing_tao,False,0.985,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000450914.jpg
+451597,ing_chuoi ing_dau_tay ing_sua_chua,False,0.756,Attribution License,http://images.cocodataset.org/train2017/000000451597.jpg
+451953,ing_chuoi ing_tao,False,0.986,Attribution License,http://images.cocodataset.org/train2017/000000451953.jpg
+452014,ing_chuoi ing_tao,False,0.807,Attribution License,http://images.cocodataset.org/train2017/000000452014.jpg
+452909,ing_bo_lat,False,0.986,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000452909.jpg
+455166,ing_cam ing_tao,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000455166.jpg
+455966,ing_bi_ngoi ing_ca_chua ing_ca_rot ing_dau_que ing_dua_leo ing_hanh_tay,False,0.981,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000455966.jpg
+457020,ing_bong_cai_xanh ing_xa_lach,False,0.717,Attribution License,http://images.cocodataset.org/train2017/000000457020.jpg
+457050,ing_cam ing_chanh,False,0.976,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000457050.jpg
+458139,ing_banh_mi ing_bo_lat ing_tao ing_trung_ga,False,0.984,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000458139.jpg
+458338,ing_nho,False,0.824,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000458338.jpg
+458921,ing_cam ing_chuoi,False,0.985,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000458921.jpg
+459037,ing_cam ing_tao,False,0.924,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000459037.jpg
+460131,ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_hanh_tay,False,0.998,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000460131.jpg
+460833,ing_bo_lat ing_ca_rot ing_sua_chua,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000460833.jpg
+461758,ing_bi_ngoi ing_cam ing_chuoi ing_hanh_la ing_nam_mo ing_sua_chua,False,0.992,Attribution License,http://images.cocodataset.org/train2017/000000461758.jpg
+462080,ing_cam ing_tao,False,0.987,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000462080.jpg
+463305,ing_bong_cai_trang ing_bong_cai_xanh,False,0.973,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000463305.jpg
+464265,ing_xa_lach,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000464265.jpg
+464649,ing_bong_cai_xanh ing_can_tay,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000464649.jpg
+466015,ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_can_tay,False,0.819,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000466015.jpg
+466378,ing_chuoi ing_trung_ga,False,0.836,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000466378.jpg
+467908,ing_banh_mi ing_trung_ga,False,0.78,Attribution License,http://images.cocodataset.org/train2017/000000467908.jpg
+468029,ing_chuoi ing_nho ing_tao,False,0.974,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000468029.jpg
+470414,ing_trung_ga,True,0.766,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000470414.jpg
+471680,ing_cam ing_dua_hau,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000471680.jpg
+471814,ing_bong_cai_xanh ing_ca_rot ing_hanh_tay,False,0.985,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000471814.jpg
+471905,ing_ca_rot ing_chanh ing_gung ing_hanh_tay ing_ot_chuong,False,0.989,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000471905.jpg
+472022,ing_ca_chua ing_thit_nguoi,False,0.687,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000472022.jpg
+472246,ing_cam ing_hanh_tay ing_tao,False,0.966,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000472246.jpg
+472405,ing_cam ing_tao,False,0.996,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000472405.jpg
+473372,ing_cam ing_chuoi,False,0.996,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000473372.jpg
+473438,ing_bong_cai_trang ing_ca_rot,False,0.999,Attribution License,http://images.cocodataset.org/train2017/000000473438.jpg
+475195,ing_chanh ing_chuoi,False,0.996,Attribution License,http://images.cocodataset.org/train2017/000000475195.jpg
+475857,ing_ca_rot ing_dau_tay,False,0.67,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000475857.jpg
+476008,ing_bi_do,False,0.831,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000476008.jpg
+476562,ing_banh_mi ing_chuoi,False,0.927,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000476562.jpg
+476634,ing_dau_que,False,0.827,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000476634.jpg
+476851,ing_ca_rot ing_khoai_tay,False,0.984,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000476851.jpg
+477273,ing_bong_cai_xanh ing_dua_leo ing_trung_ga,False,0.997,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000477273.jpg
+477580,ing_bong_cai_xanh ing_ca_rot ing_cam ing_can_tay ing_dau_que ing_dau_tay ing_mang_tay ing_tao ing_xa_lach,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000477580.jpg
+478227,ing_thit_nguoi,False,0.727,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000478227.jpg
+479596,ing_cam ing_tao,False,0.999,Attribution-NoDerivs License,http://images.cocodataset.org/val2017/000000479596.jpg
+481407,ing_cam ing_chuoi ing_tao,False,0.934,Attribution License,http://images.cocodataset.org/train2017/000000481407.jpg
+482084,ing_chuoi ing_thom,False,0.976,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000482084.jpg
+483545,ing_bong_cai_xanh ing_ca_chua ing_ca_rot,False,0.999,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000483545.jpg
+484651,ing_chuoi ing_trai_bo,False,0.982,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000484651.jpg
+484960,ing_thit_nguoi,False,0.963,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000484960.jpg
+484964,ing_bi_ngoi ing_bong_cai_trang ing_bong_cai_xanh ing_dau_que ing_hanh_la,False,0.997,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000484964.jpg
+486139,ing_cam ing_chuoi ing_dua_hau,False,0.994,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000486139.jpg
+486987,ing_trai_bo,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000486987.jpg
+488271,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_rot ing_dau_que,False,0.995,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000488271.jpg
+488558,ing_banh_mi ing_trung_ga,False,0.691,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000488558.jpg
+488832,ing_banh_mi ing_ca_chua ing_xa_lach,False,0.713,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000488832.jpg
+489374,ing_ot_chuong,False,0.612,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000489374.jpg
+489400,ing_ca_rot ing_cam ing_hanh_la,False,0.971,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000489400.jpg
+489909,ing_cam ing_chuoi ing_dua_leo,False,0.997,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000489909.jpg
+490110,ing_cam ing_nam_mo ing_tao ing_xa_lach,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000490110.jpg
+491018,ing_cam ing_chuoi ing_du_du ing_tao,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000491018.jpg
+491372,ing_cam ing_tao,False,0.835,Attribution License,http://images.cocodataset.org/train2017/000000491372.jpg
+491384,ing_ca_tim ing_chuoi ing_trai_bo,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000491384.jpg
+492183,ing_sua_chua,True,0.84,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000492183.jpg
+493761,ing_cam ing_chanh,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000493761.jpg
+493793,ing_cam ing_chanh ing_chuoi,False,0.919,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000493793.jpg
+494077,ing_cam ing_chuoi ing_nho,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000494077.jpg
+494199,ing_ot_chuong,False,0.919,Attribution License,http://images.cocodataset.org/train2017/000000494199.jpg
+494528,ing_ca_rot ing_xa_lach,False,0.81,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000494528.jpg
+494550,ing_cam ing_chuoi,False,0.738,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000494550.jpg
+494835,ing_banh_mi ing_bong_cai_xanh ing_hanh_tay,False,0.617,Attribution License,http://images.cocodataset.org/train2017/000000494835.jpg
+496801,ing_chuoi ing_dua_leo ing_sua_chua ing_toi,False,0.81,Attribution License,http://images.cocodataset.org/train2017/000000496801.jpg
+496918,ing_banh_mi ing_chuoi,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000496918.jpg
+497335,ing_cam ing_chuoi ing_dau_tay ing_tao,False,0.999,Attribution License,http://images.cocodataset.org/train2017/000000497335.jpg
+497661,ing_cam ing_chuoi,False,0.98,Attribution License,http://images.cocodataset.org/train2017/000000497661.jpg
+500043,ing_chuoi ing_tao ing_thom ing_trai_bo,False,0.98,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000500043.jpg
+500228,ing_cam ing_chuoi,False,0.945,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000500228.jpg
+500298,ing_bong_cai_xanh ing_ca_chua ing_dau_que ing_dua_leo ing_khoai_tay ing_ot_chuong ing_toi,False,0.991,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000500298.jpg
+500473,ing_xa_lach,False,1.0,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000500473.jpg
+501029,ing_chuoi ing_dau_tay,False,0.953,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000501029.jpg
+501739,ing_cam ing_tao,False,0.972,Attribution License,http://images.cocodataset.org/train2017/000000501739.jpg
+501820,ing_hanh_tay,False,0.796,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000501820.jpg
+504140,ing_ca_rot ing_chuoi ing_dua_tuoi ing_trai_bo,False,0.992,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000504140.jpg
+504165,ing_sua_tuoi,False,0.987,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000504165.jpg
+504541,ing_banh_mi ing_chuoi ing_hanh_tay ing_khoai_tay ing_sua_tuoi ing_xa_lach,False,0.907,Attribution License,http://images.cocodataset.org/train2017/000000504541.jpg
+504657,ing_bap ing_ca_rot ing_nam_mo ing_thit_bo,False,0.98,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000504657.jpg
+504744,ing_cam ing_chuoi ing_kiwi ing_tao,False,0.874,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000504744.jpg
+505911,ing_bong_cai_xanh ing_ca_rot ing_can_tay ing_xa_lach,False,0.991,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000505911.jpg
+506736,ing_ca_chua ing_ca_rot ing_chanh,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000506736.jpg
+506812,ing_chanh,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000506812.jpg
+506965,ing_chuoi ing_kiwi,False,0.651,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000506965.jpg
+507318,ing_chuoi ing_dau_tay ing_kiwi ing_nho,False,0.994,Attribution License,http://images.cocodataset.org/train2017/000000507318.jpg
+507881,ing_chanh,False,0.877,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000507881.jpg
+508220,ing_chanh ing_kiwi ing_nho,False,0.992,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000508220.jpg
+508412,ing_cam ing_tao,False,0.98,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000508412.jpg
+508489,ing_bong_cai_trang ing_can_tay ing_hanh_la,False,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000508489.jpg
+509084,ing_dua_hau ing_hanh_la ing_ot_chuong ing_xa_lach,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000509084.jpg
+509131,ing_cam ing_chuoi ing_tao,False,0.972,Attribution-NonCommercial License,http://images.cocodataset.org/val2017/000000509131.jpg
+509339,ing_chuoi ing_ot_chuong ing_thom ing_trai_bo,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000509339.jpg
+509652,ing_bap ing_bong_cai_xanh ing_tao,False,0.99,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000509652.jpg
+510596,ing_cam ing_tao,False,0.966,Attribution License,http://images.cocodataset.org/train2017/000000510596.jpg
+511736,ing_chuoi ing_sua_chua,False,0.708,Attribution License,http://images.cocodataset.org/train2017/000000511736.jpg
+512330,ing_dua_leo,True,0.999,Attribution-NonCommercial License,http://images.cocodataset.org/val2017/000000512330.jpg
+513342,ing_cam ing_chuoi ing_tao,False,0.95,Attribution License,http://images.cocodataset.org/train2017/000000513342.jpg
+513899,ing_ca_rot ing_hanh_la,False,0.879,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000513899.jpg
+514391,ing_cam ing_chuoi ing_dau_tay,False,0.993,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000514391.jpg
+515428,ing_bong_cai_xanh ing_ca_rot ing_can_tay,False,0.997,Attribution License,http://images.cocodataset.org/train2017/000000515428.jpg
+515837,ing_ca_chua ing_chuoi ing_khoai_tay ing_sua_tuoi,False,0.735,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000515837.jpg
+516244,ing_cam ing_chuoi ing_kiwi ing_tao,False,0.927,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000516244.jpg
+516401,ing_bo_dau_phong ing_tao,False,0.842,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000516401.jpg
+516455,ing_hanh_tay ing_xuc_xich,False,0.816,Attribution License,http://images.cocodataset.org/train2017/000000516455.jpg
+517586,ing_bong_cai_trang,False,0.935,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000517586.jpg
+517681,ing_ca_chua ing_dua_leo ing_ot_chuong,False,0.976,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000517681.jpg
+517748,ing_nho,False,0.926,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000517748.jpg
+518501,ing_cam ing_tao,False,0.974,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000518501.jpg
+518807,ing_chuoi ing_nho ing_tao,False,0.993,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000518807.jpg
+519376,ing_cam ing_chuoi,False,0.768,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000519376.jpg
+520663,ing_trai_bo,False,0.929,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000520663.jpg
+521064,ing_cam ing_chuoi ing_dua_hau ing_tao ing_thom ing_trai_bo,False,0.998,Attribution License,http://images.cocodataset.org/train2017/000000521064.jpg
+523189,ing_ca_rot ing_ca_tim ing_hanh_tay ing_xa_lach,False,0.989,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000523189.jpg
+523373,ing_bong_cai_trang ing_chuoi ing_tao,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000523373.jpg
+524649,ing_bo_lat ing_cam,False,0.939,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000524649.jpg
+524662,ing_ca_rot ing_cam ing_khoai_tay ing_tao ing_xa_lach,False,0.997,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000524662.jpg
+524924,ing_thom,False,0.607,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000524924.jpg
+525342,ing_cam ing_tao,False,0.987,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000525342.jpg
+526588,ing_bong_cai_xanh ing_dau_que ing_toi ing_xa_lach,False,0.999,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000526588.jpg
+527846,ing_dua_hau,False,0.999,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000527846.jpg
+528516,ing_ca_rot ing_dau_que,False,0.783,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000528516.jpg
+528664,ing_bo_lat ing_trung_ga,False,0.946,Attribution License,http://images.cocodataset.org/train2017/000000528664.jpg
+528738,ing_bong_cai_trang ing_ca_rot ing_chanh ing_hanh_tay ing_trai_bo,False,0.989,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000528738.jpg
+528866,ing_bi_ngoi ing_chanh,False,0.637,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000528866.jpg
+528941,ing_dau_que ing_hanh_tay ing_tao,False,0.955,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000528941.jpg
+531873,ing_banh_mi ing_ca_rot,False,0.949,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000531873.jpg
+532253,ing_trung_ga,False,0.733,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000532253.jpg
+532510,ing_ca_rot ing_can_tay ing_hanh_tay,False,0.759,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000532510.jpg
+532527,ing_ca_rot ing_can_tay,False,0.879,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000532527.jpg
+532548,ing_bong_cai_xanh ing_khoai_tay ing_ot_chuong,False,0.909,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000532548.jpg
+532624,ing_ca_chua ing_ca_rot ing_chuoi,False,0.752,Attribution License,http://images.cocodataset.org/train2017/000000532624.jpg
+533041,ing_chuoi ing_du_du ing_thom,False,1.0,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000533041.jpg
+533431,ing_chuoi ing_tao ing_thom ing_xa_lach,False,1.0,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000533431.jpg
+533721,ing_chanh,False,0.688,Attribution License,http://images.cocodataset.org/train2017/000000533721.jpg
+533808,ing_trung_ga,False,0.993,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000533808.jpg
+534564,ing_bap ing_bong_cai_trang ing_ca_chua ing_dau_que ing_mang_tay ing_nam_mo,False,0.998,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000534564.jpg
+535253,ing_chuoi ing_sua_tuoi,False,0.969,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000535253.jpg
+535699,ing_chuoi ing_dau_tay,False,0.84,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000535699.jpg
+536073,ing_chanh,False,0.961,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/val2017/000000536073.jpg
+536274,ing_sua_tuoi,True,0.99,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000536274.jpg
+537479,ing_tom,False,0.927,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000537479.jpg
+537669,ing_dua_tuoi,False,0.814,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000537669.jpg
+537844,ing_bi_ngoi,False,0.95,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000537844.jpg
+538411,ing_cam ing_chanh ing_chuoi,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000538411.jpg
+538776,ing_chuoi ing_dau_tay,False,0.794,Attribution License,http://images.cocodataset.org/train2017/000000538776.jpg
+538888,ing_bi_ngoi ing_bong_cai_xanh ing_ca_rot ing_dau_que,False,0.987,Attribution License,http://images.cocodataset.org/train2017/000000538888.jpg
+539777,ing_chuoi ing_kiwi ing_tao ing_trai_bo,False,0.7,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000539777.jpg
+540164,ing_cam ing_chuoi ing_tao,False,0.994,Attribution License,http://images.cocodataset.org/train2017/000000540164.jpg
+541343,ing_bong_cai_trang ing_chuoi,False,0.999,Attribution License,http://images.cocodataset.org/train2017/000000541343.jpg
+541730,ing_khoai_lang ing_ot_chuong ing_xa_lach,False,0.941,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000541730.jpg
+542384,ing_chanh ing_chuoi ing_dua_hau ing_hanh_tay ing_thom ing_trai_bo,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000542384.jpg
+543192,ing_cam ing_tao,False,0.991,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000543192.jpg
+543330,ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_hanh_tay ing_nam_mo,False,0.92,Attribution License,http://images.cocodataset.org/train2017/000000543330.jpg
+543541,ing_bap ing_ca_chua ing_chuoi,False,0.999,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000543541.jpg
+544130,ing_ca_rot ing_hanh_tay,False,0.929,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000544130.jpg
+544449,ing_cam ing_tao,False,0.994,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000544449.jpg
+545111,ing_chanh ing_tao,False,0.622,Attribution License,http://images.cocodataset.org/train2017/000000545111.jpg
+547743,ing_bong_cai_xanh ing_ca_chua ing_cam ing_khoai_tay ing_trai_bo,False,0.997,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000547743.jpg
+547837,ing_dua_hau,False,0.905,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000547837.jpg
+548755,ing_bi_ngoi ing_ca_rot,False,0.923,Attribution License,http://images.cocodataset.org/train2017/000000548755.jpg
+548957,ing_cam ing_tao,False,0.984,Attribution License,http://images.cocodataset.org/train2017/000000548957.jpg
+549635,ing_thom,False,1.0,Attribution License,http://images.cocodataset.org/train2017/000000549635.jpg
+550239,ing_dau_tay,False,0.608,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000550239.jpg
+550324,ing_ca_rot ing_dau_ha_lan ing_hanh_tay ing_xa_lach,False,0.99,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000550324.jpg
+552018,ing_xa_lach,False,0.829,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000552018.jpg
+552066,ing_bi_ngoi ing_ca_rot ing_dua_leo,False,0.974,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000552066.jpg
+553388,ing_cam ing_tao,False,0.997,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000553388.jpg
+553507,ing_ca_rot ing_khoai_tay,False,0.985,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000553507.jpg
+553671,ing_bong_cai_xanh ing_cam ing_chuoi ing_khoai_tay ing_tao,False,0.986,Attribution License,http://images.cocodataset.org/train2017/000000553671.jpg
+553747,ing_banh_mi ing_banh_quy,True,0.949,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000553747.jpg
+554037,ing_chanh ing_mang_tay,False,0.761,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000554037.jpg
+554275,ing_chanh,False,0.928,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000554275.jpg
+554698,ing_bi_do,False,0.657,Attribution License,http://images.cocodataset.org/train2017/000000554698.jpg
+554699,ing_thit_nguoi ing_xuc_xich,False,0.605,Attribution License,http://images.cocodataset.org/train2017/000000554699.jpg
+554770,ing_sua_tuoi,True,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000554770.jpg
+555062,ing_ca_rot ing_cam ing_chuoi ing_dua_leo ing_hanh_tay ing_ot_chuong ing_tao ing_toi,False,0.904,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000555062.jpg
+555368,ing_chuoi ing_dau_tay,False,0.955,Attribution License,http://images.cocodataset.org/train2017/000000555368.jpg
+556641,ing_bi_do,False,0.935,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000556641.jpg
+556715,ing_ca_chua ing_chuoi ing_dua_hau ing_ot_chuong ing_tao ing_thom,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000556715.jpg
+558362,ing_cam ing_chuoi ing_tao,False,1.0,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000558362.jpg
+559497,ing_bong_cai_xanh ing_ca_rot ing_xa_lach,False,0.995,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000559497.jpg
+559682,ing_chanh ing_chuoi,False,0.661,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000559682.jpg
+560047,ing_cam ing_chuoi,False,0.882,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000560047.jpg
+560256,ing_chuoi ing_dua_hau ing_thom,False,1.0,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/val2017/000000560256.jpg
+560297,ing_tao,True,0.989,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000560297.jpg
+562100,ing_cam ing_chuoi ing_tao,False,0.978,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000562100.jpg
+564050,ing_ca_rot ing_can_tay ing_hanh_la,False,0.991,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000564050.jpg
+566385,ing_thom,True,0.998,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000566385.jpg
+566687,ing_bong_cai_xanh ing_hanh_la ing_ot_chuong,False,0.882,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000566687.jpg
+568116,ing_kiwi ing_tao,False,0.991,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000568116.jpg
+568139,ing_bo_lat ing_chuoi,False,0.893,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000568139.jpg
+569101,ing_cam ing_chuoi,False,0.88,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000569101.jpg
+569148,ing_bi_ngoi ing_ca_rot,False,0.873,Attribution License,http://images.cocodataset.org/train2017/000000569148.jpg
+569851,ing_cam ing_chanh ing_dua_hau ing_kiwi ing_tao,False,0.993,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000569851.jpg
+570211,ing_can_tay,False,0.957,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000570211.jpg
+570705,ing_bi_ngoi ing_ca_chua ing_chuoi ing_hanh_tay,False,0.949,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000570705.jpg
+571437,ing_bong_cai_xanh ing_dau_tay ing_ot_chuong,False,0.961,Attribution-NoDerivs License,http://images.cocodataset.org/train2017/000000571437.jpg
+572015,ing_bong_cai_xanh ing_ca_rot ing_mang_tay,False,0.949,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000572015.jpg
+572301,ing_chanh,False,0.976,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000572301.jpg
+572307,ing_bong_cai_trang ing_ca_rot ing_can_tay ing_nam_mo ing_xa_lach,False,0.881,Attribution License,http://images.cocodataset.org/train2017/000000572307.jpg
+572448,ing_chanh ing_tao,False,0.98,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000572448.jpg
+572602,ing_chuoi ing_dau_tay,False,0.792,Attribution License,http://images.cocodataset.org/train2017/000000572602.jpg
+575916,ing_cam ing_chuoi,False,0.896,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000575916.jpg
+576549,ing_ca_rot ing_xa_lach,False,0.997,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000576549.jpg
+576774,ing_bong_cai_xanh ing_cam,False,0.639,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000576774.jpg
+577140,ing_ca_chua ing_cam ing_tao,False,0.703,Attribution License,http://images.cocodataset.org/train2017/000000577140.jpg
+577160,ing_khoai_lang,False,0.631,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000577160.jpg
+577451,ing_cam ing_chuoi ing_tao,False,0.985,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000577451.jpg
+577631,ing_bong_cai_xanh ing_can_tay ing_xa_lach,False,0.881,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000577631.jpg
+578203,ing_cam ing_tao,False,0.995,Attribution-NonCommercial-NoDerivs License,http://images.cocodataset.org/train2017/000000578203.jpg
+578734,ing_chanh,False,0.998,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000578734.jpg
+579057,ing_cam ing_chuoi ing_tao,False,0.987,Attribution-NonCommercial License,http://images.cocodataset.org/train2017/000000579057.jpg
+579447,ing_ca_rot ing_xa_lach,False,0.997,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/train2017/000000579447.jpg
+580735,ing_cam ing_khoai_lang,False,0.993,Attribution-ShareAlike License,http://images.cocodataset.org/train2017/000000580735.jpg
+581781,ing_chuoi ing_du_du,False,0.978,Attribution-NonCommercial-ShareAlike License,http://images.cocodataset.org/val2017/000000581781.jpg
