@@ -1,0 +1,161 @@
+﻿image,required_ids,optional_ids
+lvis/10196,ing_ca_chua ing_cam ing_tao,
+lvis/10407,ing_bap ing_bong_cai_xanh ing_ca_rot,ing_bo_lat
+lvis/24520,ing_xa_lach ing_trai_bo ing_ca_chua ing_banh_mi,ing_cai_bo_xoi ing_hung_que ing_rau_den
+lvis/26662,ing_can_tay,ing_ca_rot ing_tuong_ot ing_sua_tuoi ing_nuoc_tuong ing_tao ing_trung_ga ing_sot_mayonnaise ing_tuong_ca ing_ot_chuong
+lvis/38862,ing_cam,ing_nho ing_tao ing_chanh
+lvis/42808,ing_ca_rot ing_khoai_tay,
+lvis/44606,ing_cam ing_chuoi ing_tao,
+lvis/44993,ing_cam ing_chuoi,ing_xoai ing_trai_bo ing_tao
+lvis/47066,ing_bi_do ing_khoai_tay ing_bong_cai_xanh,ing_bi_ngoi ing_cu_den ing_khoai_lang ing_cai_bo_xoi
+lvis/49877,ing_chuoi ing_tao,ing_cam
+lvis/50578,ing_cam,
+lvis/57213,ing_thom ing_cam,ing_chuoi ing_du_du
+lvis/63668,ing_bi_do ing_bong_cai_trang ing_ot_chuong ing_nam_mo ing_hanh_tay ing_ca_rot ing_chuoi ing_boa_ro ing_tao ing_thom,ing_bap_cai ing_khoai_tay ing_xoai ing_khoai_mon ing_cu_den ing_cu_cai_trang
+lvis/79792,ing_ca_rot ing_khoai_lang ing_boa_ro ing_bi_do ing_hanh_tay,ing_cai_bo_xoi ing_hanh_tim ing_cu_cai_trang
+lvis/83565,ing_bong_cai_trang ing_ca_chua ing_ca_rot ing_dua_leo,ing_tao
+lvis/90724,ing_bong_cai_xanh ing_ca_chua ing_chuoi ing_hanh_tay ing_cam,ing_ngo_tay ing_ngo_ri ing_bap_cai
+lvis/93666,ing_chuoi ing_banh_quy,ing_chocolate_den
+lvis/98582,ing_boa_ro ing_banh_mi ing_bong_cai_xanh ing_ca_rot ing_trung_ga ing_cu_den ing_pho_mai ing_nam_mo,ing_nam_huong ing_hanh_la ing_bo_lat
+lvis/102724,ing_thom ing_chuoi ing_dau_tay,ing_cam ing_tao
+lvis/106379,ing_cam,
+lvis/109036,ing_cam ing_chuoi ing_tao,
+lvis/113367,ing_cam ing_chuoi ing_tao,ing_dua_hau
+lvis/120369,ing_cam ing_chuoi,
+lvis/124836,ing_banh_mi ing_tao ing_dau_que,ing_pho_mai ing_bo_lat ing_bo_dau_phong
+lvis/132538,ing_cam ing_chuoi ing_nho,
+lvis/135744,ing_chuoi ing_dua_leo,ing_khoai_tay ing_kiwi
+lvis/147618,ing_cam ing_chuoi ing_tao ing_thom ing_nho ing_chanh ing_kiwi,ing_dua_hau
+lvis/169573,ing_mang_tay ing_chuoi,ing_nam_mo ing_hanh_tim ing_cu_cai_trang ing_hanh_tay ing_trung_ga ing_ca_rot
+lvis/177010,ing_xa_lach ing_bong_cai_xanh ing_bong_cai_trang ing_tao ing_trai_bo ing_bi_ngoi ing_hanh_tay ing_dau_tay ing_chanh,ing_xoai ing_ca_tim ing_ot_chuong ing_gung ing_dau_que ing_dua_leo ing_khoai_tay
+lvis/185436,ing_trai_bo ing_cam ing_ca_chua ing_tao ing_chuoi ing_ot_chuong ing_bong_cai_xanh ing_ca_rot,ing_gia_do ing_rau_mam ing_xoai
+lvis/193751,ing_chuoi ing_kiwi ing_trai_bo ing_chanh ing_tao,ing_cam ing_xoai
+lvis/196699,ing_ot_chuong,
+lvis/204830,ing_can_tay ing_bong_cai_xanh ing_ca_rot ing_hanh_tay,ing_cu_den ing_hanh_la ing_boa_ro ing_cu_cai_trang ing_cai_bo_xoi ing_cai_thia
+lvis/222276,ing_ca_rot ing_hanh_tay,
+lvis/230381,ing_cam ing_dua_leo ing_ca_chua,ing_cu_den ing_bi_ngoi ing_nho ing_hanh_tay ing_dau_tay ing_khoai_mon
+lvis/235352,ing_sua_tuoi ing_ca_chua ing_can_tay ing_trung_ga,ing_tao ing_ot_chuong ing_pho_mai ing_sua_chua ing_tuong_ca ing_bo_dau_phong ing_nuoc_tuong
+lvis/236323,ing_sua_tuoi ing_xuc_xich,ing_tuong_ca
+lvis/236425,ing_chuoi ing_tao,ing_ruou_vang
+lvis/239038,ing_bong_cai_trang ing_bong_cai_xanh ing_ca_chua ing_ca_rot ing_can_tay ing_nam_mo,
+lvis/244853,ing_khoai_tay ing_chanh ing_bong_cai_xanh,ing_xa_lach ing_bong_cai_trang ing_cu_den
+lvis/259465,ing_can_tay ing_ca_rot ing_ca_chua ing_ot_chuong ing_bong_cai_trang,ing_bong_cai_xanh
+lvis/260418,ing_chuoi ing_tao,
+lvis/261720,ing_ca_rot ing_cu_den ing_dua_leo ing_can_tay ing_gung,ing_ngo_tay ing_ngo_ri
+lvis/263783,ing_kiwi ing_tao,
+lvis/265597,ing_sua_tuoi,ing_kem_pho_mai ing_pho_mai ing_sua_chua ing_bo_lat ing_dau_hu
+lvis/265713,ing_cam ing_chuoi,ing_tac
+lvis/275035,ing_nho ing_kiwi ing_dua_hau ing_cam,ing_chanh ing_xoai
+lvis/276781,ing_chuoi ing_tao,
+lvis/287094,ing_ca_rot ing_tao,ing_cam ing_chanh
+lvis/290864,ing_bap_cai ing_bong_cai_xanh ing_bong_cai_trang ing_boa_ro ing_can_tay ing_bi_do,ing_hanh_la ing_cai_bo_xoi ing_hanh_tay
+lvis/296322,ing_chuoi ing_nho,
+lvis/303937,ing_cam ing_tao,
+kaggle/grocery_cabbage_010,ing_bap_cai,
+kaggle/grocery_cabbage_026,ing_bap_cai,
+kaggle/grocery_garlic_017,ing_toi,
+kaggle/spices_bawang-putih_016,ing_toi,
+kaggle/grocery_ginger_020,ing_gung,
+kaggle/spices_jahe_002,ing_gung,
+kaggle/grocery_papaya_005,ing_du_du,
+kaggle/grocery_papaya_028,ing_du_du,
+kaggle/grocery_passion-fruit_015,ing_chanh_day,
+kaggle/grocery_passion-fruit_038,ing_chanh_day,
+kaggle/grocery_mango_015,ing_xoai,
+kaggle/grocery_mango_056,ing_xoai,
+kaggle/grocery_leek_010,ing_boa_ro,
+kaggle/grocery_leek_037,ing_boa_ro,
+kaggle/grocery_aubergine_009,ing_ca_tim,
+kaggle/grocery_aubergine_030,ing_ca_tim,
+kaggle/grocery_sweet-potato_011,ing_khoai_lang,
+kaggle/food51_sweetpotato_014,ing_khoai_lang,
+kaggle/grocery_asparagus_000,ing_mang_tay,
+kaggle/grocery_asparagus_011,ing_mang_tay,
+kaggle/grocery_zucchini_005,ing_bi_ngoi,
+kaggle/grocery_zucchini_051,ing_bi_ngoi,
+kaggle/grocery_red-beet_001,ing_cu_den,
+kaggle/grocery_red-beet_035,ing_cu_den,
+kaggle/grocery_rice_002,ing_gao,
+kaggle/grocery_rice_059,ing_gao,
+kaggle/grocery_pasta_003,ing_mi_y,
+kaggle/grocery_pasta_041,ing_mi_y,
+kaggle/grocery_flour_005,ing_bot_mi,
+kaggle/grocery_flour_060,ing_bot_mi,
+kaggle/grocery_sugar_005,ing_duong,
+kaggle/grocery_sugar_033,ing_duong,
+kaggle/grocery_vinegar_007,ing_giam,
+kaggle/grocery_vinegar_039,ing_giam,
+kaggle/grocery_honey_000,ing_mat_ong,
+kaggle/grocery_honey_041,ing_mat_ong,
+kaggle/sea_waterspinach_000,ing_rau_muong,
+kaggle/sea_waterspinach_026,ing_rau_muong,
+kaggle/sea_lemongrass_002,ing_sa,
+kaggle/sea_lemongrass_055,ing_sa,
+kaggle/sea_longbean_002,ing_dau_dua,
+kaggle/sea_longbean_050,ing_dau_dua,
+kaggle/sea_shallots_000,ing_hanh_tim,
+kaggle/sea_shallots_050,ing_hanh_tim,
+kaggle/sea_redchilipepper_007,ing_ot,
+kaggle/sea_redchilipepper_041,ing_ot,
+kaggle/sea_basil_001,ing_hung_que,
+kaggle/sea_basil_046,ing_hung_que,
+kaggle/sea_cucumber_007,ing_dua_leo,
+kaggle/sea_cucumber_030,ing_dua_leo,
+kaggle/sea_greenmango_000,ing_xoai_xanh,
+kaggle/sea_greenmango_051,ing_xoai_xanh,
+kaggle/meat_beef_000,ing_thit_bo,
+kaggle/meat_beef_056,ing_thit_bo,
+kaggle/meat_pork_003,ing_thit_heo,
+kaggle/meat_pork_049,ing_thit_heo,
+kaggle/fish_shol_005,ing_ca_loc,
+kaggle/fish_shol_038,ing_ca_loc,
+kaggle/fish_koi_000,ing_ca_ro,
+kaggle/fish_koi_031,ing_ca_ro,
+kaggle/fish_pangas_001,ing_ca_basa,
+kaggle/fish_pangas_046,ing_ca_basa,
+kaggle/fish_grass-carp_002,ing_ca_tram,
+kaggle/fish_grass-carp_078,ing_ca_tram,
+kaggle/fish_mirror-carp_001,ing_ca_chep,
+kaggle/fish_mirror-carp_033,ing_ca_chep,
+kaggle/seafood_shrimp_032,ing_tom,
+kaggle/seafood_shrimp_066,ing_tom,
+kaggle/seafood_salmon_002,ing_ca_hoi,
+kaggle/seafood_salmon_049,ing_ca_hoi,
+kaggle/seafood_yellowfin_tuna_001,ing_ca_ngu,
+kaggle/seafood_yellowfin_tuna_061,ing_ca_ngu,
+kaggle/food51_bitter-gourd_004,ing_kho_qua,
+kaggle/food51_bitter-gourd_028,ing_kho_qua,
+kaggle/food51_okra_004,ing_dau_bap,
+kaggle/food51_okra_014,ing_dau_bap,
+kaggle/food51_sponge-gourd_004,ing_muop,
+kaggle/food51_sponge-gourd_033,ing_muop,
+kaggle/food51_amaranth_004,ing_rau_den,
+kaggle/food51_amaranth_017,ing_rau_den,
+kaggle/food51_bottle-gourd_002,ing_bau,
+kaggle/food51_bottle-gourd_040,ing_bau,
+kaggle/food51_peas_000,ing_dau_ha_lan,
+kaggle/food51_peas_031,ing_dau_ha_lan,
+kaggle/food51_spinach_015,ing_cai_bo_xoi,
+kaggle/food51_spinach_047,ing_cai_bo_xoi,
+kaggle/food51_corn_001,ing_bap,
+kaggle/food51_corn_041,ing_bap,
+kaggle/food51_pumpkin_005,ing_bi_do,
+kaggle/food51_pumpkin_032,ing_bi_do,
+kaggle/spices_daun-ketumbar_000,ing_ngo_ri,
+kaggle/spices_daun-ketumbar_042,ing_ngo_ri,
+kaggle/spices_lengkuas_001,ing_rieng,
+kaggle/spices_lengkuas_041,ing_rieng,
+kaggle/spices_kunyit_003,ing_nghe,
+kaggle/spices_kunyit_045,ing_nghe,
+kaggle/spices_daun-jeruk_001,ing_la_chanh,
+kaggle/spices_daun-jeruk_056,ing_la_chanh,
+kaggle/spices_asam-jawa_020,ing_me_chua,
+kaggle/spices_asam-jawa_046,ing_me_chua,
+kaggle/spices_bunga-lawang_002,ing_hoa_hoi,
+kaggle/spices_bunga-lawang_017,ing_hoa_hoi,
+kaggle/spices_kayu-manis_016,ing_que,
+kaggle/spices_kayu-manis_061,ing_que,
+kaggle/spices_lada_011,ing_tieu,
+kaggle/spices_lada_050,ing_tieu,
+kaggle/spices_wijen_025,ing_hat_me,
+kaggle/spices_wijen_060,ing_hat_me,

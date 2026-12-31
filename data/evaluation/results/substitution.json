@@ -1,0 +1,142 @@
+{
+ "questions": 500,
+ "min_score": 0.7,
+ "word2vec_only": {
+  "top1": 0.51,
+  "top3": 0.854,
+  "silent_when_none": 0.0
+ },
+ "embeddinggemma2_only": {
+  "top1": 0.682,
+  "top3": 0.916,
+  "silent_when_none": 0.0
+ },
+ "same_category_only": {
+  "top1": 0.326,
+  "top3": 0.676,
+  "silent_when_none": 0.0
+ },
+ "combined_no_threshold": {
+  "top1": 0.768,
+  "top3": 0.962,
+  "silent_when_none": 0.0
+ },
+ "combined": {
+  "top1": 0.524,
+  "top3": 0.572,
+  "silent_when_none": 0.874
+ },
+ "with_table": {
+  "top1": 1.0,
+  "top3": 1.0,
+  "silent_when_none": 0.99
+ },
+ "invented": 0,
+ "examples": [
+  [
+   "Đường",
+   [
+    "Muối",
+    "Đường thốt nốt"
+   ],
+   [
+    "Đường thốt nốt"
+   ]
+  ],
+  [
+   "Thịt heo xay",
+   [],
+   [
+    "Đậu hũ"
+   ]
+  ],
+  [
+   "Đường",
+   [
+    "Nước đường",
+    "Mật ong"
+   ],
+   [
+    "Mật ong"
+   ]
+  ],
+  [
+   "Sữa đặc",
+   [
+    "Sữa tươi"
+   ],
+   [
+    "Sữa tươi"
+   ]
+  ],
+  [
+   "Đường",
+   [
+    "Đường phèn"
+   ],
+   [
+    "Đường phèn"
+   ]
+  ],
+  [
+   "Bơ lạt",
+   [],
+   [
+    "Dầu ăn"
+   ]
+  ],
+  [
+   "Xương heo",
+   [],
+   [
+    "Nước dùng"
+   ]
+  ],
+  [
+   "Đường",
+   [
+    "Mật ong"
+   ],
+   [
+    "Mật ong"
+   ]
+  ],
+  [
+   "Bơ đậu phộng",
+   [
+    "Đậu phộng"
+   ],
+   [
+    "Đậu phộng"
+   ]
+  ],
+  [
+   "Đường",
+   [
+    "Mật ong"
+   ],
+   [
+    "Mật ong"
+   ]
+  ],
+  [
+   "Đường",
+   [
+    "Đường phèn"
+   ],
+   [
+    "Đường phèn"
+   ]
+  ],
+  [
+   "Đường",
+   [
+    "Đường bột",
+    "Đường nâu"
+   ],
+   [
+    "Đường nâu"
+   ]
+  ]
+ ]
+}

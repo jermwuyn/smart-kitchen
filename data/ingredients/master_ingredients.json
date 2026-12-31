@@ -1,0 +1,7862 @@
+[
+ {
+  "canonicalKey": "ing_thit_heo",
+  "nameVi": "Thịt heo",
+  "nameEn": "pork",
+  "synonyms": [
+   "thịt lợn",
+   "lợn",
+   "heo",
+   "thịt nạc heo",
+   "nạc thăn",
+   "thăn lợn",
+   "thịt mông",
+   "thịt đùi heo",
+   "thịt nạc"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_ba_chi",
+  "nameVi": "Thịt ba chỉ",
+  "nameEn": "pork belly",
+  "synonyms": [
+   "ba rọi",
+   "thịt ba rọi",
+   "ba chỉ",
+   "ba chỉ heo",
+   "ba chỉ lợn",
+   "ba chỉ rút sườn"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_heo_xay",
+  "nameVi": "Thịt heo xay",
+  "nameEn": "minced pork",
+  "synonyms": [
+   "thịt lợn xay",
+   "thịt băm",
+   "thịt nạc xay",
+   "thịt heo băm",
+   "thịt xay"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "khay",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_nac_dam",
+  "nameVi": "Thịt nạc dăm",
+  "nameEn": "pork shoulder",
+  "synonyms": [
+   "nạc dăm",
+   "nạc vai",
+   "thịt nạc vai",
+   "thịt vai heo",
+   "nạc vai lợn"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_suon_non",
+  "nameVi": "Sườn non",
+  "nameEn": "pork cartilage ribs",
+  "synonyms": [
+   "sụn non",
+   "sườn sụn",
+   "sườn non heo",
+   "sườn non lợn"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "khay",
+    "toUnit": "g",
+    "factor": 400.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_suon_heo",
+  "nameVi": "Sườn heo",
+  "nameEn": "pork ribs",
+  "synonyms": [
+   "sườn lợn",
+   "sườn già",
+   "sườn cốt lết",
+   "sườn",
+   "cốt lết",
+   "sườn vai"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "khay",
+    "toUnit": "g",
+    "factor": 500.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_xuong_heo",
+  "nameVi": "Xương heo",
+  "nameEn": "pork bones",
+  "synonyms": [
+   "xương lợn",
+   "xương ống",
+   "xương đuôi",
+   "xương cục",
+   "xương hầm"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_gio_heo",
+  "nameVi": "Giò heo",
+  "nameEn": "pork hock",
+  "synonyms": [
+   "chân giò",
+   "giò lợn",
+   "móng giò",
+   "chân giò heo",
+   "bắp giò"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 700.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tai_heo",
+  "nameVi": "Tai heo",
+  "nameEn": "pig ear",
+  "synonyms": [
+   "tai lợn",
+   "lỗ tai heo"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_gan_heo",
+  "nameVi": "Gan heo",
+  "nameEn": "pork liver",
+  "synonyms": [
+   "gan lợn"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mo_heo",
+  "nameVi": "Mỡ heo",
+  "nameEn": "pork fat",
+  "synonyms": [
+   "mỡ lợn",
+   "mỡ khổ"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_bo",
+  "nameVi": "Thịt bò",
+  "nameEn": "beef",
+  "synonyms": [
+   "bò",
+   "thăn bò",
+   "thịt bò thăn",
+   "bò phi lê",
+   "thịt đùi bò",
+   "ba chỉ bò",
+   "bò cuộn",
+   "nạm bò",
+   "gầu bò"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bap_bo",
+  "nameVi": "Bắp bò",
+  "nameEn": "beef shank",
+  "synonyms": [
+   "bắp hoa bò",
+   "thịt bắp bò",
+   "bắp bò hoa"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 500.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_bo_xay",
+  "nameVi": "Thịt bò xay",
+  "nameEn": "minced beef",
+  "synonyms": [
+   "bò băm",
+   "bò xay",
+   "thịt bò băm"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "khay",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_ga",
+  "nameVi": "Thịt gà",
+  "nameEn": "chicken",
+  "synonyms": [
+   "gà",
+   "gà ta",
+   "gà công nghiệp",
+   "gà nguyên con",
+   "gà ri",
+   "phi lê gà"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 1500.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_uc_ga",
+  "nameVi": "Ức gà",
+  "nameEn": "chicken breast",
+  "synonyms": [
+   "lườn gà",
+   "ức gà phi lê",
+   "thịt ức gà"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_canh_ga",
+  "nameVi": "Cánh gà",
+  "nameEn": "chicken wings",
+  "synonyms": [
+   "cánh tỏi gà",
+   "cánh gà giữa",
+   "âu cánh gà"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 90.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dui_ga",
+  "nameVi": "Đùi gà",
+  "nameEn": "chicken thighs",
+  "synonyms": [
+   "đùi tỏi gà",
+   "má đùi gà",
+   "đùi gà góc tư",
+   "tỏi gà",
+   "đùi gà ta"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_chan_ga",
+  "nameVi": "Chân gà",
+  "nameEn": "chicken feet",
+  "synonyms": [
+   "chân gà rút xương",
+   "chưn gà"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 40.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_vit",
+  "nameVi": "Thịt vịt",
+  "nameEn": "duck",
+  "synonyms": [
+   "vịt",
+   "vịt nguyên con",
+   "ức vịt",
+   "đùi vịt"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 2000.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_ech",
+  "nameVi": "Thịt ếch",
+  "nameEn": "frog",
+  "synonyms": [
+   "ếch",
+   "đùi ếch",
+   "ếch đồng"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_da_heo",
+  "nameVi": "Da heo",
+  "nameEn": "pork skin",
+  "synonyms": [
+   "bì lợn",
+   "bì heo",
+   "da lợn"
+  ],
+  "category": "Thịt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_gio_song",
+  "nameVi": "Giò sống",
+  "nameEn": "raw pork paste",
+  "synonyms": [
+   "mọc",
+   "giò sống heo",
+   "thịt quết",
+   "mọc tươi"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cha_lua",
+  "nameVi": "Chả lụa",
+  "nameEn": "vietnamese pork roll",
+  "synonyms": [
+   "giò lụa",
+   "giò",
+   "chả",
+   "chả quế"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 500.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_xuc_xich",
+  "nameVi": "Xúc xích",
+  "nameEn": "sausage",
+  "synonyms": [
+   "xúc xích đức",
+   "xúc xích heo",
+   "xúc xích tiệt trùng"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "cây",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 40.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_lap_xuong",
+  "nameVi": "Lạp xưởng",
+  "nameEn": "chinese sausage",
+  "synonyms": [
+   "lạp sườn",
+   "lạp xường"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": 120,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 45.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_nguoi",
+  "nameVi": "Thịt nguội",
+  "nameEn": "ham",
+  "synonyms": [
+   "giăm bông",
+   "jambon",
+   "dăm bông",
+   "ham"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "gói",
+    "toUnit": "g",
+    "factor": 200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_xong_khoi",
+  "nameVi": "Thịt xông khói",
+  "nameEn": "bacon",
+  "synonyms": [
+   "ba chỉ xông khói",
+   "ba rọi xông khói",
+   "thịt hun khói",
+   "bacon"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "gói",
+    "toUnit": "g",
+    "factor": 200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cha_bong",
+  "nameVi": "Chà bông",
+  "nameEn": "pork floss",
+  "synonyms": [
+   "ruốc",
+   "ruốc thịt",
+   "ruốc heo",
+   "ruốc lợn",
+   "chà bông heo"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 60,
+   "FREEZER": null,
+   "PANTRY": 30
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cha_ca",
+  "nameVi": "Chả cá",
+  "nameEn": "fish cake",
+  "synonyms": [
+   "chả cá chiên",
+   "cá viên",
+   "chả cá thu"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 100.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_kim_chi",
+  "nameVi": "Kim chi",
+  "nameEn": "kimchi",
+  "synonyms": [
+   "kim chi cải thảo",
+   "cải thảo muối cay"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 60,
+  "shelfLifeDays": {
+   "FRIDGE": 60,
+   "FREEZER": null,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "hộp",
+    "toUnit": "g",
+    "factor": 500.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cha_lua_chay",
+  "nameVi": "Chả lụa chay",
+  "nameEn": "vegan ham",
+  "synonyms": [
+   "giò lụa chay",
+   "giò chay",
+   "chả chay"
+  ],
+  "category": "Đồ chế biến sẵn",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_trung_ga",
+  "nameVi": "Trứng gà",
+  "nameEn": "eggs",
+  "synonyms": [
+   "trứng",
+   "hột gà",
+   "trứng gà ta"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": 10
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 55.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_trung_vit",
+  "nameVi": "Trứng vịt",
+  "nameEn": "duck eggs",
+  "synonyms": [
+   "hột vịt",
+   "trứng vịt lạt"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": 10
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 70.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_trung_cut",
+  "nameVi": "Trứng cút",
+  "nameEn": "quail eggs",
+  "synonyms": [
+   "trứng chim cút",
+   "hột cút"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 25,
+  "shelfLifeDays": {
+   "FRIDGE": 25,
+   "FREEZER": null,
+   "PANTRY": 7
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 11.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_trung_vit_muoi",
+  "nameVi": "Trứng vịt muối",
+  "nameEn": "salted duck eggs",
+  "synonyms": [
+   "trứng muối",
+   "hột vịt muối",
+   "lòng đỏ trứng muối"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 60,
+  "shelfLifeDays": {
+   "FRIDGE": 60,
+   "FREEZER": null,
+   "PANTRY": 30
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_sua_tuoi",
+  "nameVi": "Sữa tươi",
+  "nameEn": "milk",
+  "synonyms": [
+   "sữa bò",
+   "sữa tươi không đường",
+   "sữa tươi tiệt trùng",
+   "sữa thanh trùng",
+   "sữa nước"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 120
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "hộp",
+    "toUnit": "ml",
+    "factor": 1000.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_sua_dac",
+  "nameVi": "Sữa đặc",
+  "nameEn": "condensed milk",
+  "synonyms": [
+   "sữa ông thọ",
+   "sữa đặc có đường",
+   "sữa đặc ông thọ",
+   "sữa ngôi sao"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 300,
+  "shelfLifeDays": {
+   "FRIDGE": 60,
+   "FREEZER": null,
+   "PANTRY": 300
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "lon",
+    "toUnit": "g",
+    "factor": 380.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_sua_chua",
+  "nameVi": "Sữa chua",
+  "nameEn": "yogurt",
+  "synonyms": [
+   "da ua",
+   "ya ua",
+   "sữa chua không đường",
+   "sữa chua ăn"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "hộp",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "hộp",
+    "toUnit": "g",
+    "factor": 100.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_pho_mai",
+  "nameVi": "Phô mai",
+  "nameEn": "cheese",
+  "synonyms": [
+   "phô mát",
+   "pho mát",
+   "phô mai mozzarella",
+   "cheese",
+   "phô mai lát"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 20.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bo_lat",
+  "nameVi": "Bơ lạt",
+  "nameEn": "butter",
+  "synonyms": [
+   "bơ",
+   "bơ nhạt",
+   "bơ động vật",
+   "bơ mặn",
+   "bơ lạt anchor"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 90,
+   "FREEZER": 270,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "hộp",
+    "toUnit": "g",
+    "factor": 200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_kem_whipping",
+  "nameVi": "Kem whipping",
+  "nameEn": "whipping cream",
+  "synonyms": [
+   "kem tươi",
+   "whipping cream",
+   "kem sữa tươi",
+   "topping cream"
+  ],
+  "category": "Trứng, sữa",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "hộp",
+    "toUnit": "ml",
+    "factor": 1000.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tom",
+  "nameVi": "Tôm",
+  "nameEn": "shrimp",
+  "synonyms": [
+   "tôm sú",
+   "tôm thẻ",
+   "tôm tươi",
+   "tôm đất",
+   "tôm càng",
+   "tép tươi"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 20.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tom_kho",
+  "nameVi": "Tôm khô",
+  "nameEn": "dried shrimp",
+  "synonyms": [
+   "tép khô",
+   "tôm nõn khô",
+   "tôm nõn"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 120,
+   "FREEZER": 365,
+   "PANTRY": 60
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_muc",
+  "nameVi": "Mực",
+  "nameEn": "squid",
+  "synonyms": [
+   "mực ống",
+   "mực lá",
+   "mực tươi",
+   "mực nang",
+   "mực trứng"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 150.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ngheu",
+  "nameVi": "Nghêu",
+  "nameEn": "clams",
+  "synonyms": [
+   "ngao",
+   "thịt ngao",
+   "ngao trắng"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 1,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 15.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cua_bien",
+  "nameVi": "Cua biển",
+  "nameEn": "crab",
+  "synonyms": [
+   "cua",
+   "cua gạch",
+   "cua thịt",
+   "ghẹ"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 400.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cua_dong",
+  "nameVi": "Cua đồng",
+  "nameEn": "freshwater crab",
+  "synonyms": [
+   "cua đồng xay",
+   "rạm"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 25.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_oc_buou",
+  "nameVi": "Ốc bươu",
+  "nameEn": "apple snails",
+  "synonyms": [
+   "ốc",
+   "ốc nhồi"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 2,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 20.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bach_tuoc",
+  "nameVi": "Bạch tuộc",
+  "nameEn": "octopus",
+  "synonyms": [
+   "bạch tuộc nhỏ"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_luon",
+  "nameVi": "Lươn",
+  "nameEn": "eel",
+  "synonyms": [
+   "lươn đồng",
+   "thịt lươn"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_loc",
+  "nameVi": "Cá lóc",
+  "nameEn": "snakehead fish",
+  "synonyms": [
+   "cá quả",
+   "cá chuối",
+   "cá tràu"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 700.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_hoi",
+  "nameVi": "Cá hồi",
+  "nameEn": "salmon",
+  "synonyms": [
+   "cá hồi phi lê",
+   "salmon",
+   "cá hồi na uy"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_dieu_hong",
+  "nameVi": "Cá diêu hồng",
+  "nameEn": "red tilapia",
+  "synonyms": [
+   "cá điêu hồng",
+   "cá rô phi đỏ"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 700.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_thac_lac",
+  "nameVi": "Cá thác lác",
+  "nameEn": "clown knifefish",
+  "synonyms": [
+   "cá thát lát"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_nuc",
+  "nameVi": "Cá nục",
+  "nameEn": "scad",
+  "synonyms": [
+   "cá nục suôn"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 120.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_thu",
+  "nameVi": "Cá thu",
+  "nameEn": "mackerel",
+  "synonyms": [
+   "cá thu cắt khúc",
+   "cá thu phấn"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "khúc",
+    "toUnit": "g",
+    "factor": 200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_ngu",
+  "nameVi": "Cá ngừ",
+  "nameEn": "tuna",
+  "synonyms": [
+   "cá ngừ đại dương",
+   "cá ngừ tươi",
+   "cá ngừ hộp"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "khúc",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_ro",
+  "nameVi": "Cá rô",
+  "nameEn": "climbing perch",
+  "synonyms": [
+   "cá rô đồng"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 100.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_tram",
+  "nameVi": "Cá trắm",
+  "nameEn": "grass carp",
+  "synonyms": [
+   "cá trắm cỏ",
+   "cá trắm đen"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "khúc",
+    "toUnit": "g",
+    "factor": 400.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_chep",
+  "nameVi": "Cá chép",
+  "nameEn": "carp",
+  "synonyms": [
+   "cá gáy",
+   "cá chép giòn"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "con",
+    "toUnit": "g",
+    "factor": 900.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_basa",
+  "nameVi": "Cá basa",
+  "nameEn": "basa fish",
+  "synonyms": [
+   "cá ba sa",
+   "phi lê cá basa",
+   "cá tra",
+   "cá tra phi lê"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thit_cua",
+  "nameVi": "Thịt cua",
+  "nameEn": "crab meat",
+  "synonyms": [
+   "thịt ghẹ",
+   "thịt càng cua",
+   "nạc cua"
+  ],
+  "category": "Hải sản",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FREEZER",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 1,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_rot",
+  "nameVi": "Cà rốt",
+  "nameEn": "carrot",
+  "synonyms": [
+   "cà-rốt",
+   "củ cà rốt"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "củ",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 21,
+  "shelfLifeDays": {
+   "FRIDGE": 21,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 120.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_khoai_tay",
+  "nameVi": "Khoai tây",
+  "nameEn": "potato",
+  "synonyms": [
+   "củ khoai tây",
+   "khoai tây đà lạt"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "củ",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 21,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": 21
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 150.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_khoai_lang",
+  "nameVi": "Khoai lang",
+  "nameEn": "sweet potato",
+  "synonyms": [
+   "khoai lang mật",
+   "khoai lang nhật",
+   "khoai lang tím"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "củ",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 14
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_khoai_mon",
+  "nameVi": "Khoai môn",
+  "nameEn": "taro",
+  "synonyms": [
+   "khoai sọ"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "củ",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 14
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 400.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_khoai_mi",
+  "nameVi": "Khoai mì",
+  "nameEn": "cassava",
+  "synonyms": [
+   "sắn",
+   "củ mì",
+   "sắn tươi"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 350.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cu_cai_trang",
+  "nameVi": "Củ cải trắng",
+  "nameEn": "daikon radish",
+  "synonyms": [
+   "củ cải",
+   "cải củ"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "củ",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cu_den",
+  "nameVi": "Củ dền",
+  "nameEn": "beetroot",
+  "synonyms": [
+   "củ dền đỏ"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "củ",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 21,
+  "shelfLifeDays": {
+   "FRIDGE": 21,
+   "FREEZER": null,
+   "PANTRY": 7
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 180.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cu_san",
+  "nameVi": "Củ sắn",
+  "nameEn": "jicama",
+  "synonyms": [
+   "củ đậu",
+   "sắn nước",
+   "củ sắn nước"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "củ",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 7
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cu_nang",
+  "nameVi": "Củ năng",
+  "nameEn": "water chestnut",
+  "synonyms": [
+   "mã thầy",
+   "củ mã thầy"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 25.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cu_sen",
+  "nameVi": "Củ sen",
+  "nameEn": "lotus root",
+  "synonyms": [
+   "củ sen tươi"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_su_hao",
+  "nameVi": "Su hào",
+  "nameEn": "kohlrabi",
+  "synonyms": [
+   "củ su hào"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "củ",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_su_su",
+  "nameVi": "Su su",
+  "nameEn": "chayote",
+  "synonyms": [
+   "quả su su",
+   "trái su su"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_chua",
+  "nameVi": "Cà chua",
+  "nameEn": "tomato",
+  "synonyms": [
+   "cà",
+   "cà tomat",
+   "cà chua bi",
+   "cà chua cherry"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 110.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dua_leo",
+  "nameVi": "Dưa leo",
+  "nameEn": "cucumber",
+  "synonyms": [
+   "dưa chuột",
+   "dưa chuột baby"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 180.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bi_do",
+  "nameVi": "Bí đỏ",
+  "nameEn": "pumpkin",
+  "synonyms": [
+   "bí ngô",
+   "bí đỏ hồ lô",
+   "bí rợ"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 21
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 1200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bi_dao",
+  "nameVi": "Bí đao",
+  "nameEn": "winter melon",
+  "synonyms": [
+   "bí xanh",
+   "bí phấn"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 10
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 1500.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bi_ngoi",
+  "nameVi": "Bí ngòi",
+  "nameEn": "zucchini",
+  "synonyms": [
+   "bí ngòi xanh",
+   "zucchini",
+   "bí ngồi"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bau",
+  "nameVi": "Bầu",
+  "nameEn": "bottle gourd",
+  "synonyms": [
+   "quả bầu",
+   "trái bầu",
+   "bầu sao"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 800.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_muop",
+  "nameVi": "Mướp",
+  "nameEn": "luffa",
+  "synonyms": [
+   "mướp hương",
+   "quả mướp",
+   "trái mướp"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_kho_qua",
+  "nameVi": "Khổ qua",
+  "nameEn": "bitter melon",
+  "synonyms": [
+   "mướp đắng",
+   "khổ qua rừng"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 6,
+  "shelfLifeDays": {
+   "FRIDGE": 6,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 180.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ca_tim",
+  "nameVi": "Cà tím",
+  "nameEn": "eggplant",
+  "synonyms": [
+   "cà dái dê",
+   "cà tím dài"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 200.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_bap",
+  "nameVi": "Đậu bắp",
+  "nameEn": "okra",
+  "synonyms": [
+   "mướp tây"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 15.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_que",
+  "nameVi": "Đậu que",
+  "nameEn": "green beans",
+  "synonyms": [
+   "đậu cô ve",
+   "đỗ cove",
+   "đậu cove",
+   "đậu ve",
+   "đỗ quả"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 6,
+  "shelfLifeDays": {
+   "FRIDGE": 6,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 6.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_dua",
+  "nameVi": "Đậu đũa",
+  "nameEn": "yardlong beans",
+  "synonyms": [
+   "đỗ đũa"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 12.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_ha_lan",
+  "nameVi": "Đậu hà lan",
+  "nameEn": "green peas",
+  "synonyms": [
+   "đậu hòa lan",
+   "đậu hà lan hạt",
+   "đỗ hà lan"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": 240,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 5.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bap",
+  "nameVi": "Bắp",
+  "nameEn": "corn",
+  "synonyms": [
+   "ngô",
+   "ngô ngọt",
+   "bắp mỹ",
+   "ngô nếp",
+   "bắp ngô",
+   "trái bắp",
+   "hạt ngô"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bap_non",
+  "nameVi": "Bắp non",
+  "nameEn": "baby corn",
+  "synonyms": [
+   "ngô non",
+   "ngô bao tử"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 12.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ot_chuong",
+  "nameVi": "Ớt chuông",
+  "nameEn": "bell pepper",
+  "synonyms": [
+   "ớt ngọt",
+   "ớt đà lạt",
+   "ớt chuông đỏ",
+   "ớt chuông vàng"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 150.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bap_cai",
+  "nameVi": "Bắp cải",
+  "nameEn": "cabbage",
+  "synonyms": [
+   "cải bắp",
+   "bắp sú",
+   "bắp cải trắng",
+   "bắp cải trái tim"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 21,
+  "shelfLifeDays": {
+   "FRIDGE": 21,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bắp",
+    "toUnit": "g",
+    "factor": 900.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bap_cai_tim",
+  "nameVi": "Bắp cải tím",
+  "nameEn": "red cabbage",
+  "synonyms": [
+   "cải bắp tím",
+   "bắp sú tím"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 21,
+  "shelfLifeDays": {
+   "FRIDGE": 21,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bắp",
+    "toUnit": "g",
+    "factor": 700.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cai_thao",
+  "nameVi": "Cải thảo",
+  "nameEn": "napa cabbage",
+  "synonyms": [
+   "cải bao",
+   "cải cuốn"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 900.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cai_thia",
+  "nameVi": "Cải thìa",
+  "nameEn": "bok choy",
+  "synonyms": [
+   "cải chíp",
+   "cải chip",
+   "cải bẹ trắng"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 120.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cai_ngot",
+  "nameVi": "Cải ngọt",
+  "nameEn": "choy sum",
+  "synonyms": [
+   "cải ngồng",
+   "rau cải ngọt"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 350.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cai_be_xanh",
+  "nameVi": "Cải bẹ xanh",
+  "nameEn": "mustard greens",
+  "synonyms": [
+   "cải xanh",
+   "cải canh",
+   "cải cay",
+   "rau cải"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 350.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cai_bo_xoi",
+  "nameVi": "Cải bó xôi",
+  "nameEn": "spinach",
+  "synonyms": [
+   "rau chân vịt",
+   "rau bina",
+   "bó xôi"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bong_cai_xanh",
+  "nameVi": "Bông cải xanh",
+  "nameEn": "broccoli",
+  "synonyms": [
+   "súp lơ xanh",
+   "xúp lơ xanh",
+   "cải bông xanh",
+   "broccoli"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 350.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bong_cai_trang",
+  "nameVi": "Bông cải trắng",
+  "nameEn": "cauliflower",
+  "synonyms": [
+   "súp lơ trắng",
+   "hoa lơ",
+   "súp lơ",
+   "cải bông trắng"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 600.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_rau_muong",
+  "nameVi": "Rau muống",
+  "nameEn": "water spinach",
+  "synonyms": [
+   "rau muống nước",
+   "rau muống hạt",
+   "muống"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 400.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_rau_mong_toi",
+  "nameVi": "Rau mồng tơi",
+  "nameEn": "malabar spinach",
+  "synonyms": [
+   "mồng tơi",
+   "mùng tơi",
+   "rau mùng tơi"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 350.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_rau_den",
+  "nameVi": "Rau dền",
+  "nameEn": "amaranth greens",
+  "synonyms": [
+   "dền đỏ",
+   "rau dền đỏ",
+   "dền cơm"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 350.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_rau_ngot",
+  "nameVi": "Rau ngót",
+  "nameEn": "katuk leaves",
+  "synonyms": [
+   "bồ ngót",
+   "rau bồ ngót",
+   "rau bù ngót"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_rau_tan_o",
+  "nameVi": "Rau tần ô",
+  "nameEn": "chrysanthemum greens",
+  "synonyms": [
+   "cải cúc",
+   "rau cải cúc",
+   "tần ô"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_xa_lach",
+  "nameVi": "Xà lách",
+  "nameEn": "lettuce",
+  "synonyms": [
+   "rau xà lách",
+   "xà lách lolo",
+   "rau diếp",
+   "xà lách búp mỡ"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_xa_lach_xoong",
+  "nameVi": "Xà lách xoong",
+  "nameEn": "watercress",
+  "synonyms": [
+   "cải xoong",
+   "rau cải xoong",
+   "xà lách son"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_gia_do",
+  "nameVi": "Giá đỗ",
+  "nameEn": "bean sprouts",
+  "synonyms": [
+   "giá",
+   "giá đậu xanh",
+   "giá sống"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "gói",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mang_tuoi",
+  "nameVi": "Măng tươi",
+  "nameEn": "fresh bamboo shoots",
+  "synonyms": [
+   "măng",
+   "măng củ",
+   "măng lá",
+   "măng nứa"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mang_chua",
+  "nameVi": "Măng chua",
+  "nameEn": "sour bamboo shoots",
+  "synonyms": [
+   "măng ngâm chua",
+   "măng chua thái lát"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mang_tay",
+  "nameVi": "Măng tây",
+  "nameEn": "asparagus",
+  "synonyms": [
+   "măng tây xanh"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 18.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bap_chuoi",
+  "nameVi": "Bắp chuối",
+  "nameEn": "banana blossom",
+  "synonyms": [
+   "hoa chuối",
+   "nõn chuối",
+   "bắp chuối bào"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 400.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bac_ha",
+  "nameVi": "Bạc hà",
+  "nameEn": "taro stem",
+  "synonyms": [
+   "dọc mùng",
+   "rọc mùng",
+   "môn bạc hà"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 100.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_can_tay",
+  "nameVi": "Cần tây",
+  "nameEn": "celery",
+  "synonyms": [
+   "rau cần tây"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 60.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_can_tau",
+  "nameVi": "Cần tàu",
+  "nameEn": "chinese celery",
+  "synonyms": [
+   "cần ta",
+   "rau cần",
+   "cần nước",
+   "rau cần ta"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 100.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_he",
+  "nameVi": "Hẹ",
+  "nameEn": "garlic chives",
+  "synonyms": [
+   "lá hẹ",
+   "rau hẹ"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 100.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hanh_tay",
+  "nameVi": "Hành tây",
+  "nameEn": "onion",
+  "synonyms": [
+   "củ hành tây",
+   "hành tây tím"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "củ",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": 30
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 150.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dua_cai_chua",
+  "nameVi": "Dưa cải chua",
+  "nameEn": "pickled mustard greens",
+  "synonyms": [
+   "dưa chua",
+   "dưa muối",
+   "cải chua",
+   "dưa cải"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bong_he",
+  "nameVi": "Bông hẹ",
+  "nameEn": "chive flowers",
+  "synonyms": [
+   "hoa hẹ"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_rau_mam",
+  "nameVi": "Rau mầm",
+  "nameEn": "sprouts",
+  "synonyms": [
+   "mầm cải",
+   "rau mầm cải"
+  ],
+  "category": "Rau củ",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nam_rom",
+  "nameVi": "Nấm rơm",
+  "nameEn": "straw mushroom",
+  "synonyms": [
+   "nấm rạ"
+  ],
+  "category": "Nấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 12.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nam_huong",
+  "nameVi": "Nấm hương",
+  "nameEn": "shiitake mushroom",
+  "synonyms": [
+   "nấm đông cô",
+   "đông cô",
+   "nấm hương khô"
+  ],
+  "category": "Nấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 15.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nam_meo",
+  "nameVi": "Nấm mèo",
+  "nameEn": "wood ear mushroom",
+  "synonyms": [
+   "mộc nhĩ",
+   "nấm mộc nhĩ",
+   "nấm tai mèo"
+  ],
+  "category": "Nấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 300,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 300
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nam_kim_cham",
+  "nameVi": "Nấm kim châm",
+  "nameEn": "enoki mushroom",
+  "synonyms": [
+   "kim châm"
+  ],
+  "category": "Nấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "gói",
+    "toUnit": "g",
+    "factor": 150.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nam_dui_ga",
+  "nameVi": "Nấm đùi gà",
+  "nameEn": "king oyster mushroom",
+  "synonyms": [
+   "nấm đùi gà baby"
+  ],
+  "category": "Nấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 60.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nam_bao_ngu",
+  "nameVi": "Nấm bào ngư",
+  "nameEn": "oyster mushroom",
+  "synonyms": [
+   "nấm sò",
+   "nấm bào ngư xám"
+  ],
+  "category": "Nấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 15.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nam_mo",
+  "nameVi": "Nấm mỡ",
+  "nameEn": "button mushroom",
+  "synonyms": [
+   "nấm mỡ trắng",
+   "nấm mỡ nâu",
+   "nấm champignon"
+  ],
+  "category": "Nấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 6,
+  "shelfLifeDays": {
+   "FRIDGE": 6,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 15.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hanh_la",
+  "nameVi": "Hành lá",
+  "nameEn": "green onion",
+  "synonyms": [
+   "hành hoa",
+   "hành xanh",
+   "hành lá xắt nhỏ",
+   "cọng hành"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 6,
+  "shelfLifeDays": {
+   "FRIDGE": 6,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 10.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hanh_tim",
+  "nameVi": "Hành tím",
+  "nameEn": "shallot",
+  "synonyms": [
+   "hành củ",
+   "hành khô",
+   "hành ta",
+   "củ hành tím",
+   "hành đỏ"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": true,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 45,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 45
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 12.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_boa_ro",
+  "nameVi": "Boa rô",
+  "nameEn": "leek",
+  "synonyms": [
+   "tỏi tây",
+   "hành boa rô",
+   "hành ba rô",
+   "hành baro"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 100.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_toi",
+  "nameVi": "Tỏi",
+  "nameEn": "garlic",
+  "synonyms": [
+   "tỏi ta",
+   "củ tỏi",
+   "tỏi băm",
+   "tép tỏi",
+   "tỏi khô"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": true,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 60,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 60
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 45.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_gung",
+  "nameVi": "Gừng",
+  "nameEn": "ginger",
+  "synonyms": [
+   "củ gừng",
+   "gừng tươi",
+   "gừng già",
+   "gừng lát"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": 14
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 80.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_rieng",
+  "nameVi": "Riềng",
+  "nameEn": "galangal",
+  "synonyms": [
+   "củ riềng",
+   "riềng xay"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 21,
+  "shelfLifeDays": {
+   "FRIDGE": 21,
+   "FREEZER": null,
+   "PANTRY": 10
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 80.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nghe",
+  "nameVi": "Nghệ",
+  "nameEn": "turmeric root",
+  "synonyms": [
+   "củ nghệ",
+   "nghệ tươi",
+   "nghệ vàng"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": 14
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "củ",
+    "toUnit": "g",
+    "factor": 30.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_sa",
+  "nameVi": "Sả",
+  "nameEn": "lemongrass",
+  "synonyms": [
+   "sả cây",
+   "củ sả",
+   "sả băm",
+   "cây sả"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cây",
+    "toUnit": "g",
+    "factor": 25.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ot",
+  "nameVi": "Ớt",
+  "nameEn": "chili",
+  "synonyms": [
+   "ớt tươi",
+   "ớt hiểm",
+   "ớt sừng",
+   "ớt chỉ thiên",
+   "ớt xiêm",
+   "ớt đỏ",
+   "ớt khô"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 8.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ngo_ri",
+  "nameVi": "Ngò rí",
+  "nameEn": "cilantro",
+  "synonyms": [
+   "rau mùi",
+   "mùi ta",
+   "ngò",
+   "rau ngò",
+   "rau mùi ta"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 40.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ngo_gai",
+  "nameVi": "Ngò gai",
+  "nameEn": "sawtooth coriander",
+  "synonyms": [
+   "mùi tàu",
+   "ngò tàu"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 40.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_rau_om",
+  "nameVi": "Rau om",
+  "nameEn": "rice paddy herb",
+  "synonyms": [
+   "ngổ",
+   "rau ngổ",
+   "ngò om",
+   "ngổ om"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 40.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_rau_ram",
+  "nameVi": "Rau răm",
+  "nameEn": "vietnamese coriander",
+  "synonyms": [
+   "răm"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 50.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hung_que",
+  "nameVi": "Húng quế",
+  "nameEn": "thai basil",
+  "synonyms": [
+   "rau quế",
+   "húng chó",
+   "quế lá",
+   "rau húng quế"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 50.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hung_lui",
+  "nameVi": "Húng lủi",
+  "nameEn": "mint",
+  "synonyms": [
+   "bạc hà lá",
+   "rau húng",
+   "húng láng",
+   "rau bạc hà"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 50.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tia_to",
+  "nameVi": "Tía tô",
+  "nameEn": "perilla",
+  "synonyms": [
+   "lá tía tô",
+   "rau tía tô"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 50.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thi_la",
+  "nameVi": "Thì là",
+  "nameEn": "dill",
+  "synonyms": [
+   "thìa là",
+   "rau thì là"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 50.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_la_lot",
+  "nameVi": "Lá lốt",
+  "nameEn": "wild betel leaf",
+  "synonyms": [
+   "lá lốp",
+   "rau lá lốt"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 50.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_la_chanh",
+  "nameVi": "Lá chanh",
+  "nameEn": "lime leaves",
+  "synonyms": [
+   "lá chanh thái",
+   "lá chanh tươi"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_la_dua",
+  "nameVi": "Lá dứa",
+  "nameEn": "pandan leaves",
+  "synonyms": [
+   "lá nếp",
+   "lá dứa thơm"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ngo_tay",
+  "nameVi": "Ngò tây",
+  "nameEn": "parsley",
+  "synonyms": [
+   "mùi tây",
+   "rau mùi tây",
+   "parsley"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 6,
+  "shelfLifeDays": {
+   "FRIDGE": 6,
+   "FREEZER": null,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "bó",
+    "toUnit": "g",
+    "factor": 40.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tieu_xanh",
+  "nameVi": "Tiêu xanh",
+  "nameEn": "green peppercorn",
+  "synonyms": [
+   "hạt tiêu xanh",
+   "tiêu tươi"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_la_chuoi",
+  "nameVi": "Lá chuối",
+  "nameEn": "banana leaf",
+  "synonyms": [
+   "lá chuối tươi"
+  ],
+  "category": "Rau thơm, củ gia vị",
+  "isBasicPantry": false,
+  "defaultUnit": "lá",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_chanh",
+  "nameVi": "Chanh",
+  "nameEn": "lime",
+  "synonyms": [
+   "chanh tươi",
+   "chanh không hạt",
+   "chanh ta",
+   "chanh vàng",
+   "quả chanh"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 21,
+  "shelfLifeDays": {
+   "FRIDGE": 21,
+   "FREEZER": null,
+   "PANTRY": 7
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 80.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tac",
+  "nameVi": "Tắc",
+  "nameEn": "calamansi",
+  "synonyms": [
+   "quất",
+   "trái tắc",
+   "quả quất",
+   "trái quất"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 15.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_thom",
+  "nameVi": "Thơm",
+  "nameEn": "pineapple",
+  "synonyms": [
+   "dứa",
+   "trái thơm",
+   "khóm",
+   "quả dứa"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 1000.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_khe",
+  "nameVi": "Khế",
+  "nameEn": "star fruit",
+  "synonyms": [
+   "khế chua",
+   "khế ngọt"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 100.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_me_chua",
+  "nameVi": "Me",
+  "nameEn": "tamarind",
+  "synonyms": [
+   "me vắt",
+   "me chín",
+   "trái me"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 120,
+  "shelfLifeDays": {
+   "FRIDGE": 180,
+   "FREEZER": null,
+   "PANTRY": 120
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_chuoi",
+  "nameVi": "Chuối",
+  "nameEn": "banana",
+  "synonyms": [
+   "chuối già",
+   "chuối tiêu",
+   "chuối cau",
+   "chuối sứ",
+   "chuối tây"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 110.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tao",
+  "nameVi": "Táo",
+  "nameEn": "apple",
+  "synonyms": [
+   "táo đỏ",
+   "táo xanh",
+   "bom",
+   "trái bom",
+   "táo fuji"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": 7
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 180.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_cam",
+  "nameVi": "Cam",
+  "nameEn": "orange",
+  "synonyms": [
+   "cam sành",
+   "cam vàng",
+   "quả cam",
+   "cam xoàn"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 21,
+  "shelfLifeDays": {
+   "FRIDGE": 21,
+   "FREEZER": null,
+   "PANTRY": 7
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 180.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_xoai",
+  "nameVi": "Xoài",
+  "nameEn": "mango",
+  "synonyms": [
+   "xoài chín",
+   "xoài cát"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 6,
+  "shelfLifeDays": {
+   "FRIDGE": 6,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 350.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_xoai_xanh",
+  "nameVi": "Xoài xanh",
+  "nameEn": "green mango",
+  "synonyms": [
+   "xoài sống",
+   "xoài keo"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 12,
+  "shelfLifeDays": {
+   "FRIDGE": 12,
+   "FREEZER": null,
+   "PANTRY": 6
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 300.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_tay",
+  "nameVi": "Dâu tây",
+  "nameEn": "strawberry",
+  "synonyms": [
+   "dâu",
+   "dâu tây đà lạt"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": 180,
+   "PANTRY": 1
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 18.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_du_du",
+  "nameVi": "Đu đủ",
+  "nameEn": "papaya",
+  "synonyms": [
+   "đu đủ chín",
+   "đu đủ xanh"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 6,
+  "shelfLifeDays": {
+   "FRIDGE": 6,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 900.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dua_hau",
+  "nameVi": "Dưa hấu",
+  "nameEn": "watermelon",
+  "synonyms": [
+   "dưa đỏ",
+   "dưa hấu không hạt"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 7,
+  "shelfLifeDays": {
+   "FRIDGE": 7,
+   "FREEZER": null,
+   "PANTRY": 10
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 3000.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nho",
+  "nameVi": "Nho",
+  "nameEn": "grapes",
+  "synonyms": [
+   "nho đỏ",
+   "nho xanh",
+   "nho đen"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "chùm",
+    "toUnit": "g",
+    "factor": 500.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_trai_bo",
+  "nameVi": "Trái bơ",
+  "nameEn": "avocado",
+  "synonyms": [
+   "quả bơ",
+   "bơ trái",
+   "bơ sáp",
+   "bơ 034"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 4
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 250.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_dua_tuoi",
+  "nameVi": "Nước dừa tươi",
+  "nameEn": "coconut water",
+  "synonyms": [
+   "nước dừa",
+   "nước dừa xiêm"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_chanh_day",
+  "nameVi": "Chanh dây",
+  "nameEn": "passion fruit",
+  "synonyms": [
+   "chanh leo",
+   "chanh dây tím"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": null,
+   "PANTRY": 6
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 60.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_kiwi",
+  "nameVi": "Kiwi",
+  "nameEn": "kiwi",
+  "synonyms": [
+   "trái kiwi",
+   "kiwi vàng",
+   "kiwi xanh"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 21,
+  "shelfLifeDays": {
+   "FRIDGE": 21,
+   "FREEZER": null,
+   "PANTRY": 5
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 90.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_sau_rieng",
+  "nameVi": "Sầu riêng",
+  "nameEn": "durian",
+  "synonyms": [
+   "cơm sầu riêng",
+   "múi sầu riêng"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": 120,
+   "PANTRY": 2
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 2500.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dua_tuoi",
+  "nameVi": "Dừa tươi",
+  "nameEn": "coconut",
+  "synonyms": [
+   "trái dừa",
+   "cùi dừa",
+   "cơm dừa",
+   "dừa"
+  ],
+  "category": "Trái cây",
+  "isBasicPantry": false,
+  "defaultUnit": "quả",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 7
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "quả",
+    "toUnit": "g",
+    "factor": 1500.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_hu",
+  "nameVi": "Đậu hũ",
+  "nameEn": "tofu",
+  "synonyms": [
+   "đậu phụ",
+   "tàu hũ",
+   "đậu khuôn",
+   "đậu hủ"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 4,
+  "shelfLifeDays": {
+   "FRIDGE": 4,
+   "FREEZER": null,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 150.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_hu_non",
+  "nameVi": "Đậu hũ non",
+  "nameEn": "soft tofu",
+  "synonyms": [
+   "đậu phụ non",
+   "tàu hũ non",
+   "đậu hủ non"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 10,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "hộp",
+    "toUnit": "g",
+    "factor": 280.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_hu_chien",
+  "nameVi": "Đậu hũ chiên",
+  "nameEn": "fried tofu",
+  "synonyms": [
+   "đậu phụ rán",
+   "đậu rán",
+   "tàu hũ chiên",
+   "đậu hủ chiên"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "miếng",
+    "toUnit": "g",
+    "factor": 40.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tau_hu_ky",
+  "nameVi": "Tàu hũ ky",
+  "nameEn": "tofu skin",
+  "synonyms": [
+   "váng đậu",
+   "phù trúc",
+   "phù chúc",
+   "tàu hủ ky"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 10,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_phong",
+  "nameVi": "Đậu phộng",
+  "nameEn": "peanuts",
+  "synonyms": [
+   "lạc",
+   "đậu phộng rang",
+   "lạc rang",
+   "đậu phụng"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "hạt",
+    "toUnit": "g",
+    "factor": 0.6
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_xanh",
+  "nameVi": "Đậu xanh",
+  "nameEn": "mung beans",
+  "synonyms": [
+   "đỗ xanh",
+   "đậu xanh cà vỏ",
+   "đậu xanh không vỏ"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_do",
+  "nameVi": "Đậu đỏ",
+  "nameEn": "red beans",
+  "synonyms": [
+   "đỗ đỏ",
+   "đậu đỏ hạt"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_den",
+  "nameVi": "Đậu đen",
+  "nameEn": "black beans",
+  "synonyms": [
+   "đỗ đen",
+   "đậu đen xanh lòng"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hat_me",
+  "nameVi": "Mè",
+  "nameEn": "sesame seeds",
+  "synonyms": [
+   "vừng",
+   "mè trắng",
+   "mè đen",
+   "vừng rang",
+   "mè rang"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hat_sen",
+  "nameVi": "Hạt sen",
+  "nameEn": "lotus seeds",
+  "synonyms": [
+   "sen hạt",
+   "hột sen",
+   "hạt sen tươi"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": 120,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hat_dieu",
+  "nameVi": "Hạt điều",
+  "nameEn": "cashews",
+  "synonyms": [
+   "điều",
+   "nhân điều",
+   "đào lộn hột"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "hạt",
+    "toUnit": "g",
+    "factor": 1.5
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hanh_nhan",
+  "nameVi": "Hạnh nhân",
+  "nameEn": "almonds",
+  "synonyms": [
+   "hạt hạnh nhân",
+   "hạnh nhân lát"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "hạt",
+    "toUnit": "g",
+    "factor": 1.2
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bo_dau_phong",
+  "nameVi": "Bơ đậu phộng",
+  "nameEn": "peanut butter",
+  "synonyms": [
+   "bơ lạc",
+   "bơ đậu phụng"
+  ],
+  "category": "Đậu, hạt",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_gao",
+  "nameVi": "Gạo",
+  "nameEn": "rice",
+  "synonyms": [
+   "gạo tẻ",
+   "gạo st25",
+   "gạo thơm",
+   "gạo lứt",
+   "gạo tám"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_gao_nep",
+  "nameVi": "Gạo nếp",
+  "nameEn": "sticky rice",
+  "synonyms": [
+   "nếp",
+   "gạo nếp cái hoa vàng",
+   "nếp than"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_com",
+  "nameVi": "Cơm",
+  "nameEn": "cooked rice",
+  "synonyms": [
+   "cơm nguội",
+   "cơm trắng"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "chén",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": 30,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "chén",
+    "toUnit": "g",
+    "factor": 150.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_gao",
+  "nameVi": "Bột gạo",
+  "nameEn": "rice flour",
+  "synonyms": [
+   "bột gạo tẻ"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_nep",
+  "nameVi": "Bột nếp",
+  "nameEn": "glutinous rice flour",
+  "synonyms": [
+   "bột gạo nếp"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_mi",
+  "nameVi": "Bột mì",
+  "nameEn": "wheat flour",
+  "synonyms": [
+   "bột mì đa dụng",
+   "bột mì số 13",
+   "bột mì số 8",
+   "bột mỳ"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_nang",
+  "nameVi": "Bột năng",
+  "nameEn": "tapioca starch",
+  "synonyms": [
+   "bột sắn",
+   "bột lọc",
+   "bột đao",
+   "tinh bột khoai mì"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_bap",
+  "nameVi": "Bột bắp",
+  "nameEn": "cornstarch",
+  "synonyms": [
+   "bột ngô",
+   "tinh bột bắp",
+   "tinh bột ngô"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_chien_gion",
+  "nameVi": "Bột chiên giòn",
+  "nameEn": "crispy frying flour",
+  "synonyms": [
+   "bột tẩm khô chiên giòn",
+   "bột chiên tempura",
+   "bột tempura"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_chien_xu",
+  "nameVi": "Bột chiên xù",
+  "nameEn": "breadcrumbs",
+  "synonyms": [
+   "bột xù",
+   "vụn bánh mì"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bun",
+  "nameVi": "Bún",
+  "nameEn": "rice vermicelli",
+  "synonyms": [
+   "bún tươi",
+   "bún khô",
+   "bún gạo"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mien",
+  "nameVi": "Miến",
+  "nameEn": "glass noodles",
+  "synonyms": [
+   "miến dong",
+   "bún tàu",
+   "miến khô"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_banh_pho",
+  "nameVi": "Bánh phở",
+  "nameEn": "pho noodles",
+  "synonyms": [
+   "phở",
+   "phở tươi",
+   "phở khô"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 2,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_banh_trang",
+  "nameVi": "Bánh tráng",
+  "nameEn": "rice paper",
+  "synonyms": [
+   "bánh đa nem",
+   "bánh đa",
+   "bánh tráng cuốn"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_banh_mi",
+  "nameVi": "Bánh mì",
+  "nameEn": "bread",
+  "synonyms": [
+   "bánh mì sandwich",
+   "bánh mỳ",
+   "ổ bánh mì",
+   "bánh mì lát"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "ổ",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": 30,
+   "PANTRY": 3
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "ổ",
+    "toUnit": "g",
+    "factor": 90.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mi_trung",
+  "nameVi": "Mì trứng",
+  "nameEn": "egg noodles",
+  "synonyms": [
+   "mì trứng tươi",
+   "mì vắt",
+   "mì tươi"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mi_goi",
+  "nameVi": "Mì gói",
+  "nameEn": "instant noodles",
+  "synonyms": [
+   "mì tôm",
+   "mì ăn liền",
+   "mì hảo hảo",
+   "mì cốc",
+   "mì ly"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "gói",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 150,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 150
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "gói",
+    "toUnit": "g",
+    "factor": 75.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mi_y",
+  "nameVi": "Mì ý",
+  "nameEn": "spaghetti",
+  "synonyms": [
+   "mỳ ý",
+   "spaghetti",
+   "mì ống"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nui",
+  "nameVi": "Nui",
+  "nameEn": "macaroni",
+  "synonyms": [
+   "nui ống",
+   "nui xoắn",
+   "macaroni"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hu_tieu",
+  "nameVi": "Hủ tiếu",
+  "nameEn": "kuy teav noodles",
+  "synonyms": [
+   "hủ tíu",
+   "hủ tiếu khô",
+   "hủ tiếu dai"
+  ],
+  "category": "Gạo, bột, bún mì",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_duong",
+  "nameVi": "Đường",
+  "nameEn": "sugar",
+  "synonyms": [
+   "đường trắng",
+   "đường cát",
+   "đường kính",
+   "đường tinh luyện",
+   "đường mía"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_duong_phen",
+  "nameVi": "Đường phèn",
+  "nameEn": "rock sugar",
+  "synonyms": [
+   "đường phèn viên"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_muoi",
+  "nameVi": "Muối",
+  "nameEn": "salt",
+  "synonyms": [
+   "muối ăn",
+   "muối hạt",
+   "muối biển",
+   "muối tinh",
+   "muối i-ốt"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tieu",
+  "nameVi": "Tiêu",
+  "nameEn": "black pepper",
+  "synonyms": [
+   "hạt tiêu",
+   "tiêu đen",
+   "tiêu xay",
+   "hồ tiêu",
+   "tiêu sọ"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hat_nem",
+  "nameVi": "Hạt nêm",
+  "nameEn": "seasoning powder",
+  "synonyms": [
+   "bột nêm",
+   "hạt nêm knorr",
+   "hạt nêm thịt thăn",
+   "knorr"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hat_nem_chay",
+  "nameVi": "Hạt nêm chay",
+  "nameEn": "vegetarian seasoning powder",
+  "synonyms": [
+   "bột nêm chay",
+   "hạt nêm nấm hương"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_ngot",
+  "nameVi": "Bột ngọt",
+  "nameEn": "msg",
+  "synonyms": [
+   "mì chính",
+   "ajinomoto",
+   "bột ngọt ajinomoto"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_canh",
+  "nameVi": "Bột canh",
+  "nameEn": "soup seasoning salt",
+  "synonyms": [
+   "bột canh i-ốt",
+   "bột canh hải châu"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_mam",
+  "nameVi": "Nước mắm",
+  "nameEn": "fish sauce",
+  "synonyms": [
+   "mắm",
+   "nước mắm nam ngư",
+   "nước chấm nam ngư",
+   "nước mắm cốt"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_tuong",
+  "nameVi": "Nước tương",
+  "nameEn": "soy sauce",
+  "synonyms": [
+   "xì dầu",
+   "nước tương maggi",
+   "xì dầu maggi",
+   "tàu vị yểu"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_hao",
+  "nameVi": "Dầu hào",
+  "nameEn": "oyster sauce",
+  "synonyms": [
+   "sốt hàu",
+   "dầu hàu"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 180,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_an",
+  "nameVi": "Dầu ăn",
+  "nameEn": "cooking oil",
+  "synonyms": [
+   "dầu ăn thực vật",
+   "dầu thực vật",
+   "dầu đậu nành",
+   "dầu hướng dương",
+   "dầu rán",
+   "dầu gạo",
+   "dầu simply"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 300,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 300
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_me",
+  "nameVi": "Dầu mè",
+  "nameEn": "sesame oil",
+  "synonyms": [
+   "dầu vừng",
+   "dầu mè đen"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 300,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 300
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_dieu",
+  "nameVi": "Dầu điều",
+  "nameEn": "annatto oil",
+  "synonyms": [
+   "dầu màu điều",
+   "dầu hạt điều màu"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dau_olive",
+  "nameVi": "Dầu olive",
+  "nameEn": "olive oil",
+  "synonyms": [
+   "dầu ô liu",
+   "dầu oliu",
+   "olive oil"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_giam",
+  "nameVi": "Giấm",
+  "nameEn": "vinegar",
+  "synonyms": [
+   "dấm",
+   "dấm gạo",
+   "giấm gạo",
+   "giấm ăn",
+   "giấm táo"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tuong_ot",
+  "nameVi": "Tương ớt",
+  "nameEn": "chili sauce",
+  "synonyms": [
+   "tương ớt chinsu",
+   "sốt ớt"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": true,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 180,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_tuong_ca",
+  "nameVi": "Tương cà",
+  "nameEn": "ketchup",
+  "synonyms": [
+   "sốt cà chua",
+   "ketchup",
+   "tương cà chua"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 180,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_sot_mayonnaise",
+  "nameVi": "Sốt mayonnaise",
+  "nameEn": "mayonnaise",
+  "synonyms": [
+   "mayonnaise",
+   "xốt mayonnaise",
+   "sốt mayo",
+   "mayonaise"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 90,
+  "shelfLifeDays": {
+   "FRIDGE": 90,
+   "FREEZER": null,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_sa_te",
+  "nameVi": "Sa tế",
+  "nameEn": "chili satay sauce",
+  "synonyms": [
+   "ớt sa tế",
+   "sa tế tôm",
+   "sate"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 180,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ot_bot",
+  "nameVi": "Ớt bột",
+  "nameEn": "chili powder",
+  "synonyms": [
+   "bột ớt",
+   "ớt khô xay",
+   "bột ớt hàn quốc"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_nghe",
+  "nameVi": "Bột nghệ",
+  "nameEn": "turmeric powder",
+  "synonyms": [
+   "nghệ bột",
+   "tinh bột nghệ"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_ca_ri",
+  "nameVi": "Bột cà ri",
+  "nameEn": "curry powder",
+  "synonyms": [
+   "cà ri",
+   "bột cari",
+   "cari"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ngu_vi_huong",
+  "nameVi": "Ngũ vị hương",
+  "nameEn": "five-spice powder",
+  "synonyms": [
+   "bột ngũ vị hương",
+   "húng lìu"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hoa_hoi",
+  "nameVi": "Hoa hồi",
+  "nameEn": "star anise",
+  "synonyms": [
+   "hồi",
+   "đại hồi",
+   "tai vị"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_que",
+  "nameVi": "Quế",
+  "nameEn": "cinnamon",
+  "synonyms": [
+   "quế thanh",
+   "quế cây",
+   "bột quế"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_cot_chanh",
+  "nameVi": "Nước cốt chanh",
+  "nameEn": "lime juice",
+  "synonyms": [
+   "nước chanh",
+   "nước cốt chanh tươi"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 5,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_cot_dua",
+  "nameVi": "Nước cốt dừa",
+  "nameEn": "coconut milk",
+  "synonyms": [
+   "cốt dừa",
+   "nước cốt dừa lon",
+   "sữa dừa"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 240,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": 60,
+   "PANTRY": 240
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_cot_me",
+  "nameVi": "Nước cốt me",
+  "nameEn": "tamarind paste",
+  "synonyms": [
+   "nước me",
+   "cốt me",
+   "nước cốt me chua"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 14,
+  "shelfLifeDays": {
+   "FRIDGE": 14,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_mau",
+  "nameVi": "Nước màu",
+  "nameEn": "caramel sauce",
+  "synonyms": [
+   "nước hàng",
+   "nước màu dừa",
+   "kẹo đắng"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mam_tom",
+  "nameVi": "Mắm tôm",
+  "nameEn": "fermented shrimp paste",
+  "synonyms": [
+   "mắm tôm bắc"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 180,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mam_nem",
+  "nameVi": "Mắm nêm",
+  "nameEn": "fermented anchovy sauce",
+  "synonyms": [
+   "mắm cái",
+   "mắm nêm pha sẵn"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 180,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mam_ruoc",
+  "nameVi": "Mắm ruốc",
+  "nameEn": "shrimp paste",
+  "synonyms": [
+   "ruốc huế",
+   "mắm ruốc huế"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 180,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_chao",
+  "nameVi": "Chao",
+  "nameEn": "fermented tofu",
+  "synonyms": [
+   "chao trắng",
+   "chao đỏ",
+   "đậu phụ nhự"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 180,
+  "shelfLifeDays": {
+   "FRIDGE": 180,
+   "FREEZER": null,
+   "PANTRY": 180
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_mat_ong",
+  "nameVi": "Mật ong",
+  "nameEn": "honey",
+  "synonyms": [
+   "mật ong rừng"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 720,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 720
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ruou_trang",
+  "nameVi": "Rượu trắng",
+  "nameEn": "rice wine",
+  "synonyms": [
+   "rượu nếp",
+   "rượu gạo",
+   "rượu nấu ăn",
+   "rượu đế"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 720,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 720
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_hanh_phi",
+  "nameVi": "Hành phi",
+  "nameEn": "fried shallots",
+  "synonyms": [
+   "hành khô phi",
+   "hành tím phi"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 60,
+  "shelfLifeDays": {
+   "FRIDGE": 60,
+   "FREEZER": null,
+   "PANTRY": 60
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_no",
+  "nameVi": "Bột nở",
+  "nameEn": "baking powder",
+  "synonyms": [
+   "bột nổi",
+   "baking powder"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_men_no",
+  "nameVi": "Men nở",
+  "nameEn": "yeast",
+  "synonyms": [
+   "men bánh mì",
+   "men instant",
+   "men khô"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_mam_chay",
+  "nameVi": "Nước mắm chay",
+  "nameEn": "vegan fish sauce",
+  "synonyms": [
+   "mắm chay"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 300,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 300
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_duong_thot_not",
+  "nameVi": "Đường thốt nốt",
+  "nameEn": "palm sugar",
+  "synonyms": [
+   "đường thốt lốt",
+   "thốt nốt"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_ruou_vang",
+  "nameVi": "Rượu vang",
+  "nameEn": "wine",
+  "synonyms": [
+   "vang đỏ",
+   "vang trắng",
+   "rượu vang đỏ"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 720,
+  "shelfLifeDays": {
+   "FRIDGE": 5,
+   "FREEZER": null,
+   "PANTRY": 720
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_dung",
+  "nameVi": "Nước dùng",
+  "nameEn": "broth",
+  "synonyms": [
+   "nước lèo",
+   "nước hầm xương",
+   "nước xương"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_dung_ga",
+  "nameVi": "Nước dùng gà",
+  "nameEn": "chicken broth",
+  "synonyms": [
+   "nước luộc gà",
+   "nước hầm gà",
+   "nước súp gà"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": 90,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_duong",
+  "nameVi": "Nước đường",
+  "nameEn": "sugar syrup",
+  "synonyms": [
+   "siro đường",
+   "sirup đường",
+   "đường nước"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": 14
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_nuoc_la_dua",
+  "nameVi": "Nước lá dứa",
+  "nameEn": "pandan juice",
+  "synonyms": [
+   "nước cốt lá dứa"
+  ],
+  "category": "Gia vị, nước chấm",
+  "isBasicPantry": false,
+  "defaultUnit": "ml",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": 60,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "lít",
+    "toUnit": "ml",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_vani",
+  "nameVi": "Vani",
+  "nameEn": "vanilla",
+  "synonyms": [
+   "vanilla",
+   "tinh chất vani",
+   "bột vani"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_duong_bot",
+  "nameVi": "Đường bột",
+  "nameEn": "powdered sugar",
+  "synonyms": [
+   "đường xay",
+   "đường icing"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_duong_nau",
+  "nameVi": "Đường nâu",
+  "nameEn": "brown sugar",
+  "synonyms": [
+   "đường đen",
+   "đường vàng nâu",
+   "đường nâu đen"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_dua_nao",
+  "nameVi": "Dừa nạo",
+  "nameEn": "shredded coconut",
+  "synonyms": [
+   "dừa bào sợi",
+   "dừa sợi",
+   "dừa nạo sấy"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 3,
+  "shelfLifeDays": {
+   "FRIDGE": 3,
+   "FREEZER": 90,
+   "PANTRY": 120
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_cacao",
+  "nameVi": "Bột cacao",
+  "nameEn": "cocoa powder",
+  "synonyms": [
+   "ca cao",
+   "bột ca cao",
+   "cacao"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_chocolate_den",
+  "nameVi": "Chocolate đen",
+  "nameEn": "dark chocolate",
+  "synonyms": [
+   "socola đen",
+   "sô cô la đen",
+   "chocolate",
+   "socola"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "thanh",
+    "toUnit": "g",
+    "factor": 100.0
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_muoi_no",
+  "nameVi": "Muối nở",
+  "nameEn": "baking soda",
+  "synonyms": [
+   "thuốc muối",
+   "baking soda"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_kem_pho_mai",
+  "nameVi": "Kem phô mai",
+  "nameEn": "cream cheese",
+  "synonyms": [
+   "cream cheese",
+   "phô mai kem"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "FRIDGE",
+  "defaultShelfLifeDays": 30,
+  "shelfLifeDays": {
+   "FRIDGE": 30,
+   "FREEZER": null,
+   "PANTRY": null
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_rau_cau",
+  "nameVi": "Bột rau câu",
+  "nameEn": "agar powder",
+  "synonyms": [
+   "bột thạch",
+   "rau câu",
+   "bột agar",
+   "thạch rau câu bột"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_gelatine",
+  "nameVi": "Gelatine",
+  "nameEn": "gelatin",
+  "synonyms": [
+   "gelatin",
+   "lá gelatine",
+   "bột gelatine"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_tra_xanh",
+  "nameVi": "Bột trà xanh",
+  "nameEn": "matcha powder",
+  "synonyms": [
+   "matcha",
+   "bột matcha"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_bot_bang",
+  "nameVi": "Bột báng",
+  "nameEn": "sago pearls",
+  "synonyms": [
+   "trân châu bột báng",
+   "hạt báng"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   }
+  ]
+ },
+ {
+  "canonicalKey": "ing_banh_quy",
+  "nameVi": "Bánh quy",
+  "nameEn": "biscuits",
+  "synonyms": [
+   "bánh qui",
+   "cookies",
+   "bánh quy bơ",
+   "oreo"
+  ],
+  "category": "Làm bánh",
+  "isBasicPantry": false,
+  "defaultUnit": "g",
+  "defaultLocation": "PANTRY",
+  "defaultShelfLifeDays": 365,
+  "shelfLifeDays": {
+   "FRIDGE": null,
+   "FREEZER": null,
+   "PANTRY": 365
+  },
+  "unitConversions": [
+   {
+    "fromUnit": "kg",
+    "toUnit": "g",
+    "factor": 1000
+   },
+   {
+    "fromUnit": "cái",
+    "toUnit": "g",
+    "factor": 12.0
+   }
+  ]
+ }
+]

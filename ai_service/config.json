@@ -1,0 +1,11 @@
+{
+  "receipt": ["trained", "gemini", "base"],
+  "photo": ["trained", "gemini", "base"],
+  "name": ["trained", "rapidfuzz"],
+  "substitution": ["trained", "gemini", "table"],
+  "models_dir": "models",
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_timeout_seconds": 20,
+  "review_below": 0.75,
+  "drop_below": {"receipt": 0.0, "photo": 0.0}
+}

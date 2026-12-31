@@ -1,0 +1,15 @@
+# Đã chạy với torch 2.11 + CUDA 12.8, Python 3.11 (cài torch riêng theo card của máy)
+transformers>=5.27
+peft>=0.22
+accelerate>=1.16
+sentence-transformers>=6.3
+gensim>=4.4
+rapidfuzz>=4.0
+scikit-learn
+pillow
+numpy
+fastapi
+uvicorn
+python-multipart
+pytest
+httpx

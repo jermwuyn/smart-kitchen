@@ -1,0 +1,518 @@
+﻿missing_id,substitute_id,ratio_note,flavor_note
+ing_nuoc_mam,ing_nuoc_tuong,"Dùng lượng bằng nhau, thêm 1 nhúm muối.","Mất mùi cá, vị đậu nành dịu hơn, màu món sẫm hơn một chút."
+ing_nuoc_mam,ing_muoi,1 thìa canh nước mắm thay bằng 1/2 thìa cà phê muối.,Đủ mặn nhưng thiếu mùi thơm và vị ngọt hậu của nước mắm.
+ing_nuoc_mam,ing_bot_canh,1 thìa canh nước mắm thay bằng 1/2 thìa cà phê bột canh.,"Mặn ngọt vừa phải, không có mùi cá."
+ing_nuoc_mam,ing_nuoc_mam_chay,Dùng lượng bằng nhau.,"Vị nhẹ hơn, hợp món chay."
+ing_nuoc_mam_chay,ing_nuoc_tuong,"Dùng lượng bằng nhau, nếm lại vì nước tương mặn hơn.","Màu sẫm hơn, thơm mùi đậu nành."
+ing_nuoc_tuong,ing_nuoc_mam,"Dùng khoảng 2/3 lượng, thêm chút đường.","Mùi đậm hơn, màu món nhạt hơn."
+ing_nuoc_tuong,ing_dau_hao,"Dùng khoảng 2/3 lượng, pha loãng với nước.","Sánh và ngọt hơn, hợp món xào."
+ing_nuoc_tuong,ing_muoi,1 thìa canh nước tương thay bằng 1/2 thìa cà phê muối và chút đường.,Đủ mặn nhưng mất màu nâu và mùi đậu nành.
+ing_dau_hao,ing_nuoc_tuong,"Dùng lượng bằng nhau, thêm 1/2 phần đường.",Bớt sánh và bớt vị ngọt của hàu.
+ing_dau_hao,ing_hat_nem,1 thìa canh dầu hào thay bằng 1 thìa cà phê hạt nêm và chút đường.,Vẫn đậm vị nhưng món không bóng và sánh.
+ing_hat_nem,ing_bot_canh,Dùng khoảng 2/3 lượng vì bột canh mặn hơn.,"Vị mặn rõ hơn, bớt ngọt thịt."
+ing_hat_nem,ing_bot_ngot,1 thìa hạt nêm thay bằng 1/3 thìa bột ngọt và 1/3 thìa muối.,"Vị ngọt gần tương đương, thiếu mùi thịt."
+ing_hat_nem,ing_muoi,"Dùng 1/2 lượng, thêm chút đường.","Đủ mặn, kém ngọt hậu."
+ing_hat_nem,ing_hat_nem_chay,Dùng lượng bằng nhau.,Ngọt vị nấm thay cho vị thịt.
+ing_hat_nem_chay,ing_bot_ngot,1 thìa hạt nêm thay bằng 1/3 thìa bột ngọt và 1/3 thìa muối.,"Vị ngọt gần tương đương, thiếu mùi nấm."
+ing_hat_nem_chay,ing_nam_huong,Thêm 3-4 tai nấm hương và chút muối.,Ngọt tự nhiên và thơm mùi nấm.
+ing_bot_ngot,ing_hat_nem,Dùng gấp 2 lượng và giảm muối trong món.,"Vị ngọt thịt, mặn hơn."
+ing_bot_ngot,ing_duong,Dùng 1/2 lượng.,"Chỉ thêm vị ngọt, không có vị umami."
+ing_bot_canh,ing_muoi,"Dùng 2/3 lượng, thêm chút đường và tiêu.","Đủ mặn, đơn giản hơn."
+ing_bot_canh,ing_hat_nem,Dùng gấp rưỡi lượng.,"Ngọt hơn, bớt mặn."
+ing_muoi,ing_nuoc_mam,1/2 thìa cà phê muối thay bằng 1 thìa canh nước mắm.,Thêm mùi cá và vị ngọt hậu.
+ing_muoi,ing_bot_canh,Dùng gấp rưỡi lượng.,Có thêm vị ngọt nhẹ.
+ing_duong,ing_duong_phen,"Dùng lượng bằng nhau, đập nhỏ cho dễ tan.",Vị ngọt thanh hơn.
+ing_duong,ing_mat_ong,"Dùng 3/4 lượng, giảm bớt nước trong món.","Thơm mùi mật ong, món dễ lên màu."
+ing_duong,ing_duong_nau,Dùng lượng bằng nhau.,"Thơm mùi mật mía, màu sẫm hơn."
+ing_duong,ing_duong_thot_not,Dùng lượng bằng nhau.,"Ngọt dịu, thơm mùi thốt nốt."
+ing_duong,ing_sua_dac,"1 thìa đường thay bằng 1,5 thìa sữa đặc.","Béo và đục hơn, hợp đồ uống và món ngọt."
+ing_duong_phen,ing_duong,Dùng 4/5 lượng.,Ngọt gắt hơn một chút.
+ing_duong_phen,ing_duong_thot_not,Dùng lượng bằng nhau.,"Thơm mùi thốt nốt, nước vàng hơn."
+ing_duong_nau,ing_duong,"Dùng lượng bằng nhau, thêm 1 thìa cà phê mật ong nếu có.","Ít mùi mật mía, màu nhạt hơn."
+ing_duong_nau,ing_duong_thot_not,Dùng lượng bằng nhau.,Màu và mùi thơm gần giống.
+ing_duong_thot_not,ing_duong_nau,Dùng lượng bằng nhau.,Mùi mật mía thay cho mùi thốt nốt.
+ing_duong_thot_not,ing_duong,Dùng 4/5 lượng.,"Ngọt gắt hơn, màu nhạt hơn."
+ing_mat_ong,ing_duong,1 thìa mật ong thay bằng 1 thìa đường và chút nước ấm.,Mất mùi hoa của mật ong.
+ing_mat_ong,ing_nuoc_duong,Dùng lượng bằng nhau.,"Độ sánh gần giống, kém thơm."
+ing_nuoc_duong,ing_mat_ong,Dùng 3/4 lượng.,"Thơm hơn, màu vàng hơn."
+ing_nuoc_duong,ing_duong,Nấu tan 2 phần đường với 1 phần nước.,Gần như không đổi.
+ing_giam,ing_nuoc_cot_chanh,Dùng lượng bằng nhau.,Chua tươi và thơm hơn.
+ing_giam,ing_chanh,1 thìa canh giấm thay bằng nước cốt 1/2 quả chanh.,Chua tươi và thơm hơn.
+ing_giam,ing_tac,1 thìa canh giấm thay bằng nước cốt 2 quả tắc.,"Chua dịu, thơm mùi tắc."
+ing_nuoc_cot_chanh,ing_chanh,"Vắt tươi, 1 quả được khoảng 2 thìa canh.",Không đổi.
+ing_nuoc_cot_chanh,ing_tac,Dùng lượng bằng nhau.,"Thơm mùi tắc, chua dịu hơn."
+ing_nuoc_cot_chanh,ing_giam,Dùng 2/3 lượng.,"Chua gắt hơn, thiếu mùi thơm."
+ing_chanh,ing_tac,1 quả chanh thay bằng 3-4 quả tắc.,"Chua dịu, thơm mùi tắc."
+ing_chanh,ing_giam,"1 quả chanh thay bằng 1,5 thìa canh giấm.","Chua gắt hơn, thiếu mùi vỏ chanh."
+ing_chanh,ing_nuoc_cot_chanh,1 quả chanh thay bằng 2 thìa canh.,"Không đổi, thiếu vỏ để trang trí."
+ing_tac,ing_chanh,3-4 quả tắc thay bằng 1 quả chanh.,Chua gắt hơn một chút.
+ing_me_chua,ing_nuoc_cot_me,Dùng lượng bằng nhau.,Không đổi.
+ing_me_chua,ing_chanh,"30 g me thay bằng nước cốt 1 quả chanh, cho vào cuối cùng.","Chua thanh, nước trong hơn, thiếu vị ngọt của me."
+ing_me_chua,ing_khe,Dùng 1-2 quả khế thái lát.,"Chua nhẹ, thơm mùi khế."
+ing_me_chua,ing_thom,Dùng 1/4 quả thơm và thêm chút chanh.,"Chua ngọt, thơm hơn."
+ing_nuoc_cot_me,ing_me_chua,Ngâm me trong nước ấm rồi lọc.,Không đổi.
+ing_nuoc_cot_me,ing_nuoc_cot_chanh,"Dùng 2/3 lượng, cho vào cuối.","Chua thanh, thiếu vị ngọt của me."
+ing_nuoc_mau,ing_duong,Thắng 2 thìa canh đường đến màu cánh gián rồi thêm nước.,Gần như không đổi.
+ing_nuoc_mau,ing_nuoc_tuong,Dùng 1 thìa canh.,"Có màu nâu nhưng mặn hơn, bớt muối trong món."
+ing_dau_an,ing_dau_olive,"Dùng lượng bằng nhau, không chiên lửa quá lớn.",Có mùi ô liu nhẹ.
+ing_dau_an,ing_mo_heo,Dùng lượng bằng nhau.,Béo và thơm hơn.
+ing_dau_an,ing_dau_me,Dùng 1/2 lượng vì mùi rất mạnh.,Thơm mùi mè rõ.
+ing_dau_an,ing_bo_lat,"Dùng lượng bằng nhau, để lửa vừa.","Thơm mùi bơ sữa, dễ cháy hơn."
+ing_dau_olive,ing_dau_an,Dùng lượng bằng nhau.,Mất mùi ô liu.
+ing_mo_heo,ing_dau_an,Dùng lượng bằng nhau.,"Nhẹ hơn, kém thơm."
+ing_dau_me,ing_hat_me,"Rang 1 thìa canh mè rồi giã, thêm chút dầu ăn.",Mùi thơm gần giống.
+ing_dau_me,ing_dau_an,Dùng lượng bằng nhau.,Mất mùi mè.
+ing_dau_dieu,ing_dau_an,"Dùng lượng bằng nhau, thêm chút bột nghệ hoặc tương cà để lên màu.","Vị không đổi, màu nhạt hơn."
+ing_bo_lat,ing_dau_an,Dùng 4/5 lượng.,"Mất mùi bơ, bánh kém xốp."
+ing_bo_lat,ing_dau_olive,Dùng 3/4 lượng.,"Có mùi ô liu, kém béo."
+ing_tuong_ot,ing_sa_te,Dùng 1/2 lượng.,"Cay hơn, thơm mùi sả ớt, có dầu."
+ing_tuong_ot,ing_ot,"Băm 1-2 quả ớt, thêm chút đường và giấm.","Cay tươi, không sánh."
+ing_tuong_ot,ing_ot_bot,"1 thìa tương ớt thay bằng 1/2 thìa ớt bột, thêm chút đường và giấm.","Cay khô, không sánh."
+ing_sa_te,ing_tuong_ot,"Dùng lượng bằng nhau, phi thêm sả tỏi nếu có.","Ngọt hơn, bớt thơm."
+ing_sa_te,ing_ot_bot,Phi 1 thìa ớt bột với dầu và tỏi.,Cay thơm gần giống.
+ing_sa_te,ing_ot,"Băm ớt phi với dầu, sả hoặc tỏi.","Cay tươi, thơm gần giống."
+ing_ot,ing_ot_bot,1 quả ớt thay bằng 1/2 thìa cà phê ớt bột.,"Cay khô, thiếu mùi ớt tươi."
+ing_ot,ing_tuong_ot,1 quả ớt thay bằng 1 thìa cà phê tương ớt.,"Cay nhẹ, có vị ngọt chua."
+ing_ot,ing_sa_te,1 quả ớt thay bằng 1 thìa cà phê sa tế.,"Cay thơm, có dầu."
+ing_ot,ing_ot_chuong,Dùng lượng bằng nhau.,Có màu và mùi ớt nhưng không cay.
+ing_ot_bot,ing_ot,1/2 thìa cà phê ớt bột thay bằng 1 quả ớt băm.,"Cay tươi, màu kém đỏ."
+ing_ot_bot,ing_sa_te,Dùng lượng bằng nhau.,"Cay thơm, có dầu."
+ing_ot_bot,ing_tuong_ot,Dùng gấp đôi lượng.,Ngọt và chua nhẹ.
+ing_tieu,ing_ot_bot,Dùng 1/3 lượng.,"Cay kiểu ớt, thiếu mùi tiêu."
+ing_tieu,ing_tieu_xanh,"Dùng gấp đôi lượng, đập dập.","Thơm nồng, cay dịu."
+ing_tieu_xanh,ing_tieu,Dùng 1/2 lượng.,"Cay khô, kém tươi."
+ing_tuong_ca,ing_ca_chua,"1 thìa tương cà thay bằng 1/2 quả cà chua xào nhuyễn, thêm đường.","Tươi hơn, bớt đậm."
+ing_ca_chua,ing_tuong_ca,"1 quả cà chua thay bằng 2 thìa canh tương cà, bớt đường.","Đậm và ngọt hơn, không có miếng cà chua."
+ing_ca_chua,ing_ot_chuong,Dùng lượng bằng nhau.,"Có màu đỏ và vị ngọt, thiếu vị chua."
+ing_hanh_tim,ing_hanh_tay,1 củ hành tím thay bằng 1/4 củ hành tây băm.,"Ngọt hơn, bớt nồng."
+ing_hanh_tim,ing_toi,Dùng 1/2 lượng.,Mùi tỏi rõ hơn.
+ing_hanh_tim,ing_hanh_la,"Dùng phần gốc trắng, lượng bằng nhau.",Nhẹ mùi hơn.
+ing_hanh_tim,ing_hanh_phi,"Dùng 1/2 lượng, cho vào cuối.",Giòn và thơm mùi phi.
+ing_hanh_tay,ing_hanh_tim,1 củ hành tây thay bằng 5-6 củ hành tím.,"Nồng hơn, bớt ngọt."
+ing_hanh_tay,ing_boa_ro,Dùng lượng bằng nhau.,"Ngọt dịu, thơm nhẹ."
+ing_hanh_la,ing_he,Dùng lượng bằng nhau.,Mùi hẹ nồng hơn.
+ing_hanh_la,ing_boa_ro,Dùng phần lá non thái mỏng.,Ngọt dịu hơn.
+ing_hanh_la,ing_ngo_ri,Dùng lượng bằng nhau.,Mùi ngò thay cho mùi hành.
+ing_hanh_la,ing_hanh_tay,"Thái mỏng, dùng 1/2 lượng.","Ngọt hơn, ít màu xanh."
+ing_he,ing_hanh_la,Dùng lượng bằng nhau.,Mùi nhẹ hơn.
+ing_boa_ro,ing_hanh_la,"Dùng phần gốc trắng, lượng bằng nhau.",Nồng hơn một chút.
+ing_boa_ro,ing_hanh_tay,Dùng 1/2 lượng.,Ngọt và nồng hơn.
+ing_toi,ing_hanh_tim,Dùng gấp đôi lượng.,"Dịu hơn, thiếu mùi tỏi."
+ing_toi,ing_boa_ro,"Dùng gấp đôi lượng, phi vàng.",Mùi nhẹ hơn.
+ing_hanh_phi,ing_hanh_tim,Thái mỏng rồi phi vàng.,"Không đổi, thơm hơn vì mới phi."
+ing_hanh_phi,ing_hanh_tay,Thái mỏng rồi phi vàng.,"Ngọt hơn, kém giòn."
+ing_gung,ing_rieng,Dùng lượng bằng nhau.,"Cay ấm nhưng mùi khác, hợp món kho."
+ing_gung,ing_sa,1 miếng gừng thay bằng 1 cây sả đập dập.,"Thơm mùi sả, khử tanh tốt, không cay ấm."
+ing_rieng,ing_gung,Dùng 2/3 lượng.,"Cay hơn, thiếu mùi riềng."
+ing_nghe,ing_bot_nghe,1 củ nhỏ thay bằng 1 thìa cà phê bột nghệ.,"Màu tương đương, kém tươi."
+ing_bot_nghe,ing_nghe,1 thìa cà phê thay bằng 1 củ nhỏ giã lấy nước.,Thơm hơn.
+ing_sa,ing_gung,1 cây sả thay bằng 1 miếng gừng nhỏ.,"Khử tanh tốt, mùi ấm hơn."
+ing_sa,ing_la_chanh,1 cây sả thay bằng 4-5 lá chanh.,Thơm mùi cam chanh gần giống.
+ing_la_chanh,ing_sa,4-5 lá thay bằng 1 cây sả.,Mùi thơm gần giống.
+ing_la_chanh,ing_chanh,Bào vỏ 1/2 quả chanh.,Thơm mùi vỏ chanh.
+ing_ngo_ri,ing_ngo_gai,Dùng 1/2 lượng vì mùi mạnh hơn.,"Mùi gần giống, nồng hơn."
+ing_ngo_ri,ing_hanh_la,Dùng lượng bằng nhau.,Mùi hành thay cho mùi ngò.
+ing_ngo_ri,ing_ngo_tay,Dùng lượng bằng nhau.,Nhẹ mùi hơn nhiều.
+ing_ngo_gai,ing_ngo_ri,Dùng gấp đôi lượng.,"Mùi gần giống, nhẹ hơn."
+ing_ngo_gai,ing_rau_om,Dùng lượng bằng nhau.,Thơm kiểu canh chua.
+ing_rau_om,ing_ngo_gai,Dùng lượng bằng nhau.,Mùi khác nhưng vẫn hợp canh chua.
+ing_rau_om,ing_ngo_ri,Dùng lượng bằng nhau.,Nhẹ mùi hơn.
+ing_rau_ram,ing_hung_lui,Dùng lượng bằng nhau.,"Mát hơn, bớt cay nồng."
+ing_rau_ram,ing_ngo_ri,Dùng lượng bằng nhau.,"Mùi khác, vẫn hợp gỏi."
+ing_hung_que,ing_hung_lui,Dùng lượng bằng nhau.,Mùi bạc hà thay cho mùi quế.
+ing_hung_que,ing_tia_to,Dùng lượng bằng nhau.,Mùi nồng ấm hơn.
+ing_hung_lui,ing_hung_que,Dùng lượng bằng nhau.,Mùi quế rõ hơn.
+ing_hung_lui,ing_tia_to,Dùng lượng bằng nhau.,Nồng hơn.
+ing_tia_to,ing_hung_que,Dùng lượng bằng nhau.,Thơm mùi quế.
+ing_la_lot,ing_tia_to,Dùng 2 lá chồng lên nhau để cuốn.,"Mùi khác, vẫn thơm khi nướng."
+ing_thi_la,ing_ngo_ri,Dùng lượng bằng nhau.,Bớt mùi đặc trưng của món cá.
+ing_thi_la,ing_hanh_la,Dùng lượng bằng nhau.,Thiếu mùi thì là.
+ing_ngo_tay,ing_ngo_ri,Dùng lượng bằng nhau.,Mùi mạnh hơn.
+ing_la_dua,ing_vani,3 lá thay bằng 1 ống vani.,"Mùi vani thay cho mùi lá dứa, không có màu xanh."
+ing_la_dua,ing_nuoc_la_dua,3 lá thay bằng 2 thìa canh nước lá dứa.,Không đổi.
+ing_nuoc_la_dua,ing_la_dua,Xay 5 lá với 100 ml nước rồi lọc.,Không đổi.
+ing_vani,ing_la_dua,1 ống vani thay bằng 3 lá dứa.,"Mùi lá dứa, hợp món Việt."
+ing_thit_heo,ing_thit_nac_dam,Dùng lượng bằng nhau.,Mềm và béo hơn.
+ing_thit_heo,ing_thit_ba_chi,"Dùng lượng bằng nhau, bớt dầu.",Béo hơn.
+ing_thit_heo,ing_thit_ga,"Dùng lượng bằng nhau, nấu nhanh hơn.","Nhẹ vị hơn, ít béo."
+ing_thit_heo,ing_thit_bo,"Dùng lượng bằng nhau, xào nhanh lửa lớn.",Đậm vị bò.
+ing_thit_heo,ing_dau_hu,"Dùng lượng bằng nhau, chiên sơ trước.","Món thành thanh nhẹ, thiếu vị thịt."
+ing_thit_ba_chi,ing_thit_nac_dam,"Dùng lượng bằng nhau, thêm chút dầu.","Bớt béo, vẫn mềm."
+ing_thit_ba_chi,ing_thit_heo,"Dùng lượng bằng nhau, thêm chút dầu, kho ngắn hơn.","Ít béo, dễ khô."
+ing_thit_ba_chi,ing_suon_non,Dùng gấp rưỡi lượng vì có xương.,"Ngọt hơn, có sụn."
+ing_thit_ba_chi,ing_gio_heo,"Dùng lượng bằng nhau, hầm lâu hơn.",Nhiều da và gân.
+ing_thit_nac_dam,ing_thit_heo,Dùng lượng bằng nhau.,Khô hơn một chút.
+ing_thit_nac_dam,ing_thit_ba_chi,"Dùng lượng bằng nhau, bớt dầu.",Béo hơn.
+ing_thit_heo_xay,ing_thit_bo_xay,Dùng lượng bằng nhau.,"Đậm vị bò, ít béo."
+ing_thit_heo_xay,ing_gio_song,"Dùng lượng bằng nhau, bớt muối.",Dai và dẻo hơn.
+ing_thit_heo_xay,ing_thit_heo,"Băm nhỏ, lượng bằng nhau.",Không đổi.
+ing_thit_heo_xay,ing_thit_ga,"Băm nhỏ, lượng bằng nhau, thêm chút dầu.",Nhẹ vị hơn.
+ing_thit_heo_xay,ing_dau_hu,"Bóp vụn, xào khô trước.","Thanh nhẹ, thiếu vị thịt."
+ing_suon_non,ing_suon_heo,"Dùng lượng bằng nhau, nấu lâu hơn 10 phút.","Ít sụn, thịt chắc hơn."
+ing_suon_non,ing_thit_ba_chi,Dùng 2/3 lượng.,"Béo hơn, không có xương."
+ing_suon_heo,ing_suon_non,Dùng lượng bằng nhau.,"Mềm, có sụn."
+ing_suon_heo,ing_thit_nac_dam,Dùng 2/3 lượng.,"Không có xương, nước kém ngọt."
+ing_xuong_heo,ing_suon_heo,Dùng lượng bằng nhau.,"Nước ngọt, có thêm thịt ăn."
+ing_xuong_heo,ing_nuoc_dung,"1 kg xương thay bằng 1,5 lít nước dùng.","Nhanh hơn, vị tùy loại nước dùng."
+ing_xuong_heo,ing_gio_heo,Dùng lượng bằng nhau.,Nước béo và sánh hơn.
+ing_gio_heo,ing_thit_ba_chi,Dùng 2/3 lượng.,"Ít gân và da, nhanh mềm."
+ing_gio_heo,ing_suon_heo,Dùng lượng bằng nhau.,Ít béo hơn.
+ing_gan_heo,ing_thit_heo,Dùng lượng bằng nhau.,"Không có mùi gan, thịt dai hơn."
+ing_thit_bo,ing_bap_bo,"Dùng lượng bằng nhau, thái mỏng ngang thớ.",Dai và có gân.
+ing_thit_bo,ing_thit_heo,"Dùng lượng bằng nhau, nấu chín kỹ.",Nhạt vị hơn.
+ing_thit_bo,ing_thit_ga,Dùng lượng bằng nhau.,Nhẹ vị hơn.
+ing_thit_bo,ing_nam_dui_ga,"Thái lát dày, áp chảo.","Dai ngọt, thành món gần chay."
+ing_bap_bo,ing_thit_bo,"Dùng lượng bằng nhau, hầm ngắn hơn.","Mềm, ít gân."
+ing_bap_bo,ing_gio_heo,Dùng lượng bằng nhau.,"Béo hơn, vị heo."
+ing_thit_bo_xay,ing_thit_heo_xay,Dùng lượng bằng nhau.,"Béo hơn, nhạt vị bò."
+ing_thit_bo_xay,ing_thit_bo,"Băm nhỏ, lượng bằng nhau.",Không đổi.
+ing_thit_ga,ing_dui_ga,Dùng lượng bằng nhau.,Mềm và béo hơn.
+ing_thit_ga,ing_uc_ga,"Dùng lượng bằng nhau, nấu nhanh kẻo khô.",Nạc hơn.
+ing_thit_ga,ing_canh_ga,Dùng gấp rưỡi lượng vì nhiều xương.,"Nhiều da, ít thịt."
+ing_thit_ga,ing_thit_vit,"Dùng lượng bằng nhau, khử mùi bằng gừng và rượu.",Đậm và béo hơn.
+ing_thit_ga,ing_thit_heo,Dùng lượng bằng nhau.,Đậm vị hơn.
+ing_uc_ga,ing_thit_ga,Dùng lượng bằng nhau.,Béo hơn.
+ing_uc_ga,ing_dui_ga,"Lọc xương, lượng bằng nhau.",Mềm và béo hơn.
+ing_uc_ga,ing_thit_heo,Dùng lượng bằng nhau.,Đậm vị hơn.
+ing_canh_ga,ing_dui_ga,"Chặt miếng, lượng bằng nhau, nấu lâu hơn.",Nhiều thịt hơn.
+ing_canh_ga,ing_chan_ga,Dùng lượng bằng nhau.,"Nhiều gân da, ít thịt."
+ing_dui_ga,ing_canh_ga,Dùng gấp rưỡi lượng.,Ít thịt hơn.
+ing_dui_ga,ing_thit_ga,Dùng lượng bằng nhau.,Gần như không đổi.
+ing_dui_ga,ing_uc_ga,"Dùng lượng bằng nhau, nấu nhanh.",Khô hơn.
+ing_chan_ga,ing_canh_ga,Dùng lượng bằng nhau.,"Nhiều thịt, ít gân."
+ing_thit_vit,ing_thit_ga,Dùng lượng bằng nhau.,Nhẹ và ít béo hơn.
+ing_thit_ech,ing_thit_ga,Dùng lượng bằng nhau.,"Vị gần giống, thịt chắc hơn."
+ing_xuc_xich,ing_lap_xuong,Dùng 2/3 lượng.,Ngọt và béo hơn.
+ing_xuc_xich,ing_thit_nguoi,Dùng lượng bằng nhau.,"Mềm, vị khói nhẹ."
+ing_xuc_xich,ing_cha_lua,Dùng lượng bằng nhau.,Vị thanh hơn.
+ing_lap_xuong,ing_xuc_xich,"Dùng lượng bằng nhau, thêm chút đường.",Bớt ngọt và béo.
+ing_lap_xuong,ing_thit_xong_khoi,Dùng lượng bằng nhau.,Mùi khói thay cho vị ngọt.
+ing_thit_nguoi,ing_cha_lua,Dùng lượng bằng nhau.,Vị thanh hơn.
+ing_thit_nguoi,ing_xuc_xich,Dùng lượng bằng nhau.,Đậm vị hơn.
+ing_thit_nguoi,ing_thit_xong_khoi,"Dùng 2/3 lượng, áp chảo trước.","Mặn, béo, mùi khói."
+ing_thit_xong_khoi,ing_thit_nguoi,Dùng lượng bằng nhau.,Ít béo và ít khói.
+ing_thit_xong_khoi,ing_thit_ba_chi,"Thái mỏng, ướp muối và áp chảo.",Không có mùi khói.
+ing_cha_lua,ing_thit_nguoi,Dùng lượng bằng nhau.,Mùi khói nhẹ.
+ing_cha_lua,ing_xuc_xich,Dùng lượng bằng nhau.,Đậm vị hơn.
+ing_cha_lua,ing_cha_lua_chay,Dùng lượng bằng nhau.,Hợp món chay.
+ing_cha_lua_chay,ing_dau_hu_chien,Dùng lượng bằng nhau.,"Mềm, vị đậu."
+ing_gio_song,ing_thit_heo_xay,Quết kỹ với chút bột năng và đá lạnh.,Bớt dai.
+ing_cha_bong,ing_thit_ga,"Luộc, xé nhỏ rồi sấy khô trên chảo.","Ẩm hơn, vị gà."
+ing_cha_ca,ing_ca_thac_lac,"Nạo thịt, quết dai rồi chiên.",Tươi và dai hơn.
+ing_cha_ca,ing_gio_song,"Dùng lượng bằng nhau, thêm thì là nếu có.",Vị heo thay cho vị cá.
+ing_tom,ing_muc,"Dùng lượng bằng nhau, nấu nhanh.","Dai hơn, vẫn ngọt vị biển."
+ing_tom,ing_tom_kho,100 g tôm thay bằng 25 g tôm khô ngâm mềm.,"Đậm vị, không giòn."
+ing_tom,ing_ngheu,Dùng gấp đôi lượng tính cả vỏ.,"Nước ngọt, ít thịt."
+ing_tom,ing_thit_heo_xay,Dùng lượng bằng nhau.,Vị thịt thay cho vị tôm.
+ing_tom_kho,ing_tom,30 g tôm khô thay bằng 100 g tôm tươi.,"Tươi ngọt, bớt đậm."
+ing_muc,ing_tom,Dùng lượng bằng nhau.,"Bớt dai, ngọt hơn."
+ing_muc,ing_bach_tuoc,"Dùng lượng bằng nhau, nấu lâu hơn một chút.",Dai hơn.
+ing_bach_tuoc,ing_muc,"Dùng lượng bằng nhau, nấu nhanh hơn.",Mềm hơn.
+ing_ngheu,ing_tom,Dùng 1/2 lượng.,"Ngọt vị tôm, nước kém đậm."
+ing_ngheu,ing_oc_buou,Dùng lượng bằng nhau.,Giòn hơn.
+ing_cua_bien,ing_tom,Dùng lượng bằng nhau.,"Vị ngọt gần, thiếu gạch cua."
+ing_cua_bien,ing_thit_cua,1 con cua thay bằng 150 g thịt cua.,"Tiện hơn, thiếu gạch."
+ing_thit_cua,ing_cua_bien,Hấp chín rồi gỡ thịt.,Tươi hơn.
+ing_thit_cua,ing_tom,"Băm nhỏ, lượng bằng nhau.","Vị tôm, chắc hơn."
+ing_cua_dong,ing_tom,"Giã nhuyễn tôm tươi, lọc nước.","Ngọt vị tôm, ít mùi cua."
+ing_cua_dong,ing_tom_kho,"Giã nhuyễn 50 g, ngâm nước rồi nấu.","Đậm vị, không đóng gạch."
+ing_oc_buou,ing_ngheu,Dùng lượng bằng nhau.,Mềm hơn.
+ing_luon,ing_ca_loc,Dùng lượng bằng nhau.,"Thịt trắng, ít béo."
+ing_ca_loc,ing_ca_ro,Dùng lượng bằng nhau.,"Nhiều xương hơn, thơm."
+ing_ca_loc,ing_ca_dieu_hong,Dùng lượng bằng nhau.,Mềm và béo hơn.
+ing_ca_loc,ing_ca_basa,Dùng lượng bằng nhau.,"Béo, mềm, dễ nát."
+ing_ca_hoi,ing_ca_thu,Dùng lượng bằng nhau.,"Chắc thịt, vị đậm hơn."
+ing_ca_hoi,ing_ca_ngu,"Dùng lượng bằng nhau, nấu nhanh.",Nạc và khô hơn.
+ing_ca_hoi,ing_ca_basa,Dùng lượng bằng nhau.,Nhạt vị và mềm hơn.
+ing_ca_dieu_hong,ing_ca_ro,Dùng lượng bằng nhau.,"Nhỏ con, nhiều xương."
+ing_ca_dieu_hong,ing_ca_chep,Dùng lượng bằng nhau.,Nhiều xương dăm hơn.
+ing_ca_dieu_hong,ing_ca_loc,Dùng lượng bằng nhau.,Thịt chắc hơn.
+ing_ca_dieu_hong,ing_ca_basa,Dùng lượng bằng nhau.,"Béo, ít xương."
+ing_ca_nuc,ing_ca_thu,Dùng lượng bằng nhau.,"Ít xương, thịt dày hơn."
+ing_ca_nuc,ing_ca_ngu,Dùng lượng bằng nhau.,Chắc và khô hơn.
+ing_ca_thu,ing_ca_ngu,Dùng lượng bằng nhau.,"Khô hơn, vị đậm."
+ing_ca_thu,ing_ca_nuc,Dùng lượng bằng nhau.,Nhiều xương hơn.
+ing_ca_ngu,ing_ca_thu,Dùng lượng bằng nhau.,Béo và mềm hơn.
+ing_ca_ngu,ing_ca_nuc,Dùng lượng bằng nhau.,"Nhỏ, nhiều xương."
+ing_ca_ro,ing_ca_dieu_hong,Dùng lượng bằng nhau.,"Nhiều thịt, ít thơm hơn."
+ing_ca_tram,ing_ca_chep,Dùng lượng bằng nhau.,Vị gần giống.
+ing_ca_chep,ing_ca_tram,Dùng lượng bằng nhau.,Vị gần giống.
+ing_ca_basa,ing_ca_loc,Dùng lượng bằng nhau.,"Thịt chắc, ít béo."
+ing_ca_basa,ing_ca_dieu_hong,Dùng lượng bằng nhau.,Nhiều xương hơn.
+ing_ca_thac_lac,ing_cha_ca,Dùng lượng bằng nhau.,"Tiện hơn, kém tươi."
+ing_ca_rot,ing_cu_cai_trang,Dùng lượng bằng nhau.,"Kém ngọt, không có màu cam."
+ing_ca_rot,ing_bi_do,"Dùng lượng bằng nhau, nấu nhanh hơn.","Ngọt, dễ nát."
+ing_ca_rot,ing_su_hao,Dùng lượng bằng nhau.,"Giòn, nhạt màu."
+ing_ca_rot,ing_khoai_lang,Dùng lượng bằng nhau.,Ngọt và bở hơn.
+ing_khoai_tay,ing_khoai_lang,Dùng lượng bằng nhau.,Ngọt hơn.
+ing_khoai_tay,ing_khoai_mon,Dùng lượng bằng nhau.,Bở và thơm hơn.
+ing_khoai_tay,ing_ca_rot,Dùng lượng bằng nhau.,"Ngọt, ít bột nên nước không sánh."
+ing_khoai_lang,ing_khoai_tay,"Dùng lượng bằng nhau, thêm chút đường.",Bớt ngọt.
+ing_khoai_lang,ing_bi_do,Dùng lượng bằng nhau.,Mềm và nhiều nước hơn.
+ing_khoai_mon,ing_khoai_tay,Dùng lượng bằng nhau.,Bớt dẻo và thơm.
+ing_khoai_mon,ing_khoai_lang,Dùng lượng bằng nhau.,Ngọt hơn.
+ing_khoai_mi,ing_khoai_lang,Dùng lượng bằng nhau.,"Ngọt, ít dẻo."
+ing_cu_cai_trang,ing_su_hao,Dùng lượng bằng nhau.,"Giòn, ngọt nhẹ."
+ing_cu_cai_trang,ing_ca_rot,Dùng lượng bằng nhau.,"Ngọt hơn, nước vàng hơn."
+ing_cu_cai_trang,ing_su_su,Dùng lượng bằng nhau.,"Mềm, ngọt nhẹ."
+ing_cu_den,ing_ca_rot,Dùng lượng bằng nhau.,"Không có màu đỏ, vị gần."
+ing_cu_san,ing_cu_nang,Dùng lượng bằng nhau.,Giòn và ngọt tương tự.
+ing_cu_san,ing_su_hao,Dùng lượng bằng nhau.,"Giòn, bớt ngọt."
+ing_cu_nang,ing_cu_san,Dùng lượng bằng nhau.,Giòn và ngọt tương tự.
+ing_cu_sen,ing_khoai_mon,Dùng lượng bằng nhau.,"Bở, không giòn."
+ing_su_hao,ing_su_su,Dùng lượng bằng nhau.,Mềm hơn.
+ing_su_hao,ing_cu_cai_trang,Dùng lượng bằng nhau.,"Nhiều nước hơn, hơi hăng."
+ing_su_hao,ing_ca_rot,Dùng lượng bằng nhau.,Ngọt hơn.
+ing_su_su,ing_su_hao,Dùng lượng bằng nhau.,Giòn hơn.
+ing_su_su,ing_bi_ngoi,"Dùng lượng bằng nhau, nấu nhanh hơn.",Mềm hơn.
+ing_su_su,ing_bau,"Dùng lượng bằng nhau, nấu nhanh hơn.",Mềm và nhiều nước.
+ing_dua_leo,ing_xa_lach,Dùng lượng bằng nhau.,"Vẫn mát, kém giòn."
+ing_dua_leo,ing_cu_san,Dùng lượng bằng nhau.,"Giòn, ngọt hơn."
+ing_dua_leo,ing_bi_ngoi,"Dùng lượng bằng nhau, chần sơ.",Mềm hơn.
+ing_bi_do,ing_khoai_lang,Dùng lượng bằng nhau.,Bở và ngọt hơn.
+ing_bi_do,ing_ca_rot,"Dùng lượng bằng nhau, nấu lâu hơn.","Chắc hơn, bớt sánh."
+ing_bi_dao,ing_bau,Dùng lượng bằng nhau.,Vị gần như nhau.
+ing_bi_dao,ing_muop,"Dùng lượng bằng nhau, nấu nhanh hơn.",Mềm và thơm hơn.
+ing_bi_dao,ing_su_su,Dùng lượng bằng nhau.,Chắc hơn.
+ing_bi_ngoi,ing_muop,Dùng lượng bằng nhau.,"Mềm, thơm hơn."
+ing_bi_ngoi,ing_dua_leo,"Bỏ ruột, xào nhanh.",Nhiều nước hơn.
+ing_bi_ngoi,ing_su_su,"Dùng lượng bằng nhau, nấu lâu hơn.",Chắc hơn.
+ing_bau,ing_bi_dao,Dùng lượng bằng nhau.,Vị gần như nhau.
+ing_bau,ing_muop,Dùng lượng bằng nhau.,Mềm và thơm hơn.
+ing_muop,ing_bau,Dùng lượng bằng nhau.,Bớt thơm.
+ing_muop,ing_bi_ngoi,Dùng lượng bằng nhau.,Chắc hơn.
+ing_muop,ing_bi_dao,Dùng lượng bằng nhau.,Chắc và nhạt hơn.
+ing_kho_qua,ing_bi_dao,Dùng lượng bằng nhau.,Không đắng.
+ing_kho_qua,ing_bi_ngoi,Dùng lượng bằng nhau.,"Không đắng, mềm hơn."
+ing_ca_tim,ing_bi_ngoi,Dùng lượng bằng nhau.,Ít mềm béo hơn.
+ing_ca_tim,ing_nam_dui_ga,Dùng lượng bằng nhau.,Dai và ngọt hơn.
+ing_ca_tim,ing_muop,Dùng lượng bằng nhau.,Nhiều nước hơn.
+ing_dau_bap,ing_dau_que,Dùng lượng bằng nhau.,Không nhớt.
+ing_dau_bap,ing_bac_ha,"Dùng lượng bằng nhau, hợp canh chua.","Xốp, không nhớt."
+ing_dau_que,ing_dau_dua,Dùng lượng bằng nhau.,Vị gần như nhau.
+ing_dau_que,ing_mang_tay,Dùng lượng bằng nhau.,"Mềm, thơm hơn."
+ing_dau_que,ing_dau_ha_lan,Dùng lượng bằng nhau.,Ngọt hơn.
+ing_dau_que,ing_bong_cai_xanh,Dùng lượng bằng nhau.,Mềm hơn.
+ing_dau_dua,ing_dau_que,Dùng lượng bằng nhau.,Vị gần như nhau.
+ing_dau_ha_lan,ing_dau_que,"Thái nhỏ, lượng bằng nhau.",Bớt ngọt.
+ing_dau_ha_lan,ing_bap,Dùng lượng bằng nhau.,"Ngọt hơn, màu vàng."
+ing_bap,ing_bap_non,Dùng lượng bằng nhau.,"Giòn, ít ngọt."
+ing_bap,ing_dau_ha_lan,Dùng lượng bằng nhau.,Bùi hơn.
+ing_bap_non,ing_bap,Dùng lượng bằng nhau.,Ngọt hơn.
+ing_bap_non,ing_ca_rot,Dùng lượng bằng nhau.,"Ngọt, màu cam."
+ing_ot_chuong,ing_ca_rot,"Thái sợi, lượng bằng nhau.",Ngọt và cứng hơn.
+ing_ot_chuong,ing_ca_chua,Dùng lượng bằng nhau.,"Chua, nhiều nước."
+ing_bap_cai,ing_cai_thao,"Dùng lượng bằng nhau, nấu nhanh hơn.",Mềm và ngọt hơn.
+ing_bap_cai,ing_bap_cai_tim,Dùng lượng bằng nhau.,"Cứng hơn, ra màu tím."
+ing_bap_cai,ing_su_hao,"Thái sợi, lượng bằng nhau.",Giòn hơn.
+ing_bap_cai_tim,ing_bap_cai,Dùng lượng bằng nhau.,Không có màu tím.
+ing_cai_thao,ing_bap_cai,"Dùng lượng bằng nhau, nấu lâu hơn.",Giòn hơn.
+ing_cai_thao,ing_cai_thia,Dùng lượng bằng nhau.,"Hơi đắng nhẹ, xanh hơn."
+ing_cai_thia,ing_cai_ngot,Dùng lượng bằng nhau.,Vị gần giống.
+ing_cai_thia,ing_cai_thao,Dùng lượng bằng nhau.,Ngọt và mềm hơn.
+ing_cai_ngot,ing_cai_thia,Dùng lượng bằng nhau.,Vị gần giống.
+ing_cai_ngot,ing_cai_be_xanh,Dùng lượng bằng nhau.,Cay đắng nhẹ hơn.
+ing_cai_ngot,ing_rau_muong,Dùng lượng bằng nhau.,"Giòn, không ngọt bằng."
+ing_cai_be_xanh,ing_cai_ngot,Dùng lượng bằng nhau.,"Ngọt, không cay."
+ing_cai_be_xanh,ing_cai_thia,Dùng lượng bằng nhau.,"Ngọt, không cay."
+ing_cai_be_xanh,ing_rau_tan_o,Dùng lượng bằng nhau.,Thơm mùi tần ô.
+ing_cai_bo_xoi,ing_rau_den,Dùng lượng bằng nhau.,"Mềm, ra màu đỏ nếu là dền đỏ."
+ing_cai_bo_xoi,ing_rau_muong,Dùng lượng bằng nhau.,Giòn hơn.
+ing_cai_bo_xoi,ing_rau_mong_toi,Dùng lượng bằng nhau.,Nhớt nhẹ.
+ing_cai_bo_xoi,ing_cai_ngot,Dùng lượng bằng nhau.,Cọng giòn hơn.
+ing_bong_cai_xanh,ing_bong_cai_trang,Dùng lượng bằng nhau.,"Vị gần giống, màu trắng."
+ing_bong_cai_xanh,ing_dau_que,Dùng lượng bằng nhau.,Giòn hơn.
+ing_bong_cai_xanh,ing_mang_tay,Dùng lượng bằng nhau.,Thơm hơn.
+ing_bong_cai_trang,ing_bong_cai_xanh,Dùng lượng bằng nhau.,"Vị gần giống, màu xanh."
+ing_bong_cai_trang,ing_bap_cai,Dùng lượng bằng nhau.,Mềm và ngọt hơn.
+ing_rau_muong,ing_cai_ngot,Dùng lượng bằng nhau.,Ngọt và mềm hơn.
+ing_rau_muong,ing_rau_den,Dùng lượng bằng nhau.,Mềm hơn.
+ing_rau_muong,ing_cai_bo_xoi,"Dùng lượng bằng nhau, xào nhanh.",Mềm hơn nhiều.
+ing_rau_mong_toi,ing_rau_den,Dùng lượng bằng nhau.,Không nhớt.
+ing_rau_mong_toi,ing_rau_ngot,Dùng lượng bằng nhau.,"Không nhớt, ngọt hơn."
+ing_rau_mong_toi,ing_cai_bo_xoi,Dùng lượng bằng nhau.,Ít nhớt.
+ing_rau_den,ing_rau_mong_toi,Dùng lượng bằng nhau.,"Nhớt, mát."
+ing_rau_den,ing_rau_ngot,Dùng lượng bằng nhau.,"Ngọt, màu xanh."
+ing_rau_ngot,ing_rau_mong_toi,Dùng lượng bằng nhau.,Nhớt nhẹ.
+ing_rau_ngot,ing_rau_den,Dùng lượng bằng nhau.,Mềm hơn.
+ing_rau_tan_o,ing_cai_be_xanh,Dùng lượng bằng nhau.,"Cay nhẹ, thiếu mùi thơm."
+ing_rau_tan_o,ing_xa_lach_xoong,Dùng lượng bằng nhau.,"Hơi cay, mát."
+ing_xa_lach,ing_dua_leo,Dùng lượng bằng nhau.,Giòn hơn.
+ing_xa_lach,ing_bap_cai,"Thái sợi mỏng, dùng 2/3 lượng.",Cứng và giòn hơn.
+ing_xa_lach,ing_xa_lach_xoong,Dùng lượng bằng nhau.,Hơi cay.
+ing_xa_lach_xoong,ing_xa_lach,Dùng lượng bằng nhau.,Nhạt vị hơn.
+ing_xa_lach_xoong,ing_cai_bo_xoi,Dùng lượng bằng nhau.,Không cay.
+ing_gia_do,ing_bap_cai,"Thái sợi, dùng 2/3 lượng.","Giòn, ngọt hơn."
+ing_gia_do,ing_rau_mam,"Dùng lượng bằng nhau, không nấu lâu.",Mềm và hơi cay.
+ing_mang_tuoi,ing_mang_chua,"Rửa kỹ, lượng bằng nhau.",Có vị chua.
+ing_mang_tuoi,ing_nam_dui_ga,"Thái lát, lượng bằng nhau.","Dai ngọt, không giòn."
+ing_mang_chua,ing_mang_tuoi,"Luộc kỹ, thêm chút giấm.",Bớt chua.
+ing_mang_chua,ing_dua_cai_chua,Dùng lượng bằng nhau.,"Chua, mềm hơn."
+ing_mang_tay,ing_dau_que,Dùng lượng bằng nhau.,"Giòn, nhạt mùi hơn."
+ing_mang_tay,ing_bong_cai_xanh,Dùng lượng bằng nhau.,Mềm hơn.
+ing_bap_chuoi,ing_bap_cai,"Thái sợi mỏng, lượng bằng nhau.","Không chát, ngọt hơn."
+ing_bac_ha,ing_dau_bap,Dùng lượng bằng nhau.,"Nhớt nhẹ, vẫn hợp canh chua."
+ing_bac_ha,ing_gia_do,Dùng lượng bằng nhau.,"Giòn, không xốp."
+ing_can_tay,ing_can_tau,Dùng lượng bằng nhau.,"Thơm nồng hơn, cọng nhỏ."
+ing_can_tay,ing_dau_que,Dùng lượng bằng nhau.,"Giòn, thiếu mùi cần."
+ing_can_tau,ing_can_tay,"Dùng 1/2 lượng, thái nhỏ.","Giòn hơn, mùi nhẹ hơn."
+ing_dua_cai_chua,ing_kim_chi,Dùng lượng bằng nhau.,Cay hơn.
+ing_dua_cai_chua,ing_mang_chua,Dùng lượng bằng nhau.,"Giòn, mùi măng."
+ing_kim_chi,ing_dua_cai_chua,Thêm chút ớt bột và đường.,"Bớt cay, bớt thơm."
+ing_nam_rom,ing_nam_bao_ngu,Dùng lượng bằng nhau.,"Dai hơn, ít thơm."
+ing_nam_rom,ing_nam_mo,Dùng lượng bằng nhau.,Vị gần giống.
+ing_nam_huong,ing_nam_mo,Dùng gấp đôi lượng.,Nhạt mùi hơn.
+ing_nam_huong,ing_nam_dui_ga,Dùng gấp rưỡi lượng.,"Dai ngọt, ít thơm."
+ing_nam_huong,ing_nam_rom,Dùng gấp đôi lượng.,"Mềm, mùi nhẹ hơn."
+ing_nam_meo,ing_nam_huong,Dùng 1/2 lượng.,"Thơm hơn, không giòn."
+ing_nam_meo,ing_nam_kim_cham,Dùng lượng bằng nhau.,"Dai mềm, không giòn."
+ing_nam_kim_cham,ing_nam_bao_ngu,"Xé sợi, lượng bằng nhau.",Dày hơn.
+ing_nam_kim_cham,ing_nam_rom,Dùng lượng bằng nhau.,Mềm hơn.
+ing_nam_dui_ga,ing_nam_bao_ngu,Dùng lượng bằng nhau.,Mềm hơn.
+ing_nam_dui_ga,ing_nam_mo,Dùng lượng bằng nhau.,"Mềm, nhiều nước hơn."
+ing_nam_bao_ngu,ing_nam_dui_ga,"Thái mỏng, lượng bằng nhau.",Dai hơn.
+ing_nam_bao_ngu,ing_nam_rom,Dùng lượng bằng nhau.,Mềm hơn.
+ing_nam_mo,ing_nam_rom,Dùng lượng bằng nhau.,Vị gần giống.
+ing_nam_mo,ing_nam_bao_ngu,Dùng lượng bằng nhau.,Dai hơn.
+ing_dau_hu,ing_dau_hu_chien,Dùng lượng bằng nhau.,Dai và béo hơn.
+ing_dau_hu,ing_dau_hu_non,"Dùng lượng bằng nhau, nhẹ tay.","Mềm, dễ vỡ."
+ing_dau_hu,ing_nam_dui_ga,Dùng lượng bằng nhau.,Dai ngọt.
+ing_dau_hu,ing_trung_ga,300 g đậu hũ thay bằng 3 quả trứng.,"Mềm, vị trứng."
+ing_dau_hu_non,ing_dau_hu,Dùng lượng bằng nhau.,Chắc hơn.
+ing_dau_hu_non,ing_trung_ga,300 g thay bằng 3 quả trứng hấp với nước.,"Mềm, vị trứng."
+ing_dau_hu_chien,ing_dau_hu,Chiên vàng trước khi dùng.,Không đổi.
+ing_dau_hu_chien,ing_tau_hu_ky,"Dùng 1/2 lượng, ngâm mềm.",Dai và béo.
+ing_tau_hu_ky,ing_dau_hu_chien,Dùng gấp đôi lượng.,Mềm hơn.
+ing_trung_ga,ing_trung_vit,4 quả trứng gà thay bằng 3 quả trứng vịt.,Béo và đậm hơn.
+ing_trung_ga,ing_trung_cut,1 quả trứng gà thay bằng 4-5 quả trứng cút.,Vị gần như nhau.
+ing_trung_ga,ing_dau_hu_non,"2 quả thay bằng 150 g, hợp món xào và canh.","Mềm, không kết dính."
+ing_trung_vit,ing_trung_ga,3 quả trứng vịt thay bằng 4 quả trứng gà.,Nhẹ vị hơn.
+ing_trung_cut,ing_trung_ga,4-5 quả trứng cút thay bằng 1 quả trứng gà cắt miếng.,Vị gần như nhau.
+ing_sua_tuoi,ing_sua_dac,"200 ml sữa thay bằng 2 thìa canh sữa đặc pha 180 ml nước, bớt đường.",Ngọt hơn.
+ing_sua_tuoi,ing_nuoc_cot_dua,"Dùng 1/2 nước cốt dừa, 1/2 nước.","Thơm mùi dừa, béo hơn."
+ing_sua_tuoi,ing_sua_chua,"Dùng 3/4 lượng, thêm nước cho loãng.",Chua nhẹ.
+ing_sua_tuoi,ing_kem_whipping,"Dùng 1/2 kem, 1/2 nước.",Béo hơn.
+ing_sua_dac,ing_sua_tuoi,Đun cạn 200 ml sữa với 3 thìa canh đường.,Loãng hơn một chút.
+ing_sua_dac,ing_mat_ong,Dùng 2/3 lượng.,"Ngọt, không béo."
+ing_sua_chua,ing_sua_tuoi,"Thêm 1 thìa canh nước chanh vào 200 ml sữa, để 10 phút.","Loãng hơn, chua nhẹ."
+ing_pho_mai,ing_kem_pho_mai,Dùng lượng bằng nhau.,"Mềm, không kéo sợi."
+ing_pho_mai,ing_bo_lat,"Dùng 1/2 lượng, thêm chút muối.","Béo, không kéo sợi."
+ing_kem_pho_mai,ing_pho_mai,"Dùng lượng bằng nhau, đánh với chút sữa.","Mặn hơn, kém mịn."
+ing_kem_whipping,ing_nuoc_cot_dua,"Dùng lượng bằng nhau, làm thật lạnh nếu cần đánh bông.",Thơm mùi dừa.
+ing_kem_whipping,ing_sua_tuoi,"3 phần sữa và 1 phần bơ đun chảy, không đánh bông được.",Bớt béo.
+ing_nuoc_cot_dua,ing_sua_tuoi,Dùng lượng bằng nhau.,"Mất mùi dừa, bớt béo."
+ing_nuoc_cot_dua,ing_dua_tuoi,"Nạo cùi dừa, vắt với nước ấm.",Tươi hơn.
+ing_nuoc_cot_dua,ing_dua_nao,100 g dừa nạo xay với 200 ml nước nóng rồi lọc.,Gần như không đổi.
+ing_nuoc_dua_tuoi,ing_dua_tuoi,1 trái dừa được khoảng 300-400 ml.,Không đổi.
+ing_nuoc_dua_tuoi,ing_duong,"500 ml nước dừa thay bằng 500 ml nước và 1,5 thìa canh đường.","Vẫn ngọt và lên màu, thiếu mùi dừa."
+ing_nuoc_dua_tuoi,ing_duong_thot_not,"500 ml nước dừa thay bằng 500 ml nước và 1,5 thìa canh đường thốt nốt.","Màu nâu đẹp, thiếu mùi dừa."
+ing_dua_tuoi,ing_nuoc_dua_tuoi,1 trái thay bằng 350 ml nước dừa.,Không có cùi dừa.
+ing_dua_nao,ing_dua_tuoi,"Nạo cùi dừa tươi, lượng bằng nhau.",Tươi và ẩm hơn.
+ing_thom,ing_xoai,"Dùng lượng bằng nhau, thêm chút chanh.","Thơm mùi xoài, bớt chua."
+ing_thom,ing_khe,"Dùng lượng bằng nhau, thêm chút đường.","Chua hơn, ít thơm."
+ing_thom,ing_tao,"Dùng lượng bằng nhau, thêm chút chanh.","Giòn, bớt chua."
+ing_khe,ing_xoai_xanh,Dùng lượng bằng nhau.,"Chua tương tự, giòn hơn."
+ing_khe,ing_me_chua,2 quả khế thay bằng 1 thìa canh me.,Chua đậm hơn.
+ing_xoai_xanh,ing_khe,Dùng lượng bằng nhau.,"Chua, nhiều nước."
+ing_xoai_xanh,ing_du_du,"Dùng đu đủ xanh, thêm chanh.","Giòn, cần thêm vị chua."
+ing_xoai,ing_thom,"Dùng lượng bằng nhau, thêm chút đường.",Chua hơn.
+ing_xoai,ing_du_du,Dùng lượng bằng nhau.,"Mềm, ít thơm."
+ing_chanh_day,ing_chanh,3 quả chanh dây thay bằng 1 quả chanh và 2 thìa đường.,"Chua, thiếu mùi thơm."
+ing_chanh_day,ing_cam,3 quả chanh dây thay bằng 1 quả cam và chút chanh.,Ngọt hơn.
+ing_cam,ing_tac,1 quả cam thay bằng 5 quả tắc và 1 thìa đường.,Chua hơn.
+ing_dau_tay,ing_nho,Dùng lượng bằng nhau.,"Ngọt, bớt chua."
+ing_dau_tay,ing_kiwi,Dùng lượng bằng nhau.,"Chua ngọt, màu xanh."
+ing_kiwi,ing_dau_tay,Dùng lượng bằng nhau.,"Chua ngọt, màu đỏ."
+ing_tao,ing_cam,"Dùng lượng bằng nhau, hợp salad và sinh tố.","Nhiều nước, chua hơn."
+ing_trai_bo,ing_chuoi,"Dùng lượng bằng nhau, hợp sinh tố.","Ngọt, không béo."
+ing_du_du,ing_xoai,Dùng lượng bằng nhau.,"Thơm, chua hơn."
+ing_dau_phong,ing_hat_dieu,Dùng lượng bằng nhau.,Béo và ngọt hơn.
+ing_dau_phong,ing_hat_me,"Dùng 1/2 lượng, rang thơm.","Thơm, không giòn miếng."
+ing_hat_dieu,ing_dau_phong,Dùng lượng bằng nhau.,Thơm bùi hơn.
+ing_hat_dieu,ing_hanh_nhan,Dùng lượng bằng nhau.,Cứng và ít béo hơn.
+ing_hanh_nhan,ing_hat_dieu,Dùng lượng bằng nhau.,Mềm và béo hơn.
+ing_hanh_nhan,ing_dau_phong,Dùng lượng bằng nhau.,Bùi hơn.
+ing_hat_me,ing_dau_phong,"Rang, giã nhỏ, lượng bằng nhau.",Béo và bùi hơn.
+ing_bo_dau_phong,ing_dau_phong,Rang rồi xay nhuyễn với chút dầu.,Gần như không đổi.
+ing_dau_xanh,ing_dau_do,"Dùng lượng bằng nhau, nấu lâu hơn.","Màu đỏ, bùi hơn."
+ing_dau_xanh,ing_dau_den,"Dùng lượng bằng nhau, nấu lâu hơn.","Màu đen, bùi hơn."
+ing_dau_do,ing_dau_den,Dùng lượng bằng nhau.,Vị gần giống.
+ing_dau_do,ing_dau_xanh,"Dùng lượng bằng nhau, nấu ngắn hơn.",Thanh hơn.
+ing_dau_den,ing_dau_do,Dùng lượng bằng nhau.,Vị gần giống.
+ing_hat_sen,ing_dau_xanh,Dùng lượng bằng nhau.,"Bở hơn, thiếu mùi sen."
+ing_gao,ing_gao_nep,"Dùng lượng bằng nhau, bớt nước.",Dẻo và dính.
+ing_gao,ing_com,"1 phần gạo thay bằng 2,5 phần cơm.","Nấu nhanh, hạt mềm hơn."
+ing_gao_nep,ing_gao,"Dùng lượng bằng nhau, thêm nước.",Không dẻo dính.
+ing_com,ing_gao,"1 chén cơm thay bằng 1/3 chén gạo, nấu chín.",Không đổi.
+ing_com,ing_bun,1 chén cơm thay bằng 200 g bún.,Nhẹ bụng hơn.
+ing_bun,ing_banh_pho,Dùng lượng bằng nhau.,"Sợi dẹt, mềm hơn."
+ing_bun,ing_mien,Dùng 1/2 lượng khi khô.,Dai và trong hơn.
+ing_bun,ing_hu_tieu,Dùng lượng bằng nhau.,Dai hơn.
+ing_bun,ing_mi_trung,Dùng lượng bằng nhau.,"Vị trứng, sợi vàng."
+ing_mien,ing_bun,Dùng gấp đôi lượng.,Mềm hơn.
+ing_mien,ing_hu_tieu,Dùng gấp rưỡi lượng.,"Dai, đục hơn."
+ing_banh_pho,ing_bun,Dùng lượng bằng nhau.,Sợi tròn.
+ing_banh_pho,ing_hu_tieu,Dùng lượng bằng nhau.,Dai hơn.
+ing_hu_tieu,ing_banh_pho,Dùng lượng bằng nhau.,Mềm hơn.
+ing_hu_tieu,ing_bun,Dùng lượng bằng nhau.,Mềm hơn.
+ing_mi_trung,ing_mi_goi,"Dùng lượng bằng nhau, bỏ gói gia vị.","Sợi chiên, béo hơn."
+ing_mi_trung,ing_mi_y,"Dùng lượng bằng nhau, luộc lâu hơn.",Chắc hơn.
+ing_mi_goi,ing_mi_trung,"Dùng lượng bằng nhau, tự nêm gia vị.",Ngon và ít dầu hơn.
+ing_mi_goi,ing_bun,Dùng gấp đôi lượng.,Nhẹ hơn.
+ing_mi_y,ing_nui,Dùng lượng bằng nhau.,"Khác hình dạng, vị như nhau."
+ing_mi_y,ing_mi_trung,"Dùng lượng bằng nhau, luộc ngắn hơn.","Mềm hơn, vị trứng."
+ing_nui,ing_mi_y,Dùng lượng bằng nhau.,"Khác hình dạng, vị như nhau."
+ing_banh_trang,ing_xa_lach,Dùng lá to để cuốn.,"Tươi, ít tinh bột."
+ing_banh_mi,ing_com,1 ổ thay bằng 1 chén cơm.,"Ăn no tương đương, đổi kiểu món."
+ing_bot_nang,ing_bot_bap,Dùng lượng bằng nhau.,"Sánh đục hơn, bớt dai."
+ing_bot_nang,ing_bot_mi,Dùng gấp đôi lượng khi làm sánh.,Đục hơn.
+ing_bot_bap,ing_bot_nang,Dùng lượng bằng nhau.,Trong và dẻo hơn.
+ing_bot_bap,ing_bot_mi,Dùng gấp đôi lượng.,"Đục hơn, kém giòn."
+ing_bot_mi,ing_bot_gao,"Dùng 3/4 lượng, hợp món chiên và bánh.","Giòn hơn, ít nở."
+ing_bot_mi,ing_bot_bap,Dùng 1/2 lượng khi làm sánh hoặc áo chiên.,"Giòn, nhẹ hơn."
+ing_bot_gao,ing_bot_mi,"Dùng lượng bằng nhau, thêm chút bột bắp.","Mềm, kém giòn."
+ing_bot_gao,ing_bot_nep,"Trộn 1/2 với bột năng, không thay hết.",Dẻo hơn.
+ing_bot_nep,ing_bot_gao,"Trộn 2 phần bột gạo, 1 phần bột năng.",Bớt dẻo.
+ing_bot_chien_gion,ing_bot_mi,"Trộn 3 phần bột mì, 1 phần bột bắp, chút muối.",Giòn vừa phải.
+ing_bot_chien_gion,ing_bot_bap,"Dùng lượng bằng nhau, thêm chút muối.","Vỏ mỏng, giòn nhẹ."
+ing_bot_chien_gion,ing_bot_chien_xu,Nhúng trứng rồi lăn qua bột xù.,"Vỏ xù, giòn hơn."
+ing_bot_chien_xu,ing_banh_mi,Sấy khô rồi giã vụn.,Gần như không đổi.
+ing_bot_chien_xu,ing_bot_chien_gion,Dùng lượng bằng nhau.,Vỏ mịn hơn.
+ing_bot_no,ing_muoi_no,"Dùng 1/3 lượng, thêm vài giọt chanh.","Nở tương đương, dư thì có vị xà phòng."
+ing_muoi_no,ing_bot_no,Dùng gấp 3 lượng.,Nở nhẹ hơn.
+ing_men_no,ing_bot_no,"7 g men thay bằng 2 thìa cà phê bột nở, không cần ủ.","Nở ít, kém thơm."
+ing_bot_rau_cau,ing_gelatine,"10 g rau câu thay bằng 25 g gelatine, để lạnh.","Mềm dẻo, tan ở nhiệt độ thường."
+ing_gelatine,ing_bot_rau_cau,"10 g gelatine thay bằng 4 g rau câu, đun sôi.",Giòn hơn.
+ing_bot_cacao,ing_chocolate_den,"3 thìa canh thay bằng 50 g chocolate, bớt đường và bơ.",Béo và ngọt hơn.
+ing_chocolate_den,ing_bot_cacao,"50 g thay bằng 3 thìa canh cacao, 2 thìa đường, 1 thìa bơ.",Kém mịn.
+ing_duong_bot,ing_duong,"Xay mịn, lượng bằng nhau, thêm chút bột bắp.",Hơi sạn hơn.
+ing_nuoc_dung,ing_xuong_heo,Hầm 500 g xương với 2 lít nước trong 1 giờ.,Tươi và ngọt hơn.
+ing_nuoc_dung,ing_hat_nem,1 lít nước dùng thay bằng 1 lít nước và 2 thìa cà phê hạt nêm.,Kém ngọt tự nhiên.
+ing_nuoc_dung,ing_nuoc_dung_ga,Dùng lượng bằng nhau.,"Vị gà, thanh hơn."
+ing_nuoc_dung_ga,ing_nuoc_dung,Dùng lượng bằng nhau.,Đậm hơn.
+ing_nuoc_dung_ga,ing_hat_nem,1 lít thay bằng 1 lít nước và 2 thìa cà phê hạt nêm.,Kém ngọt tự nhiên.
+ing_nuoc_dung_ga,ing_thit_ga,Luộc 300 g gà với 1 lít nước.,Tươi và ngọt hơn.
+ing_ruou_trang,ing_ruou_vang,Dùng lượng bằng nhau.,Chua và thơm trái cây nhẹ.
+ing_ruou_trang,ing_gung,Dùng 1 miếng gừng đập dập để khử tanh.,Không có mùi rượu.
+ing_ruou_vang,ing_ruou_trang,"Dùng 1/3 lượng, thêm nước và chút giấm.",Bớt thơm trái cây.
+ing_ruou_vang,ing_nho,"Ép 1 chén nho, thêm chút giấm.","Ngọt hơn, không có cồn."
+ing_mam_tom,ing_mam_ruoc,Dùng lượng bằng nhau.,"Mùi dịu hơn, mặn hơn."
+ing_mam_tom,ing_nuoc_mam,1 thìa mắm tôm thay bằng 1 thìa nước mắm.,Mất mùi mắm tôm.
+ing_mam_ruoc,ing_mam_tom,Dùng lượng bằng nhau.,Nồng hơn.
+ing_mam_ruoc,ing_nuoc_mam,1 thìa thay bằng 1 thìa nước mắm.,Nhẹ mùi hơn.
+ing_mam_nem,ing_nuoc_mam,"Pha với thơm băm, tỏi, ớt.",Nhẹ mùi hơn.
+ing_mam_nem,ing_mam_ruoc,"Dùng 1/2 lượng, pha loãng.",Mùi tôm thay cho mùi cá.
+ing_bot_ca_ri,ing_bot_nghe,"1 thìa cà ri thay bằng 1/2 thìa bột nghệ, thêm ớt bột và ngũ vị hương.","Màu vàng đẹp, thơm ít hơn."
+ing_bot_ca_ri,ing_ngu_vi_huong,"Dùng 1/2 lượng, thêm bột nghệ để lên màu.",Mùi hồi quế rõ hơn.
+ing_ngu_vi_huong,ing_hoa_hoi,1 thìa cà phê thay bằng 2 cánh hồi và 1 mẩu quế.,Mùi gần giống.
+ing_ngu_vi_huong,ing_que,Dùng 1/2 lượng.,Chỉ có mùi quế.
+ing_hoa_hoi,ing_ngu_vi_huong,1 bông hồi thay bằng 1/2 thìa cà phê.,Mùi tổng hợp hơn.
+ing_hoa_hoi,ing_que,1 bông hồi thay bằng 1 mẩu quế.,"Ấm ngọt, thiếu mùi hồi."
+ing_que,ing_ngu_vi_huong,1 mẩu quế thay bằng 1/4 thìa cà phê.,Có thêm mùi hồi.
+ing_que,ing_hoa_hoi,1 mẩu quế thay bằng 1 bông hồi.,Mùi hồi thay cho mùi quế.
+ing_sot_mayonnaise,ing_sua_chua,"Dùng lượng bằng nhau, thêm chút muối.",Chua và nhẹ hơn.
+ing_sot_mayonnaise,ing_trung_ga,Đánh lòng đỏ với dầu ăn và chanh thành sốt.,"Tươi hơn, nên dùng ngay."
+ing_chao,ing_nuoc_tuong,"Dùng lượng bằng nhau, thêm chút đường.",Bớt béo và bớt mùi.
+ing_bot_bang,ing_bot_nang,Vo viên nhỏ rồi luộc.,Dai hơn.
+ing_bot_tra_xanh,ing_bot_cacao,Dùng lượng bằng nhau.,"Vị cacao, màu nâu."
+ing_banh_quy,ing_banh_mi,"Sấy khô, giã vụn, thêm bơ và đường.",Bớt ngọt.
