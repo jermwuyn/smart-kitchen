@@ -105,6 +105,11 @@
     "category": "Thịt"
   },
   {
+    "canonicalKey": "ing_da_heo",
+    "nameVi": "Da heo",
+    "category": "Thịt"
+  },
+  {
     "canonicalKey": "ing_gio_song",
     "nameVi": "Giò sống",
     "category": "Đồ chế biến sẵn"
@@ -147,6 +152,11 @@
   {
     "canonicalKey": "ing_kim_chi",
     "nameVi": "Kim chi",
+    "category": "Đồ chế biến sẵn"
+  },
+  {
+    "canonicalKey": "ing_cha_lua_chay",
+    "nameVi": "Chả lụa chay",
     "category": "Đồ chế biến sẵn"
   },
   {
@@ -297,6 +307,11 @@
   {
     "canonicalKey": "ing_ca_basa",
     "nameVi": "Cá basa",
+    "category": "Hải sản"
+  },
+  {
+    "canonicalKey": "ing_thit_cua",
+    "nameVi": "Thịt cua",
     "category": "Hải sản"
   },
   {
@@ -575,6 +590,16 @@
     "category": "Rau củ"
   },
   {
+    "canonicalKey": "ing_bong_he",
+    "nameVi": "Bông hẹ",
+    "category": "Rau củ"
+  },
+  {
+    "canonicalKey": "ing_rau_mam",
+    "nameVi": "Rau mầm",
+    "category": "Rau củ"
+  },
+  {
     "canonicalKey": "ing_nam_rom",
     "nameVi": "Nấm rơm",
     "category": "Nấm"
@@ -710,6 +735,21 @@
     "category": "Rau thơm, củ gia vị"
   },
   {
+    "canonicalKey": "ing_ngo_tay",
+    "nameVi": "Ngò tây",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_tieu_xanh",
+    "nameVi": "Tiêu xanh",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
+    "canonicalKey": "ing_la_chuoi",
+    "nameVi": "Lá chuối",
+    "category": "Rau thơm, củ gia vị"
+  },
+  {
     "canonicalKey": "ing_chanh",
     "nameVi": "Chanh",
     "category": "Trái cây"
@@ -790,6 +830,26 @@
     "category": "Trái cây"
   },
   {
+    "canonicalKey": "ing_chanh_day",
+    "nameVi": "Chanh dây",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_kiwi",
+    "nameVi": "Kiwi",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_sau_rieng",
+    "nameVi": "Sầu riêng",
+    "category": "Trái cây"
+  },
+  {
+    "canonicalKey": "ing_dua_tuoi",
+    "nameVi": "Dừa tươi",
+    "category": "Trái cây"
+  },
+  {
     "canonicalKey": "ing_dau_hu",
     "nameVi": "Đậu hũ",
     "category": "Đậu, hạt"
@@ -842,6 +902,16 @@
   {
     "canonicalKey": "ing_hat_dieu",
     "nameVi": "Hạt điều",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_hanh_nhan",
+    "nameVi": "Hạnh nhân",
+    "category": "Đậu, hạt"
+  },
+  {
+    "canonicalKey": "ing_bo_dau_phong",
+    "nameVi": "Bơ đậu phộng",
     "category": "Đậu, hạt"
   },
   {
@@ -1140,6 +1210,41 @@
     "category": "Gia vị, nước chấm"
   },
   {
+    "canonicalKey": "ing_nuoc_mam_chay",
+    "nameVi": "Nước mắm chay",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_duong_thot_not",
+    "nameVi": "Đường thốt nốt",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_ruou_vang",
+    "nameVi": "Rượu vang",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_dung",
+    "nameVi": "Nước dùng",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_dung_ga",
+    "nameVi": "Nước dùng gà",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_duong",
+    "nameVi": "Nước đường",
+    "category": "Gia vị, nước chấm"
+  },
+  {
+    "canonicalKey": "ing_nuoc_la_dua",
+    "nameVi": "Nước lá dứa",
+    "category": "Gia vị, nước chấm"
+  },
+  {
     "canonicalKey": "ing_vani",
     "nameVi": "Vani",
     "category": "Làm bánh"
@@ -1197,6 +1302,11 @@
   {
     "canonicalKey": "ing_bot_bang",
     "nameVi": "Bột báng",
+    "category": "Làm bánh"
+  },
+  {
+    "canonicalKey": "ing_banh_quy",
+    "nameVi": "Bánh quy",
     "category": "Làm bánh"
   }
 ]

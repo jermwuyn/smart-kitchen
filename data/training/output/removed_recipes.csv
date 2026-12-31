@@ -13,7 +13,6 @@ cookyweb_33,Soda Cam Hoa Atiso Đỏ,còn dưới 3 nguyên liệu,ing_cam ing_h
 cookyweb_35,Soda Thanh Long Đỏ Yakult,còn dưới 3 nguyên liệu,
 cookyweb_36,Soda Xoài Yakult,còn dưới 3 nguyên liệu,ing_hung_lui ing_xoai
 cookyweb_37,Soda Chanh Yakult Hoa Đậu Biếc,còn dưới 3 nguyên liệu,ing_chanh
-cookyweb_42,Trà Lài Đác Thơm,còn dưới 3 nguyên liệu,ing_duong_phen ing_thom
 cookyweb_49,Chuối Sấy Dẻo,còn dưới 3 nguyên liệu,ing_muoi ing_nuoc_cot_chanh
 cookyweb_51,Kem Bơ Dừa,còn dưới 3 nguyên liệu,ing_bo_lat ing_sua_tuoi
 cookyweb_53,Hướng Dẫn Pha Bột Ăn Dặm,còn dưới 3 nguyên liệu,
@@ -23,8 +22,6 @@ cookyweb_70,VảI SấY Khô BằNg NồI Chiên Không DầU,còn dưới 3
 cookyweb_85,Khoai Lang Trộn Dừa,còn dưới 3 nguyên liệu,ing_duong ing_muoi
 cookyweb_114,BốN Vị Chả Giò,còn dưới 3 nguyên liệu,
 cookyweb_138,Soda Lê,còn dưới 3 nguyên liệu,
-cookyweb_147,MựC Que Chiên GiòN SốT Cam,còn dưới 3 nguyên liệu,ing_hat_nem ing_muc
-cookyweb_164,Cà Phê Bọt Biển Sầu Riêng,còn dưới 3 nguyên liệu,ing_duong ing_sua_tuoi
 cookyweb_183,Trứng Cuộn Phô Mai Sợi,còn dưới 3 nguyên liệu,ing_dau_an ing_trung_ga
 cookyweb_197,Trà Hoa HồNg ThạCh Dâu,còn dưới 3 nguyên liệu,ing_sua_dac
 cookyweb_204,Trà Ô Long Dâu,còn dưới 3 nguyên liệu,ing_dau_tay ing_duong
@@ -34,7 +31,7 @@ cookyweb_214,Hạt Điều Ngào Đường,còn dưới 3 nguyên liệu,ing_duo
 cookyweb_217,Bánh Chưng Chiên Nước,còn dưới 3 nguyên liệu,ing_hat_me
 cookyweb_221,Bánh Đồng Tiền Ngũ Sắc,còn dưới 3 nguyên liệu,ing_hat_dieu ing_hat_me
 cookyweb_225,Bánh Nếp Chiên,còn dưới 3 nguyên liệu,ing_bot_nep ing_sua_dac
-cookyweb_227,Trà SữA Bá TướC,còn dưới 3 nguyên liệu,
+cookyweb_227,Trà SữA Bá TướC,còn dưới 3 nguyên liệu,ing_nuoc_duong
 cookyweb_232,Mứt Dừa Viên Ba Màu,còn dưới 3 nguyên liệu,ing_cu_den ing_duong
 cookyweb_234,Trà Dâu GừNg NhiệT ĐớI,còn dưới 3 nguyên liệu,ing_mat_ong
 cookyweb_239,Peach Tea Smoothie,còn dưới 3 nguyên liệu,ing_hung_lui ing_sua_chua
@@ -42,7 +39,7 @@ cookyweb_254,Bánh Nếp Chay,còn dưới 3 nguyên liệu,ing_bot_nep ing_duon
 cookyweb_259,Mứt Me,trùng nguyên liệu với cookyweb_231,ing_duong ing_muoi ing_ot_bot
 cookyweb_266,Chả Lá Lốt,còn dưới 3 nguyên liệu,ing_la_lot
 cookyweb_267,Trà Dâu Ngâm,còn dưới 3 nguyên liệu,ing_dau_tay ing_duong
-cookyweb_268,Gà Nướng Muối Ớt,còn dưới 3 nguyên liệu,ing_dui_ga
+cookyweb_268,Gà Nướng Muối Ớt,còn dưới 3 nguyên liệu,ing_dui_ga ing_ngo_tay
 cookyweb_272,Bánh Tét/ Bánh Chưng Chiên,còn dưới 3 nguyên liệu,ing_dau_an ing_nuoc_tuong
 cookyweb_277,Ngô Chiên Bơ,còn dưới 3 nguyên liệu,ing_trung_ga
 cookyweb_283,Pudding Milo,còn dưới 3 nguyên liệu,
@@ -75,15 +72,13 @@ cookyweb_502,Nhân Bánh Trung Thu,còn dưới 3 nguyên liệu,ing_chanh ing_d
 cookyweb_506,Súp Bắp Gà,trùng nguyên liệu với cookyweb_461,ing_bap ing_bot_bap ing_hanh_la ing_nam_dui_ga ing_ngo_ri ing_thit_ga ing_trung_cut ing_trung_ga
 cookyweb_515,Hạt Sen Xóc Muối (Rang Muối),còn dưới 3 nguyên liệu,ing_muoi
 cookyweb_526,Bánh Flan Bí Đỏ - Khoai Lang,còn dưới 3 nguyên liệu,ing_trung_ga
-cookyweb_527,Bánh Bò Thốt Nốt,còn dưới 3 nguyên liệu,ing_bot_nang ing_nuoc_cot_dua
-cookyweb_582,Cà Phê Sầu Riêng,còn dưới 3 nguyên liệu,ing_sua_dac
+cookyweb_582,Cà Phê Sầu Riêng,còn dưới 3 nguyên liệu,ing_sau_rieng ing_sua_dac
 cookyweb_596,Nước Mát Long Nhãn,còn dưới 3 nguyên liệu,ing_duong_nau ing_duong_phen
 cookyweb_601,Nước Detox Hỗ Trợ Giảm Cân Mùa Hè,còn dưới 3 nguyên liệu,ing_chanh ing_dua_hau
 cookyweb_602,Sandwich Phô Mai Trứng,còn dưới 3 nguyên liệu,ing_trung_ga
 cookyweb_603,Cari,còn dưới 3 nguyên liệu,ing_xuong_heo
-cookyweb_604,Nước Giải Khát Tắc Bì,còn dưới 3 nguyên liệu,ing_chanh ing_duong
 cookyweb_612,Nước Uống Dâu Tằm,còn dưới 3 nguyên liệu,ing_duong_phen ing_mat_ong
-cookyweb_615,Soda Chanh Muối,còn dưới 3 nguyên liệu,
+cookyweb_615,Soda Chanh Muối,còn dưới 3 nguyên liệu,ing_nuoc_duong
 cookyweb_617,Bún Xào Chay,còn dưới 3 nguyên liệu,ing_bun ing_nuoc_tuong
 cookyweb_623,Nước Chanh Yakult Mát Lạnh Ngày Hè,còn dưới 3 nguyên liệu,ing_chanh ing_mat_ong
 cookyweb_624,Trà Vải Ngâm,còn dưới 3 nguyên liệu,ing_duong
@@ -107,9 +102,9 @@ cookyweb_702,Bánh Tôm Mẹ Làm,còn dưới 3 nguyên liệu,ing_bot_mi ing_t
 cookyweb_704,Gà Nướng Lá Mắc Mật,còn dưới 3 nguyên liệu,ing_thit_ga ing_toi
 cookyweb_708,Bánh Bao Lá Dứa Nhân Thịt,còn dưới 3 nguyên liệu,
 cookyweb_715,Sữa Bắp,còn dưới 3 nguyên liệu,ing_bap ing_sua_dac
-cookyweb_719,Cappuchino DừA Foam SữA Tươi Và ThạCh Cà Phê,còn dưới 3 nguyên liệu,ing_nuoc_cot_dua
+cookyweb_719,Cappuchino DừA Foam SữA Tươi Và ThạCh Cà Phê,còn dưới 3 nguyên liệu,ing_nuoc_cot_dua ing_nuoc_duong
 cookyweb_720,Sữa Hạt Chia,còn dưới 3 nguyên liệu,ing_sua_tuoi
-cookyweb_723,Panna Cotta Chanh Dây,còn dưới 3 nguyên liệu,
+cookyweb_723,Panna Cotta Chanh Dây,còn dưới 3 nguyên liệu,ing_chanh_day
 cookyweb_727,Xôi Trứng Ruốc,còn dưới 3 nguyên liệu,ing_trung_ga
 cookyweb_728,Bánh Tai Heo,trùng nguyên liệu với cookyweb_31,ing_bo_lat ing_bot_mi ing_duong ing_muoi ing_sua_tuoi ing_trung_ga
 cookyweb_729,Chân Giò Hầm Thuốc Bắc,còn dưới 3 nguyên liệu,ing_nuoc_dua_tuoi
@@ -159,7 +154,6 @@ cookyweb_1171,Thạch Sắn Dây Trà Xanh,còn dưới 3 nguyên liệu,ing_duo
 cookyweb_1175,Chè Dưỡng Nhan Hạt Chia,còn dưới 3 nguyên liệu,ing_duong_phen
 cookyweb_1179,Tim Heo Luộc Sạch Thơm,còn dưới 3 nguyên liệu,ing_muoi ing_ruou_trang
 cookyweb_1190,Hồng Treo Gió,còn dưới 3 nguyên liệu,ing_ruou_trang
-cookyweb_1192,Smoothie Thanh Long Đỏ Nhiệt Đới,còn dưới 3 nguyên liệu,ing_chuoi
 cookyweb_1234,Chè Đậu Xanh Nguyên Vỏ,còn dưới 3 nguyên liệu,ing_dau_xanh ing_duong_phen
 cookyweb_1248,Tắc Muối,còn dưới 3 nguyên liệu,ing_muoi ing_tac
 cookyweb_1250,Ốc Móng Tay Hấp Sả Ớt,còn dưới 3 nguyên liệu,ing_ot ing_sa
@@ -182,27 +176,25 @@ cookyweb_1433,Kem Phô Mai - Milk Foam,còn dưới 3 nguyên liệu,ing_muoi in
 cookyweb_1442,Bánh Flan Bằng Lò Vi Sóng,trùng nguyên liệu với cookyweb_758,ing_duong ing_sua_dac ing_sua_tuoi ing_trung_ga
 cookyweb_1457,Nước Táo Đỏ Giải Nhiệt,còn dưới 3 nguyên liệu,ing_duong_phen ing_tao
 cookyweb_1464,Bánh Hỏi,còn dưới 3 nguyên liệu,ing_gao ing_muoi
-cookyweb_1482,Bia Úp Ngược,còn dưới 3 nguyên liệu,ing_chanh
+cookyweb_1482,Bia Úp Ngược,còn dưới 3 nguyên liệu,ing_chanh ing_kiwi
 cookyweb_1484,Sinh Tố Sữa Thanh Long,còn dưới 3 nguyên liệu,ing_duong ing_sua_dac
 cookyweb_1486,Tự Làm Nước Ép Lựu,còn dưới 3 nguyên liệu,
-cookyweb_1503,Chè Lam Cho Mâm Cúng Ngày Tết,trùng nguyên liệu với cookyweb_75,ing_dau_phong ing_gung ing_muoi
 cookyweb_1512,Sữa Đặc Homemade Cooky,còn dưới 3 nguyên liệu,ing_duong ing_sua_tuoi
 cookyweb_1515,Tự Làm Tôm Khô Cho Ngày Tết,còn dưới 3 nguyên liệu,ing_muoi ing_tom
 cookyweb_1516,Bánh Tét Chữ,trùng nguyên liệu với cookyweb_1028,ing_dau_xanh ing_duong ing_gao_nep ing_muoi ing_nuoc_cot_dua
 cookyweb_1524,Sườn Nướng Kiểu Hàn Quốc,còn dưới 3 nguyên liệu,ing_dau_an ing_suon_heo
-cookyweb_1550,Bánh Tét Chay 3 Màu,trùng nguyên liệu với cookyweb_1028,ing_dau_xanh ing_duong ing_gao_nep ing_muoi ing_nuoc_cot_dua
 cookyweb_1557,Trà Tắc Thơm Mát,còn dưới 3 nguyên liệu,ing_mat_ong ing_tac
 cookyweb_1581,Mứt Ổi Ngày Tết,trùng nguyên liệu với cookyweb_1033,ing_chanh ing_duong ing_muoi
 cookyweb_1584,Chè Hạt Sen Táo Tàu,còn dưới 3 nguyên liệu,ing_duong ing_hat_sen
 cookyweb_1588,Tự Làm Mứt Táo Tại Nhà,còn dưới 3 nguyên liệu,ing_duong_nau ing_tao
 cookyweb_1591,Làm Mứt Xoài Dẻo,còn dưới 3 nguyên liệu,ing_duong ing_xoai
 cookyweb_1592,Mứt Bí Đao Tự Làm Tại Nhà,còn dưới 3 nguyên liệu,ing_bi_dao ing_duong
-cookyweb_1596,Mứt Dừa Vị Chanh Dây,còn dưới 3 nguyên liệu,ing_duong
+cookyweb_1596,Mứt Dừa Vị Chanh Dây,còn dưới 3 nguyên liệu,ing_chanh_day ing_duong
 cookyweb_1598,Mứt Dừa Gấc,còn dưới 3 nguyên liệu,ing_duong ing_ruou_trang
 cookyweb_1600,Mứt Dâu Tây Sấy Dẻo,còn dưới 3 nguyên liệu,ing_dau_tay ing_duong
 cookyweb_1619,Sung Muối Xổi,trùng nguyên liệu với cookyweb_426,ing_duong ing_giam ing_muoi ing_ot ing_toi
 cookyweb_1625,Mứt Dừa Vị Trà Xanh,còn dưới 3 nguyên liệu,ing_bot_tra_xanh ing_duong
-cookyweb_1626,Mứt Dừa Vị Lá Dứa,còn dưới 3 nguyên liệu,ing_duong
+cookyweb_1626,Mứt Dừa Vị Lá Dứa,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_la_dua
 cookyweb_1627,Hạt Dẻ Rang Bơ,còn dưới 3 nguyên liệu,ing_bo_lat
 cookyweb_1634,Sữa Đá Chanh,trùng nguyên liệu với cookyweb_671,ing_chanh ing_duong ing_sua_dac
 cookyweb_1647,Trứng Gà Ngâm Mật Ong,còn dưới 3 nguyên liệu,ing_mat_ong ing_trung_ga
@@ -211,7 +203,7 @@ cookyweb_1665,Sữa Bắp Nữ Hoàng,còn dưới 3 nguyên liệu,ing_sua_dac 
 cookyweb_1697,Cóc Dầm Muối Ớt,trùng nguyên liệu với cookyweb_231,ing_duong ing_muoi ing_ot_bot
 cookyweb_1704,Tôm Luộc,còn dưới 3 nguyên liệu,ing_muoi ing_tom
 cookyweb_1707,Mứt Măng Cụt,còn dưới 3 nguyên liệu,ing_duong
-cookyweb_1717,Trà Túi Lọc Chanh Dây,còn dưới 3 nguyên liệu,ing_mat_ong
+cookyweb_1717,Trà Túi Lọc Chanh Dây,còn dưới 3 nguyên liệu,ing_chanh_day ing_mat_ong
 cookyweb_1722,Nước Chanh Xí Muội,còn dưới 3 nguyên liệu,ing_duong ing_mat_ong
 cookyweb_1727,Làm Đậu Hũ Non Tại Nhà,còn dưới 3 nguyên liệu,
 cookyweb_1736,Latte Cà Phê,còn dưới 3 nguyên liệu,ing_sua_dac ing_sua_tuoi
@@ -222,7 +214,6 @@ cookyweb_1759,Sữa Chua Uống,trùng nguyên liệu với cookyweb_178,ing_sua
 cookyweb_1779,3 Cách Ngâm Hồng Giòn,còn dưới 3 nguyên liệu,ing_tao
 cookyweb_1796,Sò Lông Xào Sả Ớt,trùng nguyên liệu với cookyweb_821,ing_hanh_tim ing_ot ing_sa ing_toi
 cookyweb_1812,Bánh Ngải,còn dưới 3 nguyên liệu,ing_dau_phong ing_hat_me
-cookyweb_1815,Thịt Bò Viên Thơm Ngon,còn dưới 3 nguyên liệu,ing_mo_heo ing_muoi
 cookyweb_1828,Bánh Dừa Nạo Sấy Kiểu Mới,còn dưới 3 nguyên liệu,ing_dua_nao ing_sua_dac
 cookyweb_1840,Bánh Gạo Lắc Phô Mai,còn dưới 3 nguyên liệu,ing_dau_an ing_tuong_ot
 cookyweb_1844,Cà Bát Om Nước Mắm,trùng nguyên liệu với cookyweb_533,ing_duong ing_nuoc_mam ing_ot ing_toi
@@ -246,7 +237,7 @@ cookyweb_2002,Nước Ép Thanh Long Đỏ,còn dưới 3 nguyên liệu,ing_duo
 cookyweb_2004,Trà Hoa Atiso Đỏ Thanh Mát,còn dưới 3 nguyên liệu,ing_mat_ong
 cookyweb_2021,Bánh Da Lợn Cuộn,trùng nguyên liệu với cookyweb_433,ing_bot_gao ing_bot_nang ing_dau_xanh ing_duong ing_la_dua ing_nuoc_cot_dua
 cookyweb_2029,Óc Heo Chưng Bí Đỏ Cho Bé,còn dưới 3 nguyên liệu,ing_bi_do ing_hanh_la
-cookyweb_2030,Smoothie Bowl Thanh Long Chuối,còn dưới 3 nguyên liệu,ing_chuoi
+cookyweb_2030,Smoothie Bowl Thanh Long Chuối,còn dưới 3 nguyên liệu,ing_chuoi ing_hanh_nhan
 cookyweb_2032,Trứng Chiên Cà Chua Ngon Cơm,còn dưới 3 nguyên liệu,ing_ca_chua ing_trung_ga
 cookyweb_2037,Màu Dầu Điều,còn dưới 3 nguyên liệu,ing_dau_an ing_hat_dieu
 cookyweb_2086,Mứt Dừa Vị Cafe Và Sữa,còn dưới 3 nguyên liệu,ing_duong ing_sua_dac
@@ -257,7 +248,7 @@ cookyweb_2110,Bánh Cốm Đậu Xanh,còn dưới 3 nguyên liệu,ing_dau_xanh
 cookyweb_2112,Hành Phi Nhà Làm,còn dưới 3 nguyên liệu,ing_dau_an ing_hanh_tim
 cookyweb_2113,Bánh Chuối Xanh Chiên,còn dưới 3 nguyên liệu,ing_chuoi ing_dau_an
 cookyweb_2151,Bánh Chưng Chiên,còn dưới 3 nguyên liệu,ing_dau_an ing_tuong_ot
-cookyweb_2156,Bánh Chocopie,còn dưới 3 nguyên liệu,ing_chocolate_den
+cookyweb_2156,Bánh Chocopie,còn dưới 3 nguyên liệu,ing_banh_quy ing_chocolate_den
 cookyweb_2165,Trà Bông Cúc Táo Đỏ Kỷ Tử,còn dưới 3 nguyên liệu,ing_duong_phen ing_tao
 cookyweb_2171,Mứt Vỏ Trái Bưởi Dẻo,còn dưới 3 nguyên liệu,ing_duong ing_muoi
 cookyweb_2200,Sâm Bông Cúc Nhãn Nhục,còn dưới 3 nguyên liệu,ing_duong_phen
@@ -268,7 +259,6 @@ cookyweb_2299,Sữa Đậu Nành Và Đậu Phụ,còn dưới 3 nguyên liệu,
 cookyweb_2308,Detox Dưa Hấu Và Dưa Leo,còn dưới 3 nguyên liệu,ing_dua_hau ing_dua_leo
 cookyweb_2320,Vải Ngâm Đường,còn dưới 3 nguyên liệu,ing_duong_phen ing_la_dua
 cookyweb_2327,Bánh Bỏng Gạo Hình Trái Tim,còn dưới 3 nguyên liệu,ing_bo_lat
-cookyweb_2328,Bánh Bò Thốt Nốt,còn dưới 3 nguyên liệu,ing_dua_nao ing_gao
 cookyweb_2332,Bánh Bò Men Nâu,trùng nguyên liệu với cookyweb_1409,ing_bot_gao ing_bot_nang ing_duong ing_men_no ing_nuoc_cot_dua ing_vani
 cookyweb_2337,Bánh Bò Hấp Sữa Tươi,trùng nguyên liệu với cookyweb_1869,ing_bo_lat ing_bot_mi ing_dau_an ing_duong ing_men_no ing_muoi ing_sua_tuoi ing_trung_ga
 cookyweb_2344,Bánh Bông Lan Cacao,trùng nguyên liệu với cookyweb_2090,ing_bo_lat ing_bot_cacao ing_bot_mi ing_duong_bot ing_trung_ga
@@ -287,11 +277,10 @@ cookyweb_2476,Chế Biến Xúc Xích Việt Xông Khói,còn dưới 3 nguyên 
 cookyweb_2477,3 Cách Chế Biến Đùi Gà Tây Xông Khói,còn dưới 3 nguyên liệu,ing_dau_an ing_dui_ga
 cookyweb_2487,Detox Cam Dưa Leo,còn dưới 3 nguyên liệu,ing_cam ing_dua_leo
 cookyweb_2489,Xôi Bắp Chiên Chà Bông Mỡ Hành,còn dưới 3 nguyên liệu,ing_dau_an ing_hanh_la
-cookyweb_2492,Bánh Trung Thu Không Nhân,còn dưới 3 nguyên liệu,ing_bot_mi ing_dau_an
 cookyweb_2524,Mứt Dâu Tằm,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_cot_chanh
 cookyweb_2533,Bánh Bao Chiên,trùng nguyên liệu với cookyweb_2440,ing_bot_mi ing_bot_no ing_dau_an ing_duong ing_men_no ing_muoi
-cookyweb_2535,Mứt Dừa Lá Dứa,còn dưới 3 nguyên liệu,ing_duong
-cookyweb_2555,Siro Chanh Dây,còn dưới 3 nguyên liệu,ing_duong
+cookyweb_2535,Mứt Dừa Lá Dứa,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_la_dua
+cookyweb_2555,Siro Chanh Dây,còn dưới 3 nguyên liệu,ing_chanh_day ing_duong
 cookyweb_2558,Khoai Lang Sấy Dẻo,còn dưới 3 nguyên liệu,ing_khoai_lang
 cookyweb_2565,Siro Dâu Tằm,còn dưới 3 nguyên liệu,ing_duong
 cookyweb_2608,Mứt Rau Câu,còn dưới 3 nguyên liệu,ing_bot_rau_cau ing_duong
@@ -324,9 +313,8 @@ cookyweb_2854,Rau Câu Dừa Non,còn dưới 3 nguyên liệu,ing_bot_rau_cau i
 cookyweb_2859,Mứt Cùi Bưởi,còn dưới 3 nguyên liệu,ing_duong ing_duong_bot
 cookyweb_2863,Mứt Mãng Cầu,còn dưới 3 nguyên liệu,ing_duong ing_vani
 cookyweb_2866,Cơm Rượu Nếp Cẩm,còn dưới 3 nguyên liệu,
-cookyweb_2871,Xôi Lá Cẩm,trùng nguyên liệu với cookyweb_2783,ing_dua_nao ing_duong ing_gao_nep ing_hat_me ing_muoi ing_nuoc_cot_dua
 cookyweb_2876,Mứt Mận,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_cot_chanh
-cookyweb_2878,Nước Uống Chanh Dây,còn dưới 3 nguyên liệu,ing_duong
+cookyweb_2878,Nước Uống Chanh Dây,còn dưới 3 nguyên liệu,ing_chanh_day ing_duong
 cookyweb_2896,Sa Kê Chiên Bột,trùng nguyên liệu với cookyweb_1801,ing_bot_mi ing_dau_an ing_duong ing_muoi
 cookyweb_2898,Lá Bạc Hà Ngâm Rượu,còn dưới 3 nguyên liệu,ing_bac_ha
 cookyweb_2915,Trà Bạc Hà,còn dưới 3 nguyên liệu,ing_bac_ha ing_duong
@@ -338,30 +326,24 @@ cookyweb_2946,Mứt Dừa Màu Lá Dứa,còn dưới 3 nguyên liệu,ing_duong
 cookyweb_2947,Sâm Bí Đao Đường Phèn,trùng nguyên liệu với cookyweb_2223,ing_bi_dao ing_duong_phen ing_la_dua
 cookyweb_2958,Mứt Củ Gừng,trùng nguyên liệu với cookyweb_539,ing_duong ing_gung ing_muoi
 cookyweb_2966,Bánh Trứng KFC,trùng nguyên liệu với cookyweb_31,ing_bo_lat ing_bot_mi ing_duong ing_muoi ing_sua_tuoi ing_trung_ga
-cookyweb_2970,Trà Chanh Dây,còn dưới 3 nguyên liệu,ing_duong
+cookyweb_2970,Trà Chanh Dây,còn dưới 3 nguyên liệu,ing_chanh_day ing_duong
 cookyweb_2974,Đá Bào Chanh Tuyết,còn dưới 3 nguyên liệu,ing_chanh ing_duong
 cookyweb_2984,Sinh Tố Đá Bào,còn dưới 3 nguyên liệu,
 cookyweb_2994,Kem Cam,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_cot_chanh
-cookyweb_3007,Soda Chanh Dây,còn dưới 3 nguyên liệu,ing_bac_ha ing_duong
 cookyweb_3017,Trà Đào Tươi,còn dưới 3 nguyên liệu,ing_duong
 cookyweb_3038,Si Rô Dâu,còn dưới 3 nguyên liệu,ing_dau_tay ing_duong
 cookyweb_3049,Nước Đậu Đen Rang,còn dưới 3 nguyên liệu,ing_dau_den ing_duong
 cookyweb_3056,Trà Bưởi Với Mật Ong,trùng nguyên liệu với cookyweb_2853,ing_duong_phen ing_mat_ong ing_muoi
 cookyweb_3077,Snack Chuối Xanh Chiên,còn dưới 3 nguyên liệu,ing_chuoi ing_muoi
 cookyweb_3081,Mít Sấy Khô,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_cot_chanh
-cookyweb_3088,Kem Bơ Sầu Riêng,còn dưới 3 nguyên liệu,ing_bo_lat ing_sua_dac
-cookyweb_3122,Chanh Dây Dầm Đá,còn dưới 3 nguyên liệu,ing_duong ing_muoi
 cookyweb_3127,Bánh Mì Đen,trùng nguyên liệu với cookyweb_2867,ing_bo_lat ing_bot_cacao ing_bot_mi ing_duong ing_men_no ing_muoi ing_sua_tuoi
-cookyweb_3129,Cocktail Dâu Tằm,còn dưới 3 nguyên liệu,ing_chanh ing_nuoc_cot_chanh
 cookyweb_3145,Kem Đá Bào Dưa Lưới,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_cot_chanh
 cookyweb_3175,Bánh Bông Lan Nướng,trùng nguyên liệu với cookyweb_2201,ing_bo_lat ing_bot_mi ing_duong ing_muoi ing_trung_ga
-cookyweb_3178,Kiwi Nhúng Chocolate,còn dưới 3 nguyên liệu,ing_chocolate_den ing_nuoc_cot_dua
 cookyweb_3197,Rau Câu Thanh Long Ruột Xanh,trùng nguyên liệu với cookyweb_2218,ing_bot_rau_cau ing_duong ing_la_dua
-cookyweb_3228,Nước Tương Bơ Đậu Phộng Chấm Gỏi Cuốn,còn dưới 3 nguyên liệu,ing_nuoc_tuong ing_ot
-cookyweb_3229,Sữa Hạnh Nhân,còn dưới 3 nguyên liệu,ing_duong
+cookyweb_3229,Sữa Hạnh Nhân,còn dưới 3 nguyên liệu,ing_duong ing_hanh_nhan
 cookyweb_3233,Mứt Khoai Lang Khô,trùng nguyên liệu với cookyweb_3028,ing_duong ing_khoai_lang ing_muoi ing_vani
 cookyweb_3236,Rau Câu Cam Mát Ngọt,còn dưới 3 nguyên liệu,ing_bot_rau_cau ing_duong
-cookyweb_3241,Mocktail Trái Cây,còn dưới 3 nguyên liệu,
+cookyweb_3241,Mocktail Trái Cây,còn dưới 3 nguyên liệu,ing_kiwi
 cookyweb_3248,Kem Trà Sữa Trân Châu Đường Đen,còn dưới 3 nguyên liệu,ing_kem_whipping ing_sua_dac
 cookyweb_3265,Nước Ép Cà Rốt,còn dưới 3 nguyên liệu,ing_ca_rot ing_duong
 cookyweb_3284,Pudding Sữa Dâu,còn dưới 3 nguyên liệu,ing_gelatine ing_sua_tuoi
@@ -371,12 +353,10 @@ cookyweb_3297,Siro Dâu Handmade,còn dưới 3 nguyên liệu,ing_dau_tay ing_d
 cookyweb_3302,Kem Trứng Cà Phê,còn dưới 3 nguyên liệu,ing_sua_dac ing_trung_ga
 cookyweb_3333,Latte Ngũ Cốc,còn dưới 3 nguyên liệu,ing_mat_ong ing_sua_tuoi
 cookyweb_3371,Trà Táo Quế Thơm Lừng,trùng nguyên liệu với cookyweb_3303,ing_duong ing_que ing_tao
-cookyweb_3375,Sinh Tố Xoài Kiwi,còn dưới 3 nguyên liệu,ing_duong ing_xoai
 cookyweb_3379,Trà Đào Tươi Ướp Hoa Hồng,còn dưới 3 nguyên liệu,ing_duong_phen
 cookyweb_3402,"Nước Ép Lê, Cà Rốt Và Quýt",còn dưới 3 nguyên liệu,ing_ca_rot ing_duong
 cookyweb_3403,Pudding Xoài Hạt É,còn dưới 3 nguyên liệu,ing_nuoc_cot_dua ing_xoai
 cookyweb_3420,Milo Sinh Tố Dừa,còn dưới 3 nguyên liệu,ing_sua_dac ing_sua_tuoi
-cookyweb_3425,Rau Câu Kiwi Ngọt Mát,còn dưới 3 nguyên liệu,ing_duong ing_gelatine
 cookyweb_3439,Sấu Ngâm Giòn,trùng nguyên liệu với cookyweb_539,ing_duong ing_gung ing_muoi
 cookyweb_3462,Kẹo Lê Dẻo Thơm,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_cot_chanh
 cookyweb_3466,Nước Mía Nấu Củ Năng,còn dưới 3 nguyên liệu,ing_cu_nang ing_duong_phen
@@ -385,14 +365,11 @@ cookyweb_3506,Rau Câu Trà Xanh,còn dưới 3 nguyên liệu,ing_bot_rau_cau i
 cookyweb_3507,Đá Bào Chuối,còn dưới 3 nguyên liệu,ing_chuoi ing_sua_tuoi
 cookyweb_3547,Váng Sữa Cho Bé,còn dưới 3 nguyên liệu,ing_bot_bap ing_sua_tuoi
 cookyweb_3557,Sữa Bắp Thơm Ngon,trùng nguyên liệu với cookyweb_749,ing_bap ing_duong ing_sua_tuoi
-cookyweb_3558,Chè Kiwi,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_cot_chanh
-cookyweb_3559,Sữa Hạnh Nhân Béo Thơm,còn dưới 3 nguyên liệu,ing_duong
+cookyweb_3559,Sữa Hạnh Nhân Béo Thơm,còn dưới 3 nguyên liệu,ing_duong ing_hanh_nhan
 cookyweb_3569,Làm Ổi Dầm Xí Muội,còn dưới 3 nguyên liệu,ing_ot_bot ing_tao
 cookyweb_3572,Kem Sữa Chua Dưa Hấu Vàng,trùng nguyên liệu với cookyweb_2562,ing_dua_hau ing_duong ing_sua_chua
 cookyweb_3582,Kem Vani Mít,trùng nguyên liệu với cookyweb_2960,ing_duong ing_kem_whipping ing_sua_tuoi ing_trung_ga ing_vani
-cookyweb_3583,Dâu Nhồi Phô Mai Tươi Ngon,trùng nguyên liệu với cookyweb_3292,ing_dau_tay ing_duong ing_kem_pho_mai ing_vani
 cookyweb_3588,Thạch Bưởi Đào,còn dưới 3 nguyên liệu,ing_duong ing_gelatine
-cookyweb_3616,Chè Đậu Xanh,trùng nguyên liệu với cookyweb_211,ing_dau_xanh ing_duong ing_muoi ing_nuoc_cot_dua
 cookyweb_3635,Hành Tím Phi,còn dưới 3 nguyên liệu,ing_dau_an ing_hanh_tim
 cookyweb_3648,Thạch Thanh Long Ruột Đỏ,còn dưới 3 nguyên liệu,ing_gelatine ing_nuoc_cot_dua
 cookyweb_3655,Kẹo Mút Bằng Bánh Oreo,còn dưới 3 nguyên liệu,
@@ -402,7 +379,7 @@ cookyweb_3680,Nước Atiso Lá Dứa,còn dưới 3 nguyên liệu,ing_duong_ph
 cookyweb_3689,Cookies Đá Xay,còn dưới 3 nguyên liệu,ing_sua_dac ing_sua_tuoi
 cookyweb_3709,Espresso Vị Chocolate,còn dưới 3 nguyên liệu,ing_bot_cacao ing_kem_whipping
 cookyweb_3712,Tôm Tươi Chiên Giòn,trùng nguyên liệu với cookyweb_1297,ing_bot_mi ing_bot_no ing_dau_an ing_muoi ing_tom ing_trung_ga
-cookyweb_3716,Rau Câu Kiwi Trong Suốt,còn dưới 3 nguyên liệu,ing_duong ing_gelatine
+cookyweb_3716,Rau Câu Kiwi Trong Suốt,trùng nguyên liệu với cookyweb_3425,ing_duong ing_gelatine ing_kiwi
 cookyweb_3729,Chè Khoai Táo Đỏ,còn dưới 3 nguyên liệu,ing_duong_phen ing_khoai_lang
 cookyweb_3739,Chè Bạch Quả Hoa Cúc,còn dưới 3 nguyên liệu,ing_duong
 cookyweb_3750,Cà Na Ngâm Chua Ngọt,còn dưới 3 nguyên liệu,ing_duong_phen ing_muoi
@@ -410,17 +387,15 @@ cookyweb_3772,Kem Bắp Rang,còn dưới 3 nguyên liệu,ing_dau_phong ing_sua
 cookyweb_3777,Kem Cherry Chanh,còn dưới 3 nguyên liệu,ing_duong ing_nuoc_cot_chanh
 cookyweb_3790,Sinh Tố Trái Hồng,còn dưới 3 nguyên liệu,ing_mat_ong ing_sua_chua
 cookyweb_3793,Bánh Mì Rim Bơ Đường,còn dưới 3 nguyên liệu,ing_banh_mi ing_duong
-cookyweb_3802,Cà Rem Trái Cây,còn dưới 3 nguyên liệu,ing_cam
+cookyweb_3802,Cà Rem Trái Cây,còn dưới 3 nguyên liệu,ing_cam ing_kiwi
 cookyweb_3842,Thạch Sữa Hương Dâu,trùng nguyên liệu với cookyweb_819,ing_bot_rau_cau ing_duong ing_sua_tuoi
 cookyweb_3853,Trà Sữa Đào,còn dưới 3 nguyên liệu,ing_sua_dac
-cookyweb_3855,Chè Đậu Xanh Nước Cốt Dừa,trùng nguyên liệu với cookyweb_211,ing_dau_xanh ing_duong ing_muoi ing_nuoc_cot_dua
+cookyweb_3855,Chè Đậu Xanh Nước Cốt Dừa,trùng nguyên liệu với cookyweb_3616,ing_dau_xanh ing_duong ing_muoi ing_nuoc_cot_dua
 cookyweb_3861,Chè Vải Bọc Hạt Sen,còn dưới 3 nguyên liệu,ing_hat_sen
 cookyweb_3863,Trà Mật Ong Chống Ho Ngày Lạnh,còn dưới 3 nguyên liệu,ing_gung ing_mat_ong
 cookyweb_3868,Kem Cam Cực Dễ Mà Ngon,còn dưới 3 nguyên liệu,ing_duong ing_kem_whipping
 cookyweb_3870,Tôm Sông Um Trái Dừa,còn dưới 3 nguyên liệu,ing_tom
-cookyweb_3872,Mocktail Dâu Tây,còn dưới 3 nguyên liệu,ing_dau_tay ing_nuoc_cot_chanh
-cookyweb_3913,Bánh Lá Dứa Nướng,trùng nguyên liệu với cookyweb_31,ing_bo_lat ing_bot_mi ing_duong ing_muoi ing_sua_tuoi ing_trung_ga
-cookyweb_3917,Sữa Hạnh Nhân Bỗ Dưỡng,còn dưới 3 nguyên liệu,ing_duong
+cookyweb_3917,Sữa Hạnh Nhân Bỗ Dưỡng,còn dưới 3 nguyên liệu,ing_duong ing_hanh_nhan
 cookyweb_3919,Càng Ghẹ Rang Muối Kéo Sợi,trùng nguyên liệu với cookyweb_231,ing_duong ing_muoi ing_ot_bot
 cookyweb_3925,Nước Nha Đam Mủ Trôm Hạt É,còn dưới 3 nguyên liệu,ing_duong_phen ing_la_dua
 cookyweb_3930,Bánh Gạo Chiên Lắc Phô Mai,còn dưới 3 nguyên liệu,ing_dau_an
@@ -432,43 +407,36 @@ cookyweb_3952,Kem Vani Mịn Dẻo,còn dưới 3 nguyên liệu,ing_sua_dac ing
 cookyweb_3963,Bánh Mì Sữa Tươi,trùng nguyên liệu với cookyweb_1869,ing_bo_lat ing_bot_mi ing_dau_an ing_duong ing_men_no ing_muoi ing_sua_tuoi ing_trung_ga
 cookyweb_3972,Cupcake Hình Cây Thông Noel,còn dưới 3 nguyên liệu,ing_duong_bot
 cookyweb_3976,Chả Lá Lốt Cuộn Thịt Băm,trùng nguyên liệu với cookyweb_1424,ing_dau_an ing_hat_nem ing_la_lot ing_muoi ing_thit_heo_xay ing_tieu ing_trung_ga
-cookyweb_3985,Sinh Tố Chuối Cacao,còn dưới 3 nguyên liệu,ing_chuoi ing_sua_tuoi
 cookyweb_4001,Hạt Dẻ Rang Muối,còn dưới 3 nguyên liệu,ing_muoi
 cookyweb_4002,Bánh Bao Gạo Lứt,trùng nguyên liệu với cookyweb_2428,ing_bot_mi ing_duong_nau ing_men_no
 cookyweb_4024,Bánh Dẻo Kẹo Mút,còn dưới 3 nguyên liệu,ing_duong
-cookyweb_4026,Trà Vị Chanh Nestea Việt Quốc,còn dưới 3 nguyên liệu,ing_bac_ha ing_chanh
 cookyweb_4041,Chè Hạt Sen Đậu Ngự,trùng nguyên liệu với cookyweb_3980,ing_duong_phen ing_hat_sen ing_vani
 cookyweb_4050,Cơm Hấp Lá Sen Bằng Lò Vi Sóng,trùng nguyên liệu với cookyweb_2588,ing_ca_rot ing_dau_an ing_dau_ha_lan ing_duong ing_gao ing_hat_nem ing_hat_sen ing_lap_xuong ing_muoi ing_nam_huong ing_toi ing_tom_kho
 cookyweb_4060,Yaourt Homemade,trùng nguyên liệu với cookyweb_178,ing_sua_chua ing_sua_dac ing_sua_tuoi
 cookyweb_4069,Kem Sữa Chua Mãng Cầu,trùng nguyên liệu với cookyweb_2689,ing_duong ing_sua_chua ing_sua_dac ing_sua_tuoi
 cookyweb_4080,Chè Đào Hoa Nhài,còn dưới 3 nguyên liệu,ing_duong_nau
 cookyweb_4099,Mứt Lê,trùng nguyên liệu với cookyweb_1597,ing_duong ing_mat_ong ing_nuoc_cot_chanh
-cookyweb_4126,Sữa Chua 3 Tầng Đẹp Mắt,còn dưới 3 nguyên liệu,ing_sua_chua ing_xoai
 cookyweb_4130,Nước Ép Cóc Bằng Máy Xay Sinh Tố,còn dưới 3 nguyên liệu,ing_duong ing_muoi
 cookyweb_4131,Đậu Bắp Nhồi Chả Cá,còn dưới 3 nguyên liệu,ing_dau_bap ing_trung_ga
 cookyweb_4133,Mứt Cà Chua Dẻo,còn dưới 3 nguyên liệu,ing_ca_chua ing_duong
 cookyweb_4148,Chuối Nướng,còn dưới 3 nguyên liệu,ing_chuoi
 cookyweb_4154,Bánh Há Cảo Chuối,còn dưới 3 nguyên liệu,ing_chuoi
 cookyweb_4177,Làm Cupcake Chỉ Trong 5 Phút,trùng nguyên liệu với cookyweb_2016,ing_bot_cacao ing_bot_mi ing_bot_no ing_dau_an ing_duong ing_sua_tuoi ing_trung_ga
-cookyweb_4185,Sữa Chua Chuối Mát Lạnh,còn dưới 3 nguyên liệu,ing_chuoi ing_sua_chua
 cookyweb_4187,Si Rô Lựu,còn dưới 3 nguyên liệu,ing_duong ing_muoi
 cookyweb_4192,Trà Sữa Đen Phúc Long,còn dưới 3 nguyên liệu,ing_sua_dac
 cookyweb_4205,Lưỡi Heo Luộc,còn dưới 3 nguyên liệu,ing_chanh ing_muoi
 cookyweb_4215,Sấu Ngâm Mắm Mặn,trùng nguyên liệu với cookyweb_533,ing_duong ing_nuoc_mam ing_ot ing_toi
 cookyweb_4224,Matcha Cakepop,còn dưới 3 nguyên liệu,ing_kem_whipping
 cookyweb_4237,Dầu Giấm Salad,còn dưới 3 nguyên liệu,ing_dau_olive ing_toi
-cookyweb_4246,Sốt Caramel Đậu Phộng,còn dưới 3 nguyên liệu,ing_duong ing_muoi
 cookyweb_4256,Chè Sen Hấp Lê,còn dưới 3 nguyên liệu,ing_duong ing_hat_sen
 cookyweb_4261,Chè Vải Hạt Sen Và Long Nhãn,còn dưới 3 nguyên liệu,ing_duong_phen ing_hat_sen
 cookyweb_4265,Trà Sữa Nghệ Trân Châu Hoàng Kim,còn dưới 3 nguyên liệu,ing_sua_tuoi
-cookyweb_4273,Bánh Crepes Nhân Mứt Lê,trùng nguyên liệu với cookyweb_2078,ing_bo_lat ing_bot_mi ing_dau_an ing_duong ing_kem_whipping ing_sua_tuoi ing_trung_ga ing_vani
 cookyweb_4286,Bánh Kem Nhện Bằng Chocolate,còn dưới 3 nguyên liệu,ing_chocolate_den ing_kem_whipping
 mnmnweb_0,Bánh rán vị chanh,còn dưới 3 nguyên liệu,ing_chanh ing_hung_lui
 mnmnweb_40,Trà sữa hoa đậu biếc,còn dưới 3 nguyên liệu,
 mnmnweb_45,Pancake khoai lang mật ong,còn dưới 3 nguyên liệu,ing_bo_lat ing_mat_ong
 mnmnweb_77,Khai vị đầu xuân,còn dưới 3 nguyên liệu,ing_thit_nguoi ing_tom_kho
 mnmnweb_138,Lẩu bò chua cay,trùng nguyên liệu với mnmnweb_137,ing_chao ing_giam ing_hat_nem ing_ot ing_que ing_rau_tan_o ing_sa_te ing_thit_bo
-mnmnweb_210,Pancake jambon trứng cút,còn dưới 3 nguyên liệu,ing_trung_cut ing_tuong_ot
 mnmnweb_240,Pancake thanh long đỏ,còn dưới 3 nguyên liệu,
 mnmnweb_244,Bánh rán xúc xích bắp vàng,còn dưới 3 nguyên liệu,ing_ngo_ri
 mnmnweb_299,Kem vị trà Matcha Blendy,còn dưới 3 nguyên liệu,
@@ -481,17 +449,15 @@ mnmnweb_526,Bạch tuộc xào cay kiểu Hàn,trùng nguyên liệu với mnmnw
 mnmnweb_539,Pancake xoài kem tươi,còn dưới 3 nguyên liệu,ing_dau_tay ing_duong_bot
 mnmnweb_549,Cá cuộn Jambon chiên,còn dưới 3 nguyên liệu,ing_chanh ing_dau_an
 mnmnweb_572,Matcha sữa cacao,còn dưới 3 nguyên liệu,ing_bot_cacao ing_sua_tuoi
-mnmnweb_629,Bánh rán xiên que,còn dưới 3 nguyên liệu,ing_dau_tay ing_hung_lui
 mnmnweb_658,Sandwich trứng cút mayonnaise,còn dưới 3 nguyên liệu,ing_banh_mi ing_trung_cut
 mnmnweb_713,Gà chiên bắp phô mai,còn dưới 3 nguyên liệu,ing_bap_non ing_dau_an
-mnmnweb_779,Canh gà nấm mỡ,trùng nguyên liệu với mnmnweb_778,ing_bong_cai_xanh ing_bot_ngot ing_ca_rot ing_dau_an ing_duong ing_gio_song ing_hanh_la ing_hanh_tim ing_muoi ing_nam_mo ing_ngo_ri ing_nuoc_mam ing_tieu
+mnmnweb_779,Canh gà nấm mỡ,trùng nguyên liệu với mnmnweb_778,ing_bong_cai_xanh ing_bot_ngot ing_ca_rot ing_dau_an ing_duong ing_gio_song ing_hanh_la ing_hanh_tim ing_muoi ing_nam_mo ing_ngo_ri ing_nuoc_dung_ga ing_nuoc_mam ing_tieu
 mnmnweb_794,Bánh xèo Nhật Bản,trùng nguyên liệu với mnmnweb_793,ing_bap_cai ing_bot_mi ing_dau_an ing_hat_nem ing_muc ing_tom ing_trung_ga
 mnmnweb_798,Bánh pancake hạt dẻ cười,còn dưới 3 nguyên liệu,ing_hung_lui ing_nuoc_cot_chanh
 mnmnweb_826,Pancake dành dành,còn dưới 3 nguyên liệu,ing_dau_tay ing_nuoc_cot_chanh
 mnmnweb_845,Thịt rang gừng lá chanh,trùng nguyên liệu với cookyweb_2733,ing_duong ing_hanh_tim ing_hat_nem ing_nuoc_mam ing_ot ing_tieu ing_toi
 mnmnweb_894,Pancake hai màu chuối socola,còn dưới 3 nguyên liệu,ing_chuoi ing_kem_whipping
 mnmnweb_981,PANCAKE TIRAMISU,còn dưới 3 nguyên liệu,ing_kem_pho_mai ing_kem_whipping
-mnmnweb_1016,Bánh rán chocolate jelly chanh dây,còn dưới 3 nguyên liệu,ing_dau_tay ing_duong
 mnmnweb_1050,Pancake dứa hạnh nhân,còn dưới 3 nguyên liệu,
 mnmnweb_1054,Trà sữa trân châu đường đen,còn dưới 3 nguyên liệu,ing_sua_tuoi
 mnmnweb_1067,Canape cá hồi xông khói,còn dưới 3 nguyên liệu,ing_banh_mi ing_ca_chua

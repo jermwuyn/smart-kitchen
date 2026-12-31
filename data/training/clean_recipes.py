@@ -41,7 +41,13 @@ GOP_THEM = {
     "nước chanh": "nước cốt chanh",
     "chả cá thác lác": "chả cá",
     "quả bơ": "trái bơ",
+    "tỏi phi": "tỏi",
+    "ớt khô": "ớt",
+    "sốt cà chua": "tương cà",
 }
+
+# Tên quá chung, không rõ là loại nào. Đoán bừa thì model học sai, nên bỏ hẳn.
+QUA_CHUNG = {"rau nêm", "rau thơm", "rau sống", "rau", "hành"}
 
 # Nhiều món ghi số lượng ở ĐẦU: "400 gr thăn bò", "1 quả cà chua". Code đếm tên của T04a cắt
 # từ con số trở đi nên các dòng này bị mất sạch. Ở đây bỏ số ở đầu trước, rồi mới tách tên.
@@ -92,7 +98,7 @@ if __name__ == "__main__":
         ten_mon = " ".join(str(mon[2]).split())
         cac_ma = set()
         for ten in tach_ten_mon(mon[7], bang_ma):
-            if ten in BO_QUA:  # nước, gia vị, n/a...: không phải nguyên liệu cụ thể
+            if ten in BO_QUA or ten in QUA_CHUNG:  # nước, gia vị, rau thơm...: không cụ thể
                 continue
             ma = noi_ma(ten, bang_ma)
             cac_ma.update(ma)
