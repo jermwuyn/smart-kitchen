@@ -1,0 +1,6068 @@
+{
+ "summary": {
+  "task": "photo",
+  "lora": "models/photo_lora",
+  "split": "val",
+  "images": 330,
+  "latency_median_s": 0.5,
+  "latency_max_s": 0.95,
+  "all": {
+   "items": 437,
+   "recall": 0.9085,
+   "precision": 0.9408,
+   "wrong_items": 25
+  },
+  "real_scene": {
+   "items": 175,
+   "recall": 0.8057,
+   "precision": 0.8758,
+   "wrong_items": 20
+  },
+  "single_item": {
+   "items": 262,
+   "recall": 0.9771,
+   "precision": 0.9808,
+   "wrong_items": 5
+  }
+ },
+ "details": [
+  {
+   "image": "lvis/9511",
+   "ok": [],
+   "need": [
+    "ing_chuoi",
+    "ing_kiwi",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.9974339459160253
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.5921854475224466
+    },
+    {
+     "name": "kiwi",
+     "ingredient_id": "ing_kiwi",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.9988643313128687
+    }
+   ]
+  },
+  {
+   "image": "lvis/9768",
+   "ok": [],
+   "need": [
+    "ing_chanh",
+    "ing_chuoi"
+   ],
+   "pred": [
+    {
+     "name": "lime",
+     "ingredient_id": "ing_chanh",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9631127456220574
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.9999663841092601
+    }
+   ]
+  },
+  {
+   "image": "lvis/11527",
+   "ok": [],
+   "need": [
+    "ing_ca_chua",
+    "ing_trung_ga"
+   ],
+   "pred": [
+    {
+     "name": "tomato",
+     "ingredient_id": "ing_ca_chua",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.9103259208795567
+    },
+    {
+     "name": "eggs",
+     "ingredient_id": "ing_trung_ga",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.47784061719402887
+    }
+   ]
+  },
+  {
+   "image": "lvis/26812",
+   "ok": [],
+   "need": [
+    "ing_chuoi",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "lime",
+     "ingredient_id": "ing_chanh",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.541804291995999
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.9996743071173864
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 17.0,
+     "counted": true,
+     "p": 0.9984651556264404
+    }
+   ]
+  },
+  {
+   "image": "lvis/28582",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_xanh",
+    "ing_hanh_la"
+   ],
+   "pred": [
+    {
+     "name": "broccoli",
+     "ingredient_id": "ing_bong_cai_xanh",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.47868244557520556
+    },
+    {
+     "name": "green onion",
+     "ingredient_id": "ing_hanh_la",
+     "quantity": 10.0,
+     "counted": true,
+     "p": 0.867884870564197
+    }
+   ]
+  },
+  {
+   "image": "lvis/38933",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_xanh",
+    "ing_ca_rot",
+    "ing_can_tay",
+    "ing_tao",
+    "ing_xa_lach"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.779902961880434
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 10.0,
+     "counted": true,
+     "p": 0.5696411201686895
+    }
+   ]
+  },
+  {
+   "image": "lvis/42215",
+   "ok": [],
+   "need": [
+    "ing_cam",
+    "ing_chanh"
+   ],
+   "pred": [
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.6509826463479281
+    },
+    {
+     "name": "lime",
+     "ingredient_id": "ing_chanh",
+     "quantity": 8.0,
+     "counted": true,
+     "p": 0.9999816421070834
+    }
+   ]
+  },
+  {
+   "image": "lvis/64779",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_xanh",
+    "ing_ca_rot",
+    "ing_can_tay",
+    "ing_dua_leo"
+   ],
+   "pred": [
+    {
+     "name": "broccoli",
+     "ingredient_id": "ing_bong_cai_xanh",
+     "quantity": 17.0,
+     "counted": true,
+     "p": 0.9799121356815436
+    },
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.9851810998708913
+    },
+    {
+     "name": "celery",
+     "ingredient_id": "ing_can_tay",
+     "quantity": 10.0,
+     "counted": true,
+     "p": 0.9034196857241434
+    }
+   ]
+  },
+  {
+   "image": "lvis/76349",
+   "ok": [],
+   "need": [
+    "ing_cam"
+   ],
+   "pred": [
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.9996759749815745
+    }
+   ]
+  },
+  {
+   "image": "lvis/78827",
+   "ok": [],
+   "need": [
+    "ing_chuoi",
+    "ing_trai_bo"
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.8834420221122989
+    },
+    {
+     "name": "avocado",
+     "ingredient_id": "ing_trai_bo",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.5012588816717126
+    }
+   ]
+  },
+  {
+   "image": "lvis/104355",
+   "ok": [],
+   "need": [
+    "ing_bap",
+    "ing_bong_cai_xanh",
+    "ing_ca_chua",
+    "ing_nam_mo"
+   ],
+   "pred": [
+    {
+     "name": "corn",
+     "ingredient_id": "ing_bap",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9860049860927326
+    },
+    {
+     "name": "button mushroom",
+     "ingredient_id": "ing_nam_mo",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.5974577306136896
+    }
+   ]
+  },
+  {
+   "image": "lvis/107144",
+   "ok": [],
+   "need": [
+    "ing_thit_nguoi"
+   ],
+   "pred": [
+    {
+     "name": "cheese",
+     "ingredient_id": "ing_pho_mai",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.7015195525903013
+    }
+   ]
+  },
+  {
+   "image": "lvis/110493",
+   "ok": [],
+   "need": [
+    "ing_hanh_la",
+    "ing_trung_ga"
+   ],
+   "pred": [
+    {
+     "name": "bread",
+     "ingredient_id": "ing_banh_mi",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.5836959764210592
+    },
+    {
+     "name": "eggs",
+     "ingredient_id": "ing_trung_ga",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.7320800338143404
+    }
+   ]
+  },
+  {
+   "image": "lvis/114259",
+   "ok": [],
+   "need": [
+    "ing_chuoi",
+    "ing_dau_tay",
+    "ing_nho"
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 12.0,
+     "counted": true,
+     "p": 0.7757400664270333
+    },
+    {
+     "name": "strawberry",
+     "ingredient_id": "ing_dau_tay",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.9751851315589762
+    },
+    {
+     "name": "grapes",
+     "ingredient_id": "ing_nho",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.98461255549027
+    },
+    {
+     "name": "cheese",
+     "ingredient_id": "ing_pho_mai",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.9340857353589666
+    }
+   ]
+  },
+  {
+   "image": "lvis/133050",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_can_tay",
+    "ing_hanh_tay"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.978418264718251
+    },
+    {
+     "name": "celery",
+     "ingredient_id": "ing_can_tay",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.9513851170851051
+    }
+   ]
+  },
+  {
+   "image": "lvis/139099",
+   "ok": [],
+   "need": [
+    "ing_dua_hau"
+   ],
+   "pred": [
+    {
+     "name": "watermelon",
+     "ingredient_id": "ing_dua_hau",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.9979255288880118
+    }
+   ]
+  },
+  {
+   "image": "lvis/143557",
+   "ok": [],
+   "need": [
+    "ing_bap",
+    "ing_ca_rot"
+   ],
+   "pred": [
+    {
+     "name": "corn",
+     "ingredient_id": "ing_bap",
+     "quantity": 17.0,
+     "counted": true,
+     "p": 0.9811729736119813
+    },
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.9941105316311422
+    }
+   ]
+  },
+  {
+   "image": "lvis/145155",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_xanh",
+    "ing_nho"
+   ],
+   "pred": [
+    {
+     "name": "broccoli",
+     "ingredient_id": "ing_bong_cai_xanh",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9805570489408334
+    },
+    {
+     "name": "grapes",
+     "ingredient_id": "ing_nho",
+     "quantity": 6.0,
+     "counted": true,
+     "p": 0.43920294108472685
+    }
+   ]
+  },
+  {
+   "image": "lvis/162213",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_hanh_tay"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 7.0,
+     "counted": true,
+     "p": 0.969354833432097
+    },
+    {
+     "name": "onion",
+     "ingredient_id": "ing_hanh_tay",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.99896264460878
+    }
+   ]
+  },
+  {
+   "image": "lvis/165162",
+   "ok": [],
+   "need": [
+    "ing_trung_ga"
+   ],
+   "pred": [
+    {
+     "name": "eggs",
+     "ingredient_id": "ing_trung_ga",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9824920012425016
+    }
+   ]
+  },
+  {
+   "image": "lvis/178520",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_thit_nguoi"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 11.0,
+     "counted": true,
+     "p": 0.9515112886285402
+    },
+    {
+     "name": "ham",
+     "ingredient_id": "ing_thit_nguoi",
+     "quantity": 17.0,
+     "counted": true,
+     "p": 0.9749576765838857
+    }
+   ]
+  },
+  {
+   "image": "lvis/184590",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_xa_lach"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.9623819075254575
+    },
+    {
+     "name": "lettuce",
+     "ingredient_id": "ing_xa_lach",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.8071453236788244
+    }
+   ]
+  },
+  {
+   "image": "lvis/186586",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_khoai_tay"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 11.0,
+     "counted": true,
+     "p": 0.9759552924553098
+    },
+    {
+     "name": "potato",
+     "ingredient_id": "ing_khoai_tay",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.8798569663305249
+    }
+   ]
+  },
+  {
+   "image": "lvis/190805",
+   "ok": [],
+   "need": [
+    "ing_xa_lach",
+    "ing_chuoi"
+   ],
+   "pred": [
+    {
+     "name": "lettuce",
+     "ingredient_id": "ing_xa_lach",
+     "quantity": 10.0,
+     "counted": true,
+     "p": 0.5257284608129059
+    }
+   ]
+  },
+  {
+   "image": "lvis/192301",
+   "ok": [],
+   "need": [
+    "ing_cam",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.9841788412018496
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.8475617009684284
+    }
+   ]
+  },
+  {
+   "image": "lvis/199958",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_cam",
+    "ing_hanh_la",
+    "ing_sua_chua"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.8478460675076404
+    },
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.8441747091839646
+    }
+   ]
+  },
+  {
+   "image": "lvis/208304",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_dau_olive",
+    "ing_hanh_tay",
+    "ing_ot_chuong"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9467624402473455
+    },
+    {
+     "name": "onion",
+     "ingredient_id": "ing_hanh_tay",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.691432775270642
+    },
+    {
+     "name": "bell pepper",
+     "ingredient_id": "ing_ot_chuong",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.2275593189635912
+    }
+   ]
+  },
+  {
+   "image": "lvis/217448",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_hanh_la",
+    "ing_khoai_tay",
+    "ing_boa_ro",
+    "ing_khoai_lang",
+    "ing_ngo_tay"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 6.0,
+     "counted": true,
+     "p": 0.9408987224480846
+    },
+    {
+     "name": "sweet potato",
+     "ingredient_id": "ing_khoai_lang",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.9823850391739392
+    },
+    {
+     "name": "onion",
+     "ingredient_id": "ing_hanh_tay",
+     "quantity": 7.0,
+     "counted": true,
+     "p": 0.439133298615125
+    },
+    {
+     "name": "leek",
+     "ingredient_id": "ing_boa_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.5849477397635052
+    },
+    {
+     "name": "potato",
+     "ingredient_id": "ing_khoai_tay",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9865517876668657
+    }
+   ]
+  },
+  {
+   "image": "lvis/254431",
+   "ok": [],
+   "need": [
+    "ing_ca_tim",
+    "ing_cam",
+    "ing_chanh",
+    "ing_chuoi",
+    "ing_dua_leo",
+    "ing_gung",
+    "ing_trai_bo"
+   ],
+   "pred": [
+    {
+     "name": "eggplant",
+     "ingredient_id": "ing_ca_tim",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.6999088856033552
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 7.0,
+     "counted": true,
+     "p": 0.6084743005891219
+    },
+    {
+     "name": "ginger",
+     "ingredient_id": "ing_gung",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.45888537620102116
+    },
+    {
+     "name": "avocado",
+     "ingredient_id": "ing_trai_bo",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.5422388865299113
+    }
+   ]
+  },
+  {
+   "image": "lvis/294346",
+   "ok": [],
+   "need": [
+    "ing_sua_tuoi"
+   ],
+   "pred": [
+    {
+     "name": "milk",
+     "ingredient_id": "ing_sua_tuoi",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9989828393518426
+    }
+   ]
+  },
+  {
+   "image": "lvis/298629",
+   "ok": [],
+   "need": [
+    "ing_bi_do"
+   ],
+   "pred": [
+    {
+     "name": "pumpkin",
+     "ingredient_id": "ing_bi_do",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9995393405208303
+    }
+   ]
+  },
+  {
+   "image": "lvis/318618",
+   "ok": [],
+   "need": [
+    "ing_cam",
+    "ing_chanh"
+   ],
+   "pred": [
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 8.0,
+     "counted": true,
+     "p": 0.7531862516097222
+    },
+    {
+     "name": "lime",
+     "ingredient_id": "ing_chanh",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.995116713287693
+    }
+   ]
+  },
+  {
+   "image": "lvis/323475",
+   "ok": [],
+   "need": [
+    "ing_cam",
+    "ing_chuoi",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.8920563496276431
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.997814910340236
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.9994085950659848
+    }
+   ]
+  },
+  {
+   "image": "lvis/332122",
+   "ok": [],
+   "need": [
+    "ing_chanh"
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.6626268419595314
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9643422691716249
+    }
+   ]
+  },
+  {
+   "image": "lvis/344259",
+   "ok": [],
+   "need": [
+    "ing_cam",
+    "ing_chuoi",
+    "ing_tao",
+    "ing_trung_ga"
+   ],
+   "pred": [
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.9459752842410799
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.8765610720927319
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.9330842054780903
+    }
+   ]
+  },
+  {
+   "image": "lvis/347405",
+   "ok": [],
+   "need": [
+    "ing_banh_mi",
+    "ing_trai_bo"
+   ],
+   "pred": [
+    {
+     "name": "avocado",
+     "ingredient_id": "ing_trai_bo",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.6997777995579118
+    }
+   ]
+  },
+  {
+   "image": "lvis/349017",
+   "ok": [],
+   "need": [
+    "ing_bo_dau_phong"
+   ],
+   "pred": [
+    {
+     "name": "peanut butter",
+     "ingredient_id": "ing_bo_dau_phong",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9975817045640122
+    }
+   ]
+  },
+  {
+   "image": "lvis/353055",
+   "ok": [],
+   "need": [
+    "ing_chanh",
+    "ing_kiwi",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "lime",
+     "ingredient_id": "ing_chanh",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.996511630495748
+    },
+    {
+     "name": "kiwi",
+     "ingredient_id": "ing_kiwi",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.4945157165599124
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.9993933545504501
+    }
+   ]
+  },
+  {
+   "image": "lvis/355589",
+   "ok": [],
+   "need": [
+    "ing_banh_mi",
+    "ing_chuoi",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "bread",
+     "ingredient_id": "ing_banh_mi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9981677785972919
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.9184796682775852
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.5455369459473007
+    }
+   ]
+  },
+  {
+   "image": "lvis/362306",
+   "ok": [],
+   "need": [
+    "ing_dau_que"
+   ],
+   "pred": [
+    {
+     "name": "green beans",
+     "ingredient_id": "ing_dau_que",
+     "quantity": 18.0,
+     "counted": true,
+     "p": 0.9940975007406735
+    }
+   ]
+  },
+  {
+   "image": "lvis/368679",
+   "ok": [],
+   "need": [
+    "ing_bo_lat"
+   ],
+   "pred": [
+    {
+     "name": "butter",
+     "ingredient_id": "ing_bo_lat",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9723436233139128
+    },
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.7323684885305036
+    }
+   ]
+  },
+  {
+   "image": "lvis/372058",
+   "ok": [],
+   "need": [
+    "ing_chuoi",
+    "ing_sua_tuoi"
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.990025519658629
+    },
+    {
+     "name": "milk",
+     "ingredient_id": "ing_sua_tuoi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9987254780901013
+    }
+   ]
+  },
+  {
+   "image": "lvis/372966",
+   "ok": [],
+   "need": [
+    "ing_bi_ngoi",
+    "ing_ca_rot",
+    "ing_ca_tim",
+    "ing_ot_chuong",
+    "ing_ca_chua",
+    "ing_dau_tay",
+    "ing_xa_lach"
+   ],
+   "pred": [
+    {
+     "name": "zucchini",
+     "ingredient_id": "ing_bi_ngoi",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.45484315105627465
+    },
+    {
+     "name": "tomato",
+     "ingredient_id": "ing_ca_chua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.7165380731125958
+    },
+    {
+     "name": "eggplant",
+     "ingredient_id": "ing_ca_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.7446580396360776
+    },
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.5812995308163043
+    },
+    {
+     "name": "cucumber",
+     "ingredient_id": "ing_dua_leo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.3073864374551286
+    },
+    {
+     "name": "strawberry",
+     "ingredient_id": "ing_dau_tay",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.6394011179147606
+    },
+    {
+     "name": "lettuce",
+     "ingredient_id": "ing_xa_lach",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.7599303206962238
+    }
+   ]
+  },
+  {
+   "image": "lvis/374451",
+   "ok": [],
+   "need": [
+    "ing_banh_mi",
+    "ing_ca_chua",
+    "ing_ca_hoi",
+    "ing_trung_ga",
+    "ing_xa_lach",
+    "ing_ngo_tay"
+   ],
+   "pred": [
+    {
+     "name": "bread",
+     "ingredient_id": "ing_banh_mi",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.658730957475027
+    },
+    {
+     "name": "tomato",
+     "ingredient_id": "ing_ca_chua",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.9428957299020753
+    },
+    {
+     "name": "eggs",
+     "ingredient_id": "ing_trung_ga",
+     "quantity": 8.0,
+     "counted": true,
+     "p": 0.373453577979059
+    }
+   ]
+  },
+  {
+   "image": "lvis/381031",
+   "ok": [],
+   "need": [
+    "ing_bo_dau_phong",
+    "ing_sua_chua",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "peanut butter",
+     "ingredient_id": "ing_bo_dau_phong",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.8188753940761869
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9139379709179482
+    }
+   ]
+  },
+  {
+   "image": "lvis/385864",
+   "ok": [],
+   "need": [
+    "ing_cam",
+    "ing_chuoi",
+    "ing_kiwi",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 6.0,
+     "counted": true,
+     "p": 0.659994290143471
+    },
+    {
+     "name": "kiwi",
+     "ingredient_id": "ing_kiwi",
+     "quantity": 6.0,
+     "counted": true,
+     "p": 0.663958435401756
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.9967483264637911
+    },
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9969859642242337
+    }
+   ]
+  },
+  {
+   "image": "lvis/388853",
+   "ok": [],
+   "need": [
+    "ing_cam",
+    "ing_chuoi",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.8344365322725361
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.9977902236571807
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.9993581126173405
+    }
+   ]
+  },
+  {
+   "image": "lvis/389731",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_trang",
+    "ing_bong_cai_xanh",
+    "ing_ca_rot"
+   ],
+   "pred": [
+    {
+     "name": "cauliflower",
+     "ingredient_id": "ing_bong_cai_trang",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9851749815310553
+    },
+    {
+     "name": "broccoli",
+     "ingredient_id": "ing_bong_cai_xanh",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.7769622848940543
+    },
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999944093337359
+    }
+   ]
+  },
+  {
+   "image": "lvis/390757",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_xanh",
+    "ing_chanh"
+   ],
+   "pred": [
+    {
+     "name": "broccoli",
+     "ingredient_id": "ing_bong_cai_xanh",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.9003663514874295
+    },
+    {
+     "name": "lime",
+     "ingredient_id": "ing_chanh",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.9998365907754261
+    }
+   ]
+  },
+  {
+   "image": "lvis/396284",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_cam",
+    "ing_dui_ga",
+    "ing_hanh_tay"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.8436021736392149
+    },
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.962052377324226
+    },
+    {
+     "name": "onion",
+     "ingredient_id": "ing_hanh_tay",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9098356881350819
+    }
+   ]
+  },
+  {
+   "image": "lvis/419942",
+   "ok": [],
+   "need": [
+    "ing_chuoi",
+    "ing_dau_tay",
+    "ing_hanh_nhan"
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9884725451750963
+    },
+    {
+     "name": "strawberry",
+     "ingredient_id": "ing_dau_tay",
+     "quantity": 10.0,
+     "counted": true,
+     "p": 0.9938024133143022
+    }
+   ]
+  },
+  {
+   "image": "lvis/430396",
+   "ok": [],
+   "need": [
+    "ing_chanh",
+    "ing_chuoi"
+   ],
+   "pred": [
+    {
+     "name": "lime",
+     "ingredient_id": "ing_chanh",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.990091773642948
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 3.0,
+     "counted": true,
+     "p": 0.999935869517765
+    }
+   ]
+  },
+  {
+   "image": "lvis/443320",
+   "ok": [],
+   "need": [
+    "ing_cam",
+    "ing_chuoi",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9835137386616506
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9944656331645372
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9994439596094168
+    }
+   ]
+  },
+  {
+   "image": "lvis/464265",
+   "ok": [],
+   "need": [
+    "ing_xa_lach",
+    "ing_tao"
+   ],
+   "pred": [
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.6187576366495384
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 20.0,
+     "counted": true,
+     "p": 0.7857736205485604
+    }
+   ]
+  },
+  {
+   "image": "lvis/470414",
+   "ok": [],
+   "need": [
+    "ing_trung_ga"
+   ],
+   "pred": [
+    {
+     "name": "eggs",
+     "ingredient_id": "ing_trung_ga",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9994176355223457
+    }
+   ]
+  },
+  {
+   "image": "lvis/483545",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_xanh",
+    "ing_ca_chua",
+    "ing_ca_rot"
+   ],
+   "pred": [
+    {
+     "name": "broccoli",
+     "ingredient_id": "ing_bong_cai_xanh",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.4870990388970795
+    },
+    {
+     "name": "tomato",
+     "ingredient_id": "ing_ca_chua",
+     "quantity": 11.0,
+     "counted": true,
+     "p": 0.9227514358371933
+    },
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 7.0,
+     "counted": true,
+     "p": 0.9858783649826344
+    },
+    {
+     "name": "onion",
+     "ingredient_id": "ing_hanh_tay",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.945268338647451
+    },
+    {
+     "name": "bell pepper",
+     "ingredient_id": "ing_ot_chuong",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.45948202237635294
+    },
+    {
+     "name": "okra",
+     "ingredient_id": "ing_dau_bap",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.24951253545509908
+    }
+   ]
+  },
+  {
+   "image": "lvis/488832",
+   "ok": [],
+   "need": [
+    "ing_banh_mi",
+    "ing_ca_chua",
+    "ing_xa_lach"
+   ],
+   "pred": [
+    {
+     "name": "tomato",
+     "ingredient_id": "ing_ca_chua",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.6059014522184359
+    },
+    {
+     "name": "lettuce",
+     "ingredient_id": "ing_xa_lach",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.41608709498014707
+    }
+   ]
+  },
+  {
+   "image": "lvis/504165",
+   "ok": [],
+   "need": [
+    "ing_sua_tuoi"
+   ],
+   "pred": [
+    {
+     "name": "milk",
+     "ingredient_id": "ing_sua_tuoi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9931576536884608
+    }
+   ]
+  },
+  {
+   "image": "lvis/507318",
+   "ok": [],
+   "need": [
+    "ing_chuoi",
+    "ing_dau_tay",
+    "ing_kiwi",
+    "ing_nho"
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9926512683084149
+    },
+    {
+     "name": "strawberry",
+     "ingredient_id": "ing_dau_tay",
+     "quantity": 8.0,
+     "counted": true,
+     "p": 0.6874843238090187
+    },
+    {
+     "name": "kiwi",
+     "ingredient_id": "ing_kiwi",
+     "quantity": 4.0,
+     "counted": true,
+     "p": 0.874998971184802
+    },
+    {
+     "name": "grapes",
+     "ingredient_id": "ing_nho",
+     "quantity": 17.0,
+     "counted": true,
+     "p": 0.9199761283194633
+    },
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.965316066901895
+    }
+   ]
+  },
+  {
+   "image": "lvis/512330",
+   "ok": [],
+   "need": [
+    "ing_dua_leo"
+   ],
+   "pred": [
+    {
+     "name": "zucchini",
+     "ingredient_id": "ing_bi_ngoi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.8099922446910885
+    }
+   ]
+  },
+  {
+   "image": "lvis/533808",
+   "ok": [],
+   "need": [
+    "ing_trung_ga"
+   ],
+   "pred": [
+    {
+     "name": "eggs",
+     "ingredient_id": "ing_trung_ga",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.48714009343865244
+    }
+   ]
+  },
+  {
+   "image": "lvis/535699",
+   "ok": [],
+   "need": [
+    "ing_chuoi",
+    "ing_dau_tay"
+   ],
+   "pred": [
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.9240091679374857
+    },
+    {
+     "name": "strawberry",
+     "ingredient_id": "ing_dau_tay",
+     "quantity": 8.0,
+     "counted": true,
+     "p": 0.9988602567736323
+    },
+    {
+     "name": "cheese",
+     "ingredient_id": "ing_pho_mai",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.8465921312284057
+    }
+   ]
+  },
+  {
+   "image": "lvis/547743",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_xanh",
+    "ing_ca_chua",
+    "ing_cam",
+    "ing_khoai_tay",
+    "ing_trai_bo"
+   ],
+   "pred": [
+    {
+     "name": "broccoli",
+     "ingredient_id": "ing_bong_cai_xanh",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.9243567729624385
+    },
+    {
+     "name": "tomato",
+     "ingredient_id": "ing_ca_chua",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.6657548312154343
+    },
+    {
+     "name": "orange",
+     "ingredient_id": "ing_cam",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.6878494457047235
+    },
+    {
+     "name": "banana",
+     "ingredient_id": "ing_chuoi",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.8733302669151666
+    },
+    {
+     "name": "potato",
+     "ingredient_id": "ing_khoai_tay",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.49706166420490316
+    },
+    {
+     "name": "cucumber",
+     "ingredient_id": "ing_dua_leo",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.5390900225031305
+    },
+    {
+     "name": "apple",
+     "ingredient_id": "ing_tao",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9685209620750421
+    },
+    {
+     "name": "onion",
+     "ingredient_id": "ing_hanh_tay",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.5415625616994006
+    }
+   ]
+  },
+  {
+   "image": "lvis/550239",
+   "ok": [],
+   "need": [
+    "ing_dau_tay"
+   ],
+   "pred": [
+    {
+     "name": "strawberry",
+     "ingredient_id": "ing_dau_tay",
+     "quantity": 8.0,
+     "counted": true,
+     "p": 0.9924568137925374
+    }
+   ]
+  },
+  {
+   "image": "lvis/553507",
+   "ok": [],
+   "need": [
+    "ing_ca_rot",
+    "ing_khoai_tay"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9596001077159729
+    },
+    {
+     "name": "potato",
+     "ingredient_id": "ing_khoai_tay",
+     "quantity": 10.0,
+     "counted": true,
+     "p": 0.9504135964830577
+    }
+   ]
+  },
+  {
+   "image": "lvis/559497",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_xanh",
+    "ing_ca_rot",
+    "ing_xa_lach"
+   ],
+   "pred": [
+    {
+     "name": "carrot",
+     "ingredient_id": "ing_ca_rot",
+     "quantity": 5.0,
+     "counted": true,
+     "p": 0.5524841015812149
+    },
+    {
+     "name": "lettuce",
+     "ingredient_id": "ing_xa_lach",
+     "quantity": 1.0,
+     "counted": true,
+     "p": 0.40183059421508516
+    }
+   ]
+  },
+  {
+   "image": "lvis/566385",
+   "ok": [],
+   "need": [
+    "ing_thom"
+   ],
+   "pred": [
+    {
+     "name": "pineapple",
+     "ingredient_id": "ing_thom",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.7616836180221683
+    }
+   ]
+  },
+  {
+   "image": "lvis/566687",
+   "ok": [],
+   "need": [
+    "ing_bong_cai_xanh",
+    "ing_hanh_la",
+    "ing_ot_chuong"
+   ],
+   "pred": [
+    {
+     "name": "broccoli",
+     "ingredient_id": "ing_bong_cai_xanh",
+     "quantity": 2.0,
+     "counted": true,
+     "p": 0.9963680581537043
+    },
+    {
+     "name": "bell pepper",
+     "ingredient_id": "ing_ot_chuong",
+     "quantity": 7.0,
+     "counted": true,
+     "p": 0.9728437949185577
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_garlic_000",
+   "ok": [],
+   "need": [
+    "ing_toi"
+   ],
+   "pred": [
+    {
+     "name": "garlic",
+     "ingredient_id": "ing_toi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991903451501523
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_garlic_047",
+   "ok": [],
+   "need": [
+    "ing_toi"
+   ],
+   "pred": [
+    {
+     "name": "garlic",
+     "ingredient_id": "ing_toi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995995993310939
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_ginger_000",
+   "ok": [],
+   "need": [
+    "ing_gung"
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "ingredient_id": "ing_gung",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999230821364189
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_ginger_004",
+   "ok": [],
+   "need": [
+    "ing_gung"
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "ingredient_id": "ing_gung",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998128746625224
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_ginger_016",
+   "ok": [],
+   "need": [
+    "ing_gung"
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "ingredient_id": "ing_gung",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997140968420769
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_ginger_017",
+   "ok": [],
+   "need": [
+    "ing_gung"
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "ingredient_id": "ing_gung",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9974035446275195
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_ginger_032",
+   "ok": [],
+   "need": [
+    "ing_gung"
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "ingredient_id": "ing_gung",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991376436462487
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_papaya_001",
+   "ok": [],
+   "need": [
+    "ing_du_du"
+   ],
+   "pred": [
+    {
+     "name": "papaya",
+     "ingredient_id": "ing_du_du",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999001101221638
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_papaya_012",
+   "ok": [],
+   "need": [
+    "ing_du_du"
+   ],
+   "pred": [
+    {
+     "name": "papaya",
+     "ingredient_id": "ing_du_du",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998731734190732
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_papaya_038",
+   "ok": [],
+   "need": [
+    "ing_du_du"
+   ],
+   "pred": [
+    {
+     "name": "papaya",
+     "ingredient_id": "ing_du_du",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996982323072139
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_passion-fruit_020",
+   "ok": [],
+   "need": [
+    "ing_chanh_day"
+   ],
+   "pred": [
+    {
+     "name": "passion fruit",
+     "ingredient_id": "ing_chanh_day",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991797376485738
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_passion-fruit_031",
+   "ok": [],
+   "need": [
+    "ing_chanh_day"
+   ],
+   "pred": [
+    {
+     "name": "passion fruit",
+     "ingredient_id": "ing_chanh_day",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9987239475586213
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_passion-fruit_034",
+   "ok": [],
+   "need": [
+    "ing_chanh_day"
+   ],
+   "pred": [
+    {
+     "name": "passion fruit",
+     "ingredient_id": "ing_chanh_day",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.998873720251733
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_mango_016",
+   "ok": [],
+   "need": [
+    "ing_xoai"
+   ],
+   "pred": [
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993781974597924
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_mango_032",
+   "ok": [],
+   "need": [
+    "ing_xoai"
+   ],
+   "pred": [
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996483299812429
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_mango_036",
+   "ok": [],
+   "need": [
+    "ing_xoai"
+   ],
+   "pred": [
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998092953794189
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_mango_047",
+   "ok": [],
+   "need": [
+    "ing_xoai"
+   ],
+   "pred": [
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999570637193605
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_leek_009",
+   "ok": [],
+   "need": [
+    "ing_boa_ro"
+   ],
+   "pred": [
+    {
+     "name": "leek",
+     "ingredient_id": "ing_boa_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999239489114382
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_leek_021",
+   "ok": [],
+   "need": [
+    "ing_boa_ro"
+   ],
+   "pred": [
+    {
+     "name": "leek",
+     "ingredient_id": "ing_boa_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999470735038248
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_leek_025",
+   "ok": [],
+   "need": [
+    "ing_boa_ro"
+   ],
+   "pred": [
+    {
+     "name": "leek",
+     "ingredient_id": "ing_boa_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999423055196682
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_leek_039",
+   "ok": [],
+   "need": [
+    "ing_boa_ro"
+   ],
+   "pred": [
+    {
+     "name": "leek",
+     "ingredient_id": "ing_boa_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998728184510899
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_leek_041",
+   "ok": [],
+   "need": [
+    "ing_boa_ro"
+   ],
+   "pred": [
+    {
+     "name": "leek",
+     "ingredient_id": "ing_boa_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998864050907997
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_aubergine_007",
+   "ok": [],
+   "need": [
+    "ing_ca_tim"
+   ],
+   "pred": [
+    {
+     "name": "eggplant",
+     "ingredient_id": "ing_ca_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999011836630751
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_aubergine_011",
+   "ok": [],
+   "need": [
+    "ing_ca_tim"
+   ],
+   "pred": [
+    {
+     "name": "eggplant",
+     "ingredient_id": "ing_ca_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999164403577437
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_asparagus_014",
+   "ok": [],
+   "need": [
+    "ing_mang_tay"
+   ],
+   "pred": [
+    {
+     "name": "asparagus",
+     "ingredient_id": "ing_mang_tay",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997785546647049
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_zucchini_006",
+   "ok": [],
+   "need": [
+    "ing_bi_ngoi"
+   ],
+   "pred": [
+    {
+     "name": "zucchini",
+     "ingredient_id": "ing_bi_ngoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999401596893938
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_zucchini_010",
+   "ok": [],
+   "need": [
+    "ing_bi_ngoi"
+   ],
+   "pred": [
+    {
+     "name": "zucchini",
+     "ingredient_id": "ing_bi_ngoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999065467723947
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_zucchini_014",
+   "ok": [],
+   "need": [
+    "ing_bi_ngoi"
+   ],
+   "pred": [
+    {
+     "name": "zucchini",
+     "ingredient_id": "ing_bi_ngoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998555342123918
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_zucchini_019",
+   "ok": [],
+   "need": [
+    "ing_bi_ngoi"
+   ],
+   "pred": [
+    {
+     "name": "zucchini",
+     "ingredient_id": "ing_bi_ngoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.99991381790775
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_zucchini_053",
+   "ok": [],
+   "need": [
+    "ing_bi_ngoi"
+   ],
+   "pred": [
+    {
+     "name": "zucchini",
+     "ingredient_id": "ing_bi_ngoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9963212081394602
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_red-beet_021",
+   "ok": [],
+   "need": [
+    "ing_cu_den"
+   ],
+   "pred": [
+    {
+     "name": "beetroot",
+     "ingredient_id": "ing_cu_den",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995328586134558
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_rice_001",
+   "ok": [],
+   "need": [
+    "ing_gao"
+   ],
+   "pred": [
+    {
+     "name": "rice",
+     "ingredient_id": "ing_gao",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9992462122591801
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_rice_012",
+   "ok": [],
+   "need": [
+    "ing_gao"
+   ],
+   "pred": [
+    {
+     "name": "rice",
+     "ingredient_id": "ing_gao",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999911792908844
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_rice_022",
+   "ok": [],
+   "need": [
+    "ing_gao"
+   ],
+   "pred": [
+    {
+     "name": "rice",
+     "ingredient_id": "ing_gao",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999545833252356
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_rice_041",
+   "ok": [],
+   "need": [
+    "ing_gao"
+   ],
+   "pred": [
+    {
+     "name": "rice",
+     "ingredient_id": "ing_gao",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999270492388316
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_rice_043",
+   "ok": [],
+   "need": [
+    "ing_gao"
+   ],
+   "pred": [
+    {
+     "name": "rice",
+     "ingredient_id": "ing_gao",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996931302635568
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_rice_050",
+   "ok": [],
+   "need": [
+    "ing_gao"
+   ],
+   "pred": [
+    {
+     "name": "rice",
+     "ingredient_id": "ing_gao",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.6465285732904248
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_pasta_030",
+   "ok": [],
+   "need": [
+    "ing_mi_y"
+   ],
+   "pred": [
+    {
+     "name": "spaghetti",
+     "ingredient_id": "ing_mi_y",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996112627293786
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_pasta_067",
+   "ok": [],
+   "need": [
+    "ing_mi_y"
+   ],
+   "pred": [
+    {
+     "name": "spaghetti",
+     "ingredient_id": "ing_mi_y",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996130417747244
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_pasta_071",
+   "ok": [],
+   "need": [
+    "ing_mi_y"
+   ],
+   "pred": [
+    {
+     "name": "spaghetti",
+     "ingredient_id": "ing_mi_y",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998891460711321
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_pasta_072",
+   "ok": [],
+   "need": [
+    "ing_mi_y"
+   ],
+   "pred": [
+    {
+     "name": "spaghetti",
+     "ingredient_id": "ing_mi_y",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996356984910486
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_pasta_073",
+   "ok": [],
+   "need": [
+    "ing_mi_y"
+   ],
+   "pred": [
+    {
+     "name": "spaghetti",
+     "ingredient_id": "ing_mi_y",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998008310456129
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_pasta_093",
+   "ok": [],
+   "need": [
+    "ing_mi_y"
+   ],
+   "pred": [
+    {
+     "name": "spaghetti",
+     "ingredient_id": "ing_mi_y",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996716626261684
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_pasta_095",
+   "ok": [],
+   "need": [
+    "ing_mi_y"
+   ],
+   "pred": [
+    {
+     "name": "spaghetti",
+     "ingredient_id": "ing_mi_y",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.8030115579588081
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_flour_009",
+   "ok": [],
+   "need": [
+    "ing_bot_mi"
+   ],
+   "pred": [
+    {
+     "name": "wheat flour",
+     "ingredient_id": "ing_bot_mi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994099610254156
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_flour_022",
+   "ok": [],
+   "need": [
+    "ing_bot_mi"
+   ],
+   "pred": [
+    {
+     "name": "wheat flour",
+     "ingredient_id": "ing_bot_mi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993259814681448
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_flour_052",
+   "ok": [],
+   "need": [
+    "ing_bot_mi"
+   ],
+   "pred": [
+    {
+     "name": "wheat flour",
+     "ingredient_id": "ing_bot_mi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9979141159916599
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_flour_088",
+   "ok": [],
+   "need": [
+    "ing_bot_mi"
+   ],
+   "pred": [
+    {
+     "name": "wheat flour",
+     "ingredient_id": "ing_bot_mi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9919055857764163
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_sugar_080",
+   "ok": [],
+   "need": [
+    "ing_duong"
+   ],
+   "pred": [
+    {
+     "name": "sugar",
+     "ingredient_id": "ing_duong",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9977766361594574
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_sugar_085",
+   "ok": [],
+   "need": [
+    "ing_duong"
+   ],
+   "pred": [
+    {
+     "name": "sugar",
+     "ingredient_id": "ing_duong",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9987105995831831
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_vinegar_001",
+   "ok": [],
+   "need": [
+    "ing_giam"
+   ],
+   "pred": [
+    {
+     "name": "vinegar",
+     "ingredient_id": "ing_giam",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997043242523518
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_vinegar_066",
+   "ok": [],
+   "need": [
+    "ing_giam"
+   ],
+   "pred": [
+    {
+     "name": "vinegar",
+     "ingredient_id": "ing_giam",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9992646605883224
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_vinegar_086",
+   "ok": [],
+   "need": [
+    "ing_giam"
+   ],
+   "pred": [
+    {
+     "name": "vinegar",
+     "ingredient_id": "ing_giam",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996920487703634
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_vinegar_093",
+   "ok": [],
+   "need": [
+    "ing_giam"
+   ],
+   "pred": [
+    {
+     "name": "vinegar",
+     "ingredient_id": "ing_giam",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999635231179149
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_honey_021",
+   "ok": [],
+   "need": [
+    "ing_mat_ong"
+   ],
+   "pred": [
+    {
+     "name": "honey",
+     "ingredient_id": "ing_mat_ong",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993734546022581
+    }
+   ]
+  },
+  {
+   "image": "kaggle/grocery_honey_049",
+   "ok": [],
+   "need": [
+    "ing_mat_ong"
+   ],
+   "pred": [
+    {
+     "name": "honey",
+     "ingredient_id": "ing_mat_ong",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999778546033693
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_waterspinach_001",
+   "ok": [],
+   "need": [
+    "ing_rau_muong"
+   ],
+   "pred": [
+    {
+     "name": "water spinach",
+     "ingredient_id": "ing_rau_muong",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.998875605558436
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_waterspinach_031",
+   "ok": [],
+   "need": [
+    "ing_rau_muong"
+   ],
+   "pred": [
+    {
+     "name": "water spinach",
+     "ingredient_id": "ing_rau_muong",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9733912575187874
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_waterspinach_042",
+   "ok": [],
+   "need": [
+    "ing_rau_muong"
+   ],
+   "pred": [
+    {
+     "name": "water spinach",
+     "ingredient_id": "ing_rau_muong",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9990597268765261
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_001",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9966975529189037
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_014",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9941347894394899
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_027",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9914276686346041
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_029",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.998842630390776
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_047",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.998324075309477
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_063",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9890826523531967
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_082",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9900250104101455
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_092",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9508410351178813
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_098",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.99803401829331
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_lemongrass_099",
+   "ok": [],
+   "need": [
+    "ing_sa"
+   ],
+   "pred": [
+    {
+     "name": "lemongrass",
+     "ingredient_id": "ing_sa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9936036332224939
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_012",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996853610191224
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_014",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997899854279163
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_027",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997141938069589
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_031",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997871255891403
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_042",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997823587818379
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_053",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997746121976945
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_068",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997600734965146
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_073",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997898662445789
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_077",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997539937650498
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_084",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996136245644994
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_longbean_091",
+   "ok": [],
+   "need": [
+    "ing_dau_dua"
+   ],
+   "pred": [
+    {
+     "name": "yardlong beans",
+     "ingredient_id": "ing_dau_dua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9990663323370087
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_shallots_010",
+   "ok": [],
+   "need": [
+    "ing_hanh_tim"
+   ],
+   "pred": [
+    {
+     "name": "shallot",
+     "ingredient_id": "ing_hanh_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995838906870288
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_shallots_025",
+   "ok": [],
+   "need": [
+    "ing_hanh_tim"
+   ],
+   "pred": [
+    {
+     "name": "shallot",
+     "ingredient_id": "ing_hanh_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.99836080896702
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_shallots_034",
+   "ok": [],
+   "need": [
+    "ing_hanh_tim"
+   ],
+   "pred": [
+    {
+     "name": "shallot",
+     "ingredient_id": "ing_hanh_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9971710270815637
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_shallots_046",
+   "ok": [],
+   "need": [
+    "ing_hanh_tim"
+   ],
+   "pred": [
+    {
+     "name": "shallot",
+     "ingredient_id": "ing_hanh_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9990897020630543
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_shallots_048",
+   "ok": [],
+   "need": [
+    "ing_hanh_tim"
+   ],
+   "pred": [
+    {
+     "name": "shallot",
+     "ingredient_id": "ing_hanh_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999184549677972
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_shallots_058",
+   "ok": [],
+   "need": [
+    "ing_hanh_tim"
+   ],
+   "pred": [
+    {
+     "name": "shallot",
+     "ingredient_id": "ing_hanh_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997691378276016
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_shallots_063",
+   "ok": [],
+   "need": [
+    "ing_hanh_tim"
+   ],
+   "pred": [
+    {
+     "name": "shallot",
+     "ingredient_id": "ing_hanh_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9976781873716453
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_shallots_065",
+   "ok": [],
+   "need": [
+    "ing_hanh_tim"
+   ],
+   "pred": [
+    {
+     "name": "shallot",
+     "ingredient_id": "ing_hanh_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9990532926499208
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_shallots_074",
+   "ok": [],
+   "need": [
+    "ing_hanh_tim"
+   ],
+   "pred": [
+    {
+     "name": "shallot",
+     "ingredient_id": "ing_hanh_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991189612095801
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_redchilipepper_003",
+   "ok": [],
+   "need": [
+    "ing_ot"
+   ],
+   "pred": [
+    {
+     "name": "chili",
+     "ingredient_id": "ing_ot",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996196061997937
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_redchilipepper_062",
+   "ok": [],
+   "need": [
+    "ing_ot"
+   ],
+   "pred": [
+    {
+     "name": "chili",
+     "ingredient_id": "ing_ot",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996234179185964
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_redchilipepper_063",
+   "ok": [],
+   "need": [
+    "ing_ot"
+   ],
+   "pred": [
+    {
+     "name": "chili",
+     "ingredient_id": "ing_ot",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994399826232617
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_redchilipepper_074",
+   "ok": [],
+   "need": [
+    "ing_ot"
+   ],
+   "pred": [
+    {
+     "name": "chili",
+     "ingredient_id": "ing_ot",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995534912500161
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_redchilipepper_080",
+   "ok": [],
+   "need": [
+    "ing_ot"
+   ],
+   "pred": [
+    {
+     "name": "chili",
+     "ingredient_id": "ing_ot",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994729764934387
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_redchilipepper_098",
+   "ok": [],
+   "need": [
+    "ing_ot"
+   ],
+   "pred": [
+    {
+     "name": "chili",
+     "ingredient_id": "ing_ot",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999626043964543
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_basil_000",
+   "ok": [],
+   "need": [
+    "ing_hung_que"
+   ],
+   "pred": [
+    {
+     "name": "thai basil",
+     "ingredient_id": "ing_hung_que",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999835509341639
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_basil_042",
+   "ok": [],
+   "need": [
+    "ing_hung_que"
+   ],
+   "pred": [
+    {
+     "name": "thai basil",
+     "ingredient_id": "ing_hung_que",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9987931383452155
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_basil_090",
+   "ok": [],
+   "need": [
+    "ing_hung_que"
+   ],
+   "pred": [
+    {
+     "name": "thai basil",
+     "ingredient_id": "ing_hung_que",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998024976350737
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_cucumber_028",
+   "ok": [],
+   "need": [
+    "ing_dua_leo"
+   ],
+   "pred": [
+    {
+     "name": "cucumber",
+     "ingredient_id": "ing_dua_leo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997018259339563
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_cucumber_070",
+   "ok": [],
+   "need": [
+    "ing_dua_leo"
+   ],
+   "pred": [
+    {
+     "name": "cucumber",
+     "ingredient_id": "ing_dua_leo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.994498022277929
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_cucumber_072",
+   "ok": [],
+   "need": [
+    "ing_dua_leo"
+   ],
+   "pred": [
+    {
+     "name": "cucumber",
+     "ingredient_id": "ing_dua_leo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9041707194998935
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_goldenmango_000",
+   "ok": [],
+   "need": [
+    "ing_xoai"
+   ],
+   "pred": [
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995143010267613
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_goldenmango_006",
+   "ok": [],
+   "need": [
+    "ing_xoai"
+   ],
+   "pred": [
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999343740686918
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_goldenmango_017",
+   "ok": [],
+   "need": [
+    "ing_xoai"
+   ],
+   "pred": [
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999626985452751
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_greenmango_013",
+   "ok": [],
+   "need": [
+    "ing_xoai_xanh"
+   ],
+   "pred": [
+    {
+     "name": "green mango",
+     "ingredient_id": "ing_xoai_xanh",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.8922970850932884
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_greenmango_041",
+   "ok": [],
+   "need": [
+    "ing_xoai_xanh"
+   ],
+   "pred": [
+    {
+     "name": "green mango",
+     "ingredient_id": "ing_xoai_xanh",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.8926746504205713
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_greenmango_046",
+   "ok": [],
+   "need": [
+    "ing_xoai_xanh"
+   ],
+   "pred": [
+    {
+     "name": "green mango",
+     "ingredient_id": "ing_xoai_xanh",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.7543792873299726
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_greenmango_056",
+   "ok": [],
+   "need": [
+    "ing_xoai_xanh"
+   ],
+   "pred": [
+    {
+     "name": "green mango",
+     "ingredient_id": "ing_xoai_xanh",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.5922168243217383
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_greenmango_081",
+   "ok": [],
+   "need": [
+    "ing_xoai_xanh"
+   ],
+   "pred": [
+    {
+     "name": "green mango",
+     "ingredient_id": "ing_xoai_xanh",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9115381053976571
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_greenmango_087",
+   "ok": [],
+   "need": [
+    "ing_xoai_xanh"
+   ],
+   "pred": [
+    {
+     "name": "green mango",
+     "ingredient_id": "ing_xoai_xanh",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.5306337703377698
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_greenmango_088",
+   "ok": [],
+   "need": [
+    "ing_xoai_xanh"
+   ],
+   "pred": [
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.6199335890508084
+    }
+   ]
+  },
+  {
+   "image": "kaggle/sea_greenmango_089",
+   "ok": [],
+   "need": [
+    "ing_xoai_xanh"
+   ],
+   "pred": [
+    {
+     "name": "mango",
+     "ingredient_id": "ing_xoai",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.8802950200819633
+    }
+   ]
+  },
+  {
+   "image": "kaggle/meat_beef_017",
+   "ok": [],
+   "need": [
+    "ing_thit_bo"
+   ],
+   "pred": [
+    {
+     "name": "beef",
+     "ingredient_id": "ing_thit_bo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.996766581126984
+    }
+   ]
+  },
+  {
+   "image": "kaggle/meat_beef_018",
+   "ok": [],
+   "need": [
+    "ing_thit_bo"
+   ],
+   "pred": [
+    {
+     "name": "beef",
+     "ingredient_id": "ing_thit_bo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9984318327208552
+    }
+   ]
+  },
+  {
+   "image": "kaggle/meat_beef_047",
+   "ok": [],
+   "need": [
+    "ing_thit_bo"
+   ],
+   "pred": [
+    {
+     "name": "beef",
+     "ingredient_id": "ing_thit_bo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991785907138913
+    }
+   ]
+  },
+  {
+   "image": "kaggle/meat_pork_004",
+   "ok": [],
+   "need": [
+    "ing_thit_heo"
+   ],
+   "pred": [
+    {
+     "name": "pork",
+     "ingredient_id": "ing_thit_heo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9972132224894962
+    }
+   ]
+  },
+  {
+   "image": "kaggle/meat_pork_032",
+   "ok": [],
+   "need": [
+    "ing_thit_heo"
+   ],
+   "pred": [
+    {
+     "name": "pork",
+     "ingredient_id": "ing_thit_heo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9936520578389434
+    }
+   ]
+  },
+  {
+   "image": "kaggle/meat_pork_033",
+   "ok": [],
+   "need": [
+    "ing_thit_heo"
+   ],
+   "pred": [
+    {
+     "name": "pork",
+     "ingredient_id": "ing_thit_heo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994170419892542
+    }
+   ]
+  },
+  {
+   "image": "kaggle/meat_pork_034",
+   "ok": [],
+   "need": [
+    "ing_thit_heo"
+   ],
+   "pred": [
+    {
+     "name": "pork",
+     "ingredient_id": "ing_thit_heo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994890740527675
+    }
+   ]
+  },
+  {
+   "image": "kaggle/meat_pork_098",
+   "ok": [],
+   "need": [
+    "ing_thit_heo"
+   ],
+   "pred": [
+    {
+     "name": "pork",
+     "ingredient_id": "ing_thit_heo",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9933406510768336
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_shol_012",
+   "ok": [],
+   "need": [
+    "ing_ca_loc"
+   ],
+   "pred": [
+    {
+     "name": "snakehead fish",
+     "ingredient_id": "ing_ca_loc",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9870156153055657
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_shol_013",
+   "ok": [],
+   "need": [
+    "ing_ca_loc"
+   ],
+   "pred": [
+    {
+     "name": "snakehead fish",
+     "ingredient_id": "ing_ca_loc",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9844342013616832
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_shol_057",
+   "ok": [],
+   "need": [
+    "ing_ca_loc"
+   ],
+   "pred": [
+    {
+     "name": "snakehead fish",
+     "ingredient_id": "ing_ca_loc",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.998719987026162
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_shol_064",
+   "ok": [],
+   "need": [
+    "ing_ca_loc"
+   ],
+   "pred": [
+    {
+     "name": "snakehead fish",
+     "ingredient_id": "ing_ca_loc",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9721811702168992
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_koi_005",
+   "ok": [],
+   "need": [
+    "ing_ca_ro"
+   ],
+   "pred": [
+    {
+     "name": "climbing perch",
+     "ingredient_id": "ing_ca_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.993856755419001
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_koi_033",
+   "ok": [],
+   "need": [
+    "ing_ca_ro"
+   ],
+   "pred": [
+    {
+     "name": "climbing perch",
+     "ingredient_id": "ing_ca_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995148778719386
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_koi_049",
+   "ok": [],
+   "need": [
+    "ing_ca_ro"
+   ],
+   "pred": [
+    {
+     "name": "climbing perch",
+     "ingredient_id": "ing_ca_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9992291524725945
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_koi_055",
+   "ok": [],
+   "need": [
+    "ing_ca_ro"
+   ],
+   "pred": [
+    {
+     "name": "climbing perch",
+     "ingredient_id": "ing_ca_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9992356323118492
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_koi_058",
+   "ok": [],
+   "need": [
+    "ing_ca_ro"
+   ],
+   "pred": [
+    {
+     "name": "climbing perch",
+     "ingredient_id": "ing_ca_ro",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.998714355336396
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_pangas_015",
+   "ok": [],
+   "need": [
+    "ing_ca_basa"
+   ],
+   "pred": [
+    {
+     "name": "basa fish",
+     "ingredient_id": "ing_ca_basa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9816683538414933
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_pangas_091",
+   "ok": [],
+   "need": [
+    "ing_ca_basa"
+   ],
+   "pred": [
+    {
+     "name": "basa fish",
+     "ingredient_id": "ing_ca_basa",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.5258346002324171
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_grass-carp_008",
+   "ok": [],
+   "need": [
+    "ing_ca_tram"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995437093299521
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_grass-carp_011",
+   "ok": [],
+   "need": [
+    "ing_ca_tram"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994498378912218
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_grass-carp_015",
+   "ok": [],
+   "need": [
+    "ing_ca_tram"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9992079674526225
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_grass-carp_018",
+   "ok": [],
+   "need": [
+    "ing_ca_tram"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995054649764947
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_grass-carp_039",
+   "ok": [],
+   "need": [
+    "ing_ca_tram"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991804890531529
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_grass-carp_041",
+   "ok": [],
+   "need": [
+    "ing_ca_tram"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994493686466418
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_grass-carp_057",
+   "ok": [],
+   "need": [
+    "ing_ca_tram"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996323475350404
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_grass-carp_058",
+   "ok": [],
+   "need": [
+    "ing_ca_tram"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9984667590540919
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_grass-carp_062",
+   "ok": [],
+   "need": [
+    "ing_ca_tram"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.998275275701467
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_012",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.6849612444984018
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_014",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9621317970136926
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_015",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9427101243772684
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_018",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9056226855283298
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_039",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998740109532618
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_045",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "grass carp",
+     "ingredient_id": "ing_ca_tram",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.8741335951832533
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_054",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991475271292435
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_067",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997525811094993
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_075",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9920396934471251
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_081",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.8441505700910925
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_087",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9926106955369963
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_090",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997537633776374
+    }
+   ]
+  },
+  {
+   "image": "kaggle/fish_mirror-carp_093",
+   "ok": [],
+   "need": [
+    "ing_ca_chep"
+   ],
+   "pred": [
+    {
+     "name": "carp",
+     "ingredient_id": "ing_ca_chep",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9967929132835976
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_shrimp_002",
+   "ok": [],
+   "need": [
+    "ing_tom"
+   ],
+   "pred": [
+    {
+     "name": "shrimp",
+     "ingredient_id": "ing_tom",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997159972975588
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_shrimp_006",
+   "ok": [],
+   "need": [
+    "ing_tom"
+   ],
+   "pred": [
+    {
+     "name": "shrimp",
+     "ingredient_id": "ing_tom",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999399212287248
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_shrimp_010",
+   "ok": [],
+   "need": [
+    "ing_tom"
+   ],
+   "pred": [
+    {
+     "name": "shrimp",
+     "ingredient_id": "ing_tom",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999202539605175
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_shrimp_016",
+   "ok": [],
+   "need": [
+    "ing_tom"
+   ],
+   "pred": [
+    {
+     "name": "shrimp",
+     "ingredient_id": "ing_tom",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997114570468021
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_shrimp_017",
+   "ok": [],
+   "need": [
+    "ing_tom"
+   ],
+   "pred": [
+    {
+     "name": "shrimp",
+     "ingredient_id": "ing_tom",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998129894856632
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_shrimp_033",
+   "ok": [],
+   "need": [
+    "ing_tom"
+   ],
+   "pred": [
+    {
+     "name": "shrimp",
+     "ingredient_id": "ing_tom",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997264715012028
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_shrimp_038",
+   "ok": [],
+   "need": [
+    "ing_tom"
+   ],
+   "pred": [
+    {
+     "name": "shrimp",
+     "ingredient_id": "ing_tom",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998918859658837
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_shrimp_069",
+   "ok": [],
+   "need": [
+    "ing_tom"
+   ],
+   "pred": [
+    {
+     "name": "shrimp",
+     "ingredient_id": "ing_tom",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998589908465348
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_shrimp_102",
+   "ok": [],
+   "need": [
+    "ing_tom"
+   ],
+   "pred": [
+    {
+     "name": "shrimp",
+     "ingredient_id": "ing_tom",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999433779963618
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_salmon_022",
+   "ok": [],
+   "need": [
+    "ing_ca_hoi"
+   ],
+   "pred": [
+    {
+     "name": "salmon",
+     "ingredient_id": "ing_ca_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999101237809079
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_salmon_041",
+   "ok": [],
+   "need": [
+    "ing_ca_hoi"
+   ],
+   "pred": [
+    {
+     "name": "salmon",
+     "ingredient_id": "ing_ca_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999036874177589
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_salmon_042",
+   "ok": [],
+   "need": [
+    "ing_ca_hoi"
+   ],
+   "pred": [
+    {
+     "name": "salmon",
+     "ingredient_id": "ing_ca_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999259760571112
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_salmon_058",
+   "ok": [],
+   "need": [
+    "ing_ca_hoi"
+   ],
+   "pred": [
+    {
+     "name": "salmon",
+     "ingredient_id": "ing_ca_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998476721882059
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_salmon_099",
+   "ok": [],
+   "need": [
+    "ing_ca_hoi"
+   ],
+   "pred": [
+    {
+     "name": "salmon",
+     "ingredient_id": "ing_ca_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998516051931627
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_salmon_103",
+   "ok": [],
+   "need": [
+    "ing_ca_hoi"
+   ],
+   "pred": [
+    {
+     "name": "salmon",
+     "ingredient_id": "ing_ca_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998936757041073
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_yellowfin_tuna_013",
+   "ok": [],
+   "need": [
+    "ing_ca_ngu"
+   ],
+   "pred": [
+    {
+     "name": "tuna",
+     "ingredient_id": "ing_ca_ngu",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996289010232935
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_yellowfin_tuna_078",
+   "ok": [],
+   "need": [
+    "ing_ca_ngu"
+   ],
+   "pred": [
+    {
+     "name": "tuna",
+     "ingredient_id": "ing_ca_ngu",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9980973458110936
+    }
+   ]
+  },
+  {
+   "image": "kaggle/seafood_yellowfin_tuna_119",
+   "ok": [],
+   "need": [
+    "ing_ca_ngu"
+   ],
+   "pred": [
+    {
+     "name": "tuna",
+     "ingredient_id": "ing_ca_ngu",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998293151493579
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_bitter-gourd_022",
+   "ok": [],
+   "need": [
+    "ing_kho_qua"
+   ],
+   "pred": [
+    {
+     "name": "bitter melon",
+     "ingredient_id": "ing_kho_qua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996536551489544
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_okra_017",
+   "ok": [],
+   "need": [
+    "ing_dau_bap"
+   ],
+   "pred": [
+    {
+     "name": "okra",
+     "ingredient_id": "ing_dau_bap",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996141492566889
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_okra_026",
+   "ok": [],
+   "need": [
+    "ing_dau_bap"
+   ],
+   "pred": [
+    {
+     "name": "okra",
+     "ingredient_id": "ing_dau_bap",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998151405644667
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_sponge-gourd_012",
+   "ok": [],
+   "need": [
+    "ing_muop"
+   ],
+   "pred": [
+    {
+     "name": "luffa",
+     "ingredient_id": "ing_muop",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.968287280754511
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_sponge-gourd_013",
+   "ok": [],
+   "need": [
+    "ing_muop"
+   ],
+   "pred": [
+    {
+     "name": "aloe vera",
+     "ingredient_id": null,
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.5081341000027212
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_sponge-gourd_061",
+   "ok": [],
+   "need": [
+    "ing_muop"
+   ],
+   "pred": [
+    {
+     "name": "luffa",
+     "ingredient_id": "ing_muop",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9959189330773089
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_sponge-gourd_062",
+   "ok": [],
+   "need": [
+    "ing_muop"
+   ],
+   "pred": [
+    {
+     "name": "luffa",
+     "ingredient_id": "ing_muop",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996100899852619
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_amaranth_001",
+   "ok": [],
+   "need": [
+    "ing_rau_den"
+   ],
+   "pred": [
+    {
+     "name": "amaranth greens",
+     "ingredient_id": "ing_rau_den",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9564219407900316
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_amaranth_021",
+   "ok": [],
+   "need": [
+    "ing_rau_den"
+   ],
+   "pred": [
+    {
+     "name": "amaranth greens",
+     "ingredient_id": "ing_rau_den",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.6313300152967025
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_amaranth_038",
+   "ok": [],
+   "need": [
+    "ing_rau_den"
+   ],
+   "pred": [
+    {
+     "name": "amaranth greens",
+     "ingredient_id": "ing_rau_den",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9962756224298414
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_bottle-gourd_008",
+   "ok": [],
+   "need": [
+    "ing_bau"
+   ],
+   "pred": [
+    {
+     "name": "bottle gourd",
+     "ingredient_id": "ing_bau",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9979066436161086
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_bottle-gourd_013",
+   "ok": [],
+   "need": [
+    "ing_bau"
+   ],
+   "pred": [
+    {
+     "name": "bottle gourd",
+     "ingredient_id": "ing_bau",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9974066450432093
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_bottle-gourd_038",
+   "ok": [],
+   "need": [
+    "ing_bau"
+   ],
+   "pred": [
+    {
+     "name": "bottle gourd",
+     "ingredient_id": "ing_bau",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9989745000478722
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_bottle-gourd_039",
+   "ok": [],
+   "need": [
+    "ing_bau"
+   ],
+   "pred": [
+    {
+     "name": "bottle gourd",
+     "ingredient_id": "ing_bau",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.998632475796477
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_bottle-gourd_043",
+   "ok": [],
+   "need": [
+    "ing_bau"
+   ],
+   "pred": [
+    {
+     "name": "bottle gourd",
+     "ingredient_id": "ing_bau",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9990715410339113
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_bottle-gourd_057",
+   "ok": [],
+   "need": [
+    "ing_bau"
+   ],
+   "pred": [
+    {
+     "name": "bottle gourd",
+     "ingredient_id": "ing_bau",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9990530004533631
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_bottle-gourd_089",
+   "ok": [],
+   "need": [
+    "ing_bau"
+   ],
+   "pred": [
+    {
+     "name": "bottle gourd",
+     "ingredient_id": "ing_bau",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9725667353570799
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_beetroot_015",
+   "ok": [],
+   "need": [
+    "ing_cu_den"
+   ],
+   "pred": [
+    {
+     "name": "beetroot",
+     "ingredient_id": "ing_cu_den",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996431787915945
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_beetroot_039",
+   "ok": [],
+   "need": [
+    "ing_cu_den"
+   ],
+   "pred": [
+    {
+     "name": "beetroot",
+     "ingredient_id": "ing_cu_den",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995600233638909
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_beetroot_044",
+   "ok": [],
+   "need": [
+    "ing_cu_den"
+   ],
+   "pred": [
+    {
+     "name": "beetroot",
+     "ingredient_id": "ing_cu_den",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998670944730118
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_beetroot_047",
+   "ok": [],
+   "need": [
+    "ing_cu_den"
+   ],
+   "pred": [
+    {
+     "name": "beetroot",
+     "ingredient_id": "ing_cu_den",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993457456684781
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_beetroot_058",
+   "ok": [],
+   "need": [
+    "ing_cu_den"
+   ],
+   "pred": [
+    {
+     "name": "beetroot",
+     "ingredient_id": "ing_cu_den",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996402103662912
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_peas_029",
+   "ok": [],
+   "need": [
+    "ing_dau_ha_lan"
+   ],
+   "pred": [
+    {
+     "name": "green peas",
+     "ingredient_id": "ing_dau_ha_lan",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993947510368479
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_peas_054",
+   "ok": [],
+   "need": [
+    "ing_dau_ha_lan"
+   ],
+   "pred": [
+    {
+     "name": "green peas",
+     "ingredient_id": "ing_dau_ha_lan",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9974963763307679
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_peas_078",
+   "ok": [],
+   "need": [
+    "ing_dau_ha_lan"
+   ],
+   "pred": [
+    {
+     "name": "green peas",
+     "ingredient_id": "ing_dau_ha_lan",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991261965270674
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_spinach_003",
+   "ok": [],
+   "need": [
+    "ing_cai_bo_xoi"
+   ],
+   "pred": [
+    {
+     "name": "spinach",
+     "ingredient_id": "ing_cai_bo_xoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.996275801201223
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_spinach_027",
+   "ok": [],
+   "need": [
+    "ing_cai_bo_xoi"
+   ],
+   "pred": [
+    {
+     "name": "spinach",
+     "ingredient_id": "ing_cai_bo_xoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991757403428532
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_spinach_057",
+   "ok": [],
+   "need": [
+    "ing_cai_bo_xoi"
+   ],
+   "pred": [
+    {
+     "name": "spinach",
+     "ingredient_id": "ing_cai_bo_xoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9764801816955518
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_spinach_061",
+   "ok": [],
+   "need": [
+    "ing_cai_bo_xoi"
+   ],
+   "pred": [
+    {
+     "name": "spinach",
+     "ingredient_id": "ing_cai_bo_xoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991315669983782
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_spinach_063",
+   "ok": [],
+   "need": [
+    "ing_cai_bo_xoi"
+   ],
+   "pred": [
+    {
+     "name": "spinach",
+     "ingredient_id": "ing_cai_bo_xoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9976777327955376
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_spinach_066",
+   "ok": [],
+   "need": [
+    "ing_cai_bo_xoi"
+   ],
+   "pred": [
+    {
+     "name": "spinach",
+     "ingredient_id": "ing_cai_bo_xoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9946788542842432
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_spinach_077",
+   "ok": [],
+   "need": [
+    "ing_cai_bo_xoi"
+   ],
+   "pred": [
+    {
+     "name": "spinach",
+     "ingredient_id": "ing_cai_bo_xoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9699918455305828
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_eggplant_010",
+   "ok": [],
+   "need": [
+    "ing_ca_tim"
+   ],
+   "pred": [
+    {
+     "name": "eggplant",
+     "ingredient_id": "ing_ca_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999129835113496
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_eggplant_012",
+   "ok": [],
+   "need": [
+    "ing_ca_tim"
+   ],
+   "pred": [
+    {
+     "name": "eggplant",
+     "ingredient_id": "ing_ca_tim",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9916947489425839
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_corn_013",
+   "ok": [],
+   "need": [
+    "ing_bap"
+   ],
+   "pred": [
+    {
+     "name": "corn",
+     "ingredient_id": "ing_bap",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9978184711441641
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_corn_039",
+   "ok": [],
+   "need": [
+    "ing_bap"
+   ],
+   "pred": [
+    {
+     "name": "corn",
+     "ingredient_id": "ing_bap",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999208513000997
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_corn_040",
+   "ok": [],
+   "need": [
+    "ing_bap"
+   ],
+   "pred": [
+    {
+     "name": "corn",
+     "ingredient_id": "ing_bap",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999189442570325
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_corn_054",
+   "ok": [],
+   "need": [
+    "ing_bap"
+   ],
+   "pred": [
+    {
+     "name": "corn",
+     "ingredient_id": "ing_bap",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997369742997422
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_sweetpotato_012",
+   "ok": [],
+   "need": [
+    "ing_khoai_lang"
+   ],
+   "pred": [
+    {
+     "name": "sweet potato",
+     "ingredient_id": "ing_khoai_lang",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996839400199247
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_sweetpotato_021",
+   "ok": [],
+   "need": [
+    "ing_khoai_lang"
+   ],
+   "pred": [
+    {
+     "name": "sweet potato",
+     "ingredient_id": "ing_khoai_lang",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995282187026759
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_pumpkin_025",
+   "ok": [],
+   "need": [
+    "ing_bi_do"
+   ],
+   "pred": [
+    {
+     "name": "pumpkin",
+     "ingredient_id": "ing_bi_do",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9934108226641863
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_pumpkin_028",
+   "ok": [],
+   "need": [
+    "ing_bi_do"
+   ],
+   "pred": [
+    {
+     "name": "pumpkin",
+     "ingredient_id": "ing_bi_do",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9986804303198753
+    }
+   ]
+  },
+  {
+   "image": "kaggle/food51_pumpkin_040",
+   "ok": [],
+   "need": [
+    "ing_bi_do"
+   ],
+   "pred": [
+    {
+     "name": "pumpkin",
+     "ingredient_id": "ing_bi_do",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9989847497339149
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-ketumbar_002",
+   "ok": [],
+   "need": [
+    "ing_ngo_ri"
+   ],
+   "pred": [
+    {
+     "name": "cilantro",
+     "ingredient_id": "ing_ngo_ri",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995539515980459
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-ketumbar_016",
+   "ok": [],
+   "need": [
+    "ing_ngo_ri"
+   ],
+   "pred": [
+    {
+     "name": "cilantro",
+     "ingredient_id": "ing_ngo_ri",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9986868025569882
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-ketumbar_029",
+   "ok": [],
+   "need": [
+    "ing_ngo_ri"
+   ],
+   "pred": [
+    {
+     "name": "cilantro",
+     "ingredient_id": "ing_ngo_ri",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9991118602302359
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-ketumbar_032",
+   "ok": [],
+   "need": [
+    "ing_ngo_ri"
+   ],
+   "pred": [
+    {
+     "name": "cilantro",
+     "ingredient_id": "ing_ngo_ri",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9990110146087409
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-ketumbar_057",
+   "ok": [],
+   "need": [
+    "ing_ngo_ri"
+   ],
+   "pred": [
+    {
+     "name": "cilantro",
+     "ingredient_id": "ing_ngo_ri",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9987874696393032
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-ketumbar_073",
+   "ok": [],
+   "need": [
+    "ing_ngo_ri"
+   ],
+   "pred": [
+    {
+     "name": "cilantro",
+     "ingredient_id": "ing_ngo_ri",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9986543734618702
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-ketumbar_084",
+   "ok": [],
+   "need": [
+    "ing_ngo_ri"
+   ],
+   "pred": [
+    {
+     "name": "cilantro",
+     "ingredient_id": "ing_ngo_ri",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994367925078413
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-ketumbar_088",
+   "ok": [],
+   "need": [
+    "ing_ngo_ri"
+   ],
+   "pred": [
+    {
+     "name": "cilantro",
+     "ingredient_id": "ing_ngo_ri",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993962819182521
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_jahe_008",
+   "ok": [],
+   "need": [
+    "ing_gung"
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "ingredient_id": "ing_gung",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999362037050581
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_jahe_028",
+   "ok": [],
+   "need": [
+    "ing_gung"
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "ingredient_id": "ing_gung",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995985362671367
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lengkuas_009",
+   "ok": [],
+   "need": [
+    "ing_rieng"
+   ],
+   "pred": [
+    {
+     "name": "galangal",
+     "ingredient_id": "ing_rieng",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.5963907342605681
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lengkuas_013",
+   "ok": [],
+   "need": [
+    "ing_rieng"
+   ],
+   "pred": [
+    {
+     "name": "galangal",
+     "ingredient_id": "ing_rieng",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9962699561740045
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lengkuas_017",
+   "ok": [],
+   "need": [
+    "ing_rieng"
+   ],
+   "pred": [
+    {
+     "name": "ginger",
+     "ingredient_id": "ing_gung",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.8659822969896153
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lengkuas_051",
+   "ok": [],
+   "need": [
+    "ing_rieng"
+   ],
+   "pred": [
+    {
+     "name": "galangal",
+     "ingredient_id": "ing_rieng",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9962092264965764
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lengkuas_059",
+   "ok": [],
+   "need": [
+    "ing_rieng"
+   ],
+   "pred": [
+    {
+     "name": "galangal",
+     "ingredient_id": "ing_rieng",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9963016501204508
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lengkuas_078",
+   "ok": [],
+   "need": [
+    "ing_rieng"
+   ],
+   "pred": [
+    {
+     "name": "galangal",
+     "ingredient_id": "ing_rieng",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9905083287595432
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lengkuas_079",
+   "ok": [],
+   "need": [
+    "ing_rieng"
+   ],
+   "pred": [
+    {
+     "name": "galangal",
+     "ingredient_id": "ing_rieng",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9959805690464675
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_kunyit_058",
+   "ok": [],
+   "need": [
+    "ing_nghe"
+   ],
+   "pred": [
+    {
+     "name": "turmeric root",
+     "ingredient_id": "ing_nghe",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9981752168617628
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_kunyit_059",
+   "ok": [],
+   "need": [
+    "ing_nghe"
+   ],
+   "pred": [
+    {
+     "name": "turmeric root",
+     "ingredient_id": "ing_nghe",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9984329312227748
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_kunyit_079",
+   "ok": [],
+   "need": [
+    "ing_nghe"
+   ],
+   "pred": [
+    {
+     "name": "turmeric root",
+     "ingredient_id": "ing_nghe",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9966197169144874
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_kunyit_088",
+   "ok": [],
+   "need": [
+    "ing_nghe"
+   ],
+   "pred": [
+    {
+     "name": "turmeric root",
+     "ingredient_id": "ing_nghe",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9982760823759513
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-jeruk_026",
+   "ok": [],
+   "need": [
+    "ing_la_chanh"
+   ],
+   "pred": [
+    {
+     "name": "lime leaves",
+     "ingredient_id": "ing_la_chanh",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9998986804693963
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-jeruk_049",
+   "ok": [],
+   "need": [
+    "ing_la_chanh"
+   ],
+   "pred": [
+    {
+     "name": "lime leaves",
+     "ingredient_id": "ing_la_chanh",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997560312542199
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_daun-jeruk_085",
+   "ok": [],
+   "need": [
+    "ing_la_chanh"
+   ],
+   "pred": [
+    {
+     "name": "lime leaves",
+     "ingredient_id": "ing_la_chanh",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9999309815492852
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_bawang-putih_038",
+   "ok": [],
+   "need": [
+    "ing_toi"
+   ],
+   "pred": [
+    {
+     "name": "garlic",
+     "ingredient_id": "ing_toi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996619067234319
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_asam-jawa_021",
+   "ok": [],
+   "need": [
+    "ing_me_chua"
+   ],
+   "pred": [
+    {
+     "name": "tamarind",
+     "ingredient_id": "ing_me_chua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997899838302697
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_asam-jawa_035",
+   "ok": [],
+   "need": [
+    "ing_me_chua"
+   ],
+   "pred": [
+    {
+     "name": "tamarind",
+     "ingredient_id": "ing_me_chua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9996947724574002
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_asam-jawa_040",
+   "ok": [],
+   "need": [
+    "ing_me_chua"
+   ],
+   "pred": [
+    {
+     "name": "tamarind",
+     "ingredient_id": "ing_me_chua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997684146591658
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_asam-jawa_083",
+   "ok": [],
+   "need": [
+    "ing_me_chua"
+   ],
+   "pred": [
+    {
+     "name": "tamarind",
+     "ingredient_id": "ing_me_chua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9997236109394073
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_asam-jawa_088",
+   "ok": [],
+   "need": [
+    "ing_me_chua"
+   ],
+   "pred": [
+    {
+     "name": "tamarind",
+     "ingredient_id": "ing_me_chua",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995181948645272
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_bunga-lawang_003",
+   "ok": [],
+   "need": [
+    "ing_hoa_hoi"
+   ],
+   "pred": [
+    {
+     "name": "star anise",
+     "ingredient_id": "ing_hoa_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9985291382646198
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_bunga-lawang_053",
+   "ok": [],
+   "need": [
+    "ing_hoa_hoi"
+   ],
+   "pred": [
+    {
+     "name": "star anise",
+     "ingredient_id": "ing_hoa_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9981885188040514
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_bunga-lawang_077",
+   "ok": [],
+   "need": [
+    "ing_hoa_hoi"
+   ],
+   "pred": [
+    {
+     "name": "star anise",
+     "ingredient_id": "ing_hoa_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9988955717792345
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_bunga-lawang_096",
+   "ok": [],
+   "need": [
+    "ing_hoa_hoi"
+   ],
+   "pred": [
+    {
+     "name": "star anise",
+     "ingredient_id": "ing_hoa_hoi",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993373407796363
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_kayu-manis_047",
+   "ok": [],
+   "need": [
+    "ing_que"
+   ],
+   "pred": [
+    {
+     "name": "cinnamon",
+     "ingredient_id": "ing_que",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993040667750498
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_kayu-manis_072",
+   "ok": [],
+   "need": [
+    "ing_que"
+   ],
+   "pred": [
+    {
+     "name": "cinnamon",
+     "ingredient_id": "ing_que",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9995366781540447
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_kayu-manis_076",
+   "ok": [],
+   "need": [
+    "ing_que"
+   ],
+   "pred": [
+    {
+     "name": "cinnamon",
+     "ingredient_id": "ing_que",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993193132290557
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_kayu-manis_097",
+   "ok": [],
+   "need": [
+    "ing_que"
+   ],
+   "pred": [
+    {
+     "name": "cinnamon",
+     "ingredient_id": "ing_que",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9993954156570907
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lada_004",
+   "ok": [],
+   "need": [
+    "ing_tieu"
+   ],
+   "pred": [
+    {
+     "name": "black pepper",
+     "ingredient_id": "ing_tieu",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994637750821846
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lada_032",
+   "ok": [],
+   "need": [
+    "ing_tieu"
+   ],
+   "pred": [
+    {
+     "name": "black pepper",
+     "ingredient_id": "ing_tieu",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9982611193894397
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lada_033",
+   "ok": [],
+   "need": [
+    "ing_tieu"
+   ],
+   "pred": [
+    {
+     "name": "black pepper",
+     "ingredient_id": "ing_tieu",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9994437677473119
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lada_045",
+   "ok": [],
+   "need": [
+    "ing_tieu"
+   ],
+   "pred": [
+    {
+     "name": "black pepper",
+     "ingredient_id": "ing_tieu",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9983838015731116
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lada_076",
+   "ok": [],
+   "need": [
+    "ing_tieu"
+   ],
+   "pred": [
+    {
+     "name": "black pepper",
+     "ingredient_id": "ing_tieu",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9975617515331322
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_lada_085",
+   "ok": [],
+   "need": [
+    "ing_tieu"
+   ],
+   "pred": [
+    {
+     "name": "black pepper",
+     "ingredient_id": "ing_tieu",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.999152607005272
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_wijen_021",
+   "ok": [],
+   "need": [
+    "ing_hat_me"
+   ],
+   "pred": [
+    {
+     "name": "sesame seeds",
+     "ingredient_id": "ing_hat_me",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9986548726258621
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_wijen_027",
+   "ok": [],
+   "need": [
+    "ing_hat_me"
+   ],
+   "pred": [
+    {
+     "name": "sesame seeds",
+     "ingredient_id": "ing_hat_me",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9987058030950204
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_wijen_028",
+   "ok": [],
+   "need": [
+    "ing_hat_me"
+   ],
+   "pred": [
+    {
+     "name": "sesame seeds",
+     "ingredient_id": "ing_hat_me",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9990433364841332
+    }
+   ]
+  },
+  {
+   "image": "kaggle/spices_wijen_074",
+   "ok": [],
+   "need": [
+    "ing_hat_me"
+   ],
+   "pred": [
+    {
+     "name": "sesame seeds",
+     "ingredient_id": "ing_hat_me",
+     "quantity": 1.0,
+     "counted": false,
+     "p": 0.9984450359783
+    }
+   ]
+  }
+ ]
+}

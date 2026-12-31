@@ -1,0 +1,8638 @@
+{
+ "summary": {
+  "backends": {
+   "receipt": [
+    "trained"
+   ],
+   "photo": [
+    "trained"
+   ],
+   "name": [
+    "trained"
+   ],
+   "substitution": [
+    "trained"
+   ]
+  },
+  "receipt": {
+   "receipts": 128,
+   "food_lines": 239,
+   "name_read": 0.9623,
+   "id_correct": 0.8577,
+   "line_fully_correct": 0.8452,
+   "name_and_quantity_correct": 0.9498,
+   "extra_lines": 3,
+   "non_food_lines": 42,
+   "non_food_taken": 0,
+   "vat_bag_total_taken": 1,
+   "no_food_receipts": 23,
+   "no_food_correct": 21,
+   "rejected_images": 0,
+   "auto_accepted": 87,
+   "auto_accepted_correct": 0.9425,
+   "seconds_median": 1.4976,
+   "seconds_p95": 4.5133,
+   "seconds_max": 6.1007
+  },
+  "photo": {
+   "photos": 160,
+   "rejected_images": 0,
+   "real_scene": {
+    "items": 174,
+    "recall": 0.7644,
+    "precision": 1.0,
+    "wrong_items": 0,
+    "unknown_names": 0,
+    "auto_accepted": 107,
+    "auto_accepted_correct": 1.0
+   },
+   "single_item": {
+    "items": 108,
+    "recall": 0.9815,
+    "precision": 0.9815,
+    "wrong_items": 2,
+    "unknown_names": 0,
+    "auto_accepted": 108,
+    "auto_accepted_correct": 0.9815
+   },
+   "all": {
+    "items": 282,
+    "recall": 0.8475,
+    "precision": 0.9917,
+    "wrong_items": 2,
+    "unknown_names": 0,
+    "auto_accepted": 215,
+    "auto_accepted_correct": 0.9907
+   },
+   "seconds_median": 0.4957,
+   "seconds_p95": 1.5561,
+   "seconds_max": 2.6774
+  },
+  "name": {
+   "names": 178,
+   "correct": 0.9494,
+   "auto_accepted": 126,
+   "auto_accepted_correct": 0.9762
+  },
+  "substitution": {
+   "scenarios": 320,
+   "invented": 0,
+   "with_suggestion": 87,
+   "known_answer_in_stock": 78,
+   "known_answer_chosen": 78,
+   "seconds_max": 0.002
+  }
+ },
+ "details": {
+  "receipt": [
+   {
+    "id": "mcocr_public_145013atlmq",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh tipo salsa 360g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Kẹo cao su xyliton vỉ 6k",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "kẹo Lot 100 150g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Kẹo yupi 108g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Bánh gạo one one ngọt 230g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Nước coca 1,5l",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bánh tipo salsa 360g",
+      null,
+      360.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Kẹo cao su xyliton vỉ 6k",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "kẹo Lot 100 150g",
+      null,
+      150.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Kẹo yupi 108g",
+      null,
+      108.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Bánh gạo one one ngọt 230g",
+      null,
+      230.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Nước coca 1,5l",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013atnil",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145013azaup",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh Bibica 350g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bánh Bibica 350g",
+      null,
+      350.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013bajyy",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_xư dng ống 500g",
+      "quantity": 8,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_xuong_heo"
+     }
+    ],
+    "result": [
+     [
+      "CP_xường ông 500g",
+      "ing_xuong_heo",
+      4000.0,
+      "g",
+      0.87,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013ckwpd",
+    "error": null,
+    "truth": [
+     {
+      "name": "DH FOODS Muối ớt chanh Nha Trang 200g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "DH FOODS MUỐI ớt chanh Nha Trang 200g",
+      null,
+      200.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013cleap",
+    "error": null,
+    "truth": [
+     {
+      "name": "Đậu Phộng Mực Cay Pinattsu100-95gr T/50g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Layõs vị Tảo biển Nori 52/56g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Đậu Phộng Mực Cay Pinatsu100-95gr T/50g",
+      null,
+      50.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Layös vì Táo biển Nori 52/56g",
+      null,
+      56.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013dhnii",
+    "error": null,
+    "truth": [
+     {
+      "name": "bò khô miếng nguyên thanh t N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "đậu phộng, đậu hà lan pure N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh cùi dừa",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "bò khô miếng nguyên thanh t N0",
+      "ing_mien",
+      1.0,
+      "gói",
+      0.44,
+      true
+     ],
+     [
+      "đậu phong, đậu hà lan pure NC",
+      "ing_dau_phong",
+      0.6,
+      "g",
+      0.7,
+      true
+     ],
+     [
+      "bánh cùi dừa",
+      "ing_banh_quy",
+      12.0,
+      "g",
+      0.53,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013drlui",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bimbim Swing + O&#39;star + Toonies",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Tương ớt Chinsu 500g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_tuong_ot"
+     },
+     {
+      "name": "Yomost Bạc hà Việt quất 170ml",
+      "quantity": 8,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Tương ớt Chinsu 500g",
+      "ing_tuong_ot",
+      500.0,
+      "ml",
+      0.91,
+      false
+     ],
+     [
+      "Yomost Bạc hà Việt quất 170ml",
+      null,
+      1360.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013dwbmu",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_xưđng ống 500g",
+      "quantity": 10,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_xuong_heo"
+     }
+    ],
+    "result": [
+     [
+      "CP_xường ống 500g",
+      "ing_xuong_heo",
+      5000.0,
+      "g",
+      0.86,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013egelf",
+    "error": null,
+    "truth": [
+     {
+      "name": "Phô mai Vinamilk hộp 120g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_pho_mai"
+     },
+     {
+      "name": "Cải xanh (cải canh) L1 Vineco",
+      "quantity": 0.522,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_cai_be_xanh"
+     },
+     {
+      "name": "Cà chua đở DL L1 Vineco",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_ca_chua"
+     }
+    ],
+    "result": [
+     [
+      "Phở mai vinamilk hộp 120g",
+      "ing_pho_mai",
+      120.0,
+      "g",
+      0.89,
+      false
+     ],
+     [
+      "Cải xanh (cải canh) L1 Vineco",
+      "ing_cai_be_xanh",
+      522.0,
+      "g",
+      0.84,
+      false
+     ],
+     [
+      "Cà chua đỏ DL L1 Vineco",
+      "ing_ca_chua",
+      1.0,
+      "quả",
+      0.87,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013eknsk",
+    "error": null,
+    "truth": [
+     {
+      "name": "Canh ga Kg-CP",
+      "quantity": 0.41,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_canh_ga"
+     }
+    ],
+    "result": [
+     [
+      "Canh ga Kg-CP",
+      "ing_canh_ga",
+      410.0,
+      "g",
+      0.92,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013fomil",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_Xưởng ống 500g",
+      "quantity": 4,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_xuong_heo"
+     },
+     {
+      "name": "Xà lách lolo xanh L1 Vineco",
+      "quantity": 0.46,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_xa_lach"
+     }
+    ],
+    "result": [
+     [
+      "CP_xường ống 500g",
+      "ing_xuong_heo",
+      2000.0,
+      "g",
+      0.9,
+      false
+     ],
+     [
+      "Xà lách 10l0 xanh L1 Vineco",
+      "ing_xa_lach",
+      460.0,
+      "g",
+      0.82,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013fxcgs",
+    "error": null,
+    "truth": [
+     {
+      "name": "Xương ức gà CP 1KG",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "xưởng ức gà CP 1KG",
+      null,
+      1000.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013kokcl",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì chính ajinomoto 1kg",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     }
+    ],
+    "result": [
+     [
+      "Mì chính ajinomoto 1kg",
+      "ing_bot_ngot",
+      2000.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013laizk",
+    "error": null,
+    "truth": [
+     {
+      "name": "Kẹo SocolaRock 2 scissor Paper oản tù tì",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Keo Socola Rock 2 kiếm",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Kẹo SocolaRock 2 Scissor Paper oăn tù tì",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "Kẹo Socola Rock 2 kiêm",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013lplfx",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa đậu nành goldsoy 200ml",
+      "quantity": 10,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa túi fino không đường VN",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     }
+    ],
+    "result": [
+     [
+      "sữa đậu nành goldsoy 200ml",
+      null,
+      2000.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Sữa tươi fino không đường VN",
+      "ing_sua_tuoi",
+      2000.0,
+      "ml",
+      0.8,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013luuro",
+    "error": null,
+    "truth": [
+     {
+      "name": "NƯỚC cam có tép Teppy Minute Maid chai 1L",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Cháo thịt băm Gầu ở gói 50g",
+      "quantity": 3,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sốt gia vị thịt nướng sả Barona gói 80g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Mùi ta (ngò rí)",
+      "quantity": 0.022,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_ngo_ri"
+     },
+     {
+      "name": "Hành lá",
+      "quantity": 0.024,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_hanh_la"
+     }
+    ],
+    "result": [
+     [
+      "Nước cam có tép Teppy Minute Maid chai 1L",
+      null,
+      2000.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Cháo thịt băm Gấu ở gói 50g",
+      null,
+      150.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Sốt gia vị thịt nướng sả Barona gói 80g",
+      null,
+      80.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Mùi ta (ngô rí)",
+      "ing_ngo_ri",
+      22.0,
+      "g",
+      0.77,
+      false
+     ],
+     [
+      "Hành lá",
+      "ing_hanh_la",
+      24.0,
+      "g",
+      0.95,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013nkpao",
+    "error": null,
+    "truth": [
+     {
+      "name": "TRIDENT Kẹo gum KĐ trái cây 26.6g (T144)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "TRIDENT Kẹo gum KĐ trái cây",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013nsktd",
+    "error": null,
+    "truth": [
+     {
+      "name": "Táo rockit New Zealand",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_tao"
+     }
+    ],
+    "result": [
+     [
+      "Táo rockit New Zealand",
+      "ing_tao",
+      1.0,
+      "quả",
+      0.55,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013nvoah",
+    "error": null,
+    "truth": [
+     {
+      "name": "Nước coca 1,5l",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Dầu cái lân 1 L",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_dau_an"
+     },
+     {
+      "name": "Bột canh hải châu 190g",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_canh"
+     },
+     {
+      "name": "Bánh OREO 137g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_quy"
+     },
+     {
+      "name": "Bún bò huế và bún giò heo",
+      "quantity": 4,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Nước coca 1,5l",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Dầu cải lân 1 L",
+      "ing_dau_ha_lan",
+      1000.0,
+      "ml",
+      0.72,
+      true
+     ],
+     [
+      "Bột canh hải châu 190g",
+      "ing_bot_canh",
+      950.0,
+      "g",
+      0.94,
+      false
+     ],
+     [
+      "Bánh OREO 137g",
+      null,
+      137.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Bún bò Huế và bún giò heo",
+      null,
+      4.0,
+      "gói",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013otqcx",
+    "error": null,
+    "truth": [
+     {
+      "name": "mì kokomi mì 90 N0",
+      "quantity": 30,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     }
+    ],
+    "result": [
+     [
+      "mì kokomi mì 90 N0",
+      "ing_mi_goi",
+      30.0,
+      "gói",
+      0.66,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013pytgf",
+    "error": null,
+    "truth": [
+     {
+      "name": "Gum LOT.XYL.Lime Mint hu1",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Gum LOT.XYL.Lime Mint hui",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013qqkij",
+    "error": null,
+    "truth": [
+     {
+      "name": "bánh mì kđ piza N0",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "bánh mì bò kđ",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     }
+    ],
+    "result": [
+     [
+      "bánh mì kđ piza N0",
+      "ing_banh_mi",
+      2.0,
+      "ổ",
+      0.85,
+      false
+     ],
+     [
+      "bánh mì bò kđ",
+      "ing_banh_mi",
+      2.0,
+      "ổ",
+      0.77,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013rcioe",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì Hảo Hảo tôm chua cay 75g",
+      "quantity": 5,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Hạt bi Tân Việt 200g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Mì Hảo Hảo tôm chua cay 75g",
+      "ing_mi_goi",
+      5.0,
+      "gói",
+      0.83,
+      false
+     ],
+     [
+      "Hạt bí Tân Việt 200g",
+      null,
+      200.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013shecj",
+    "error": null,
+    "truth": [
+     {
+      "name": "Giá đỗ L1 Vineco",
+      "quantity": 0.978,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_gia_do"
+     }
+    ],
+    "result": [
+     [
+      "Giá đỗ L1 Vineco",
+      "ing_gia_do",
+      978.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013tcvim",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh mì ruốc xúc xích kđ",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "chả viên hương tôm trí thần N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Mì chính ajingon 1,8kg",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     },
+     {
+      "name": "Bột canh hải châu 190g",
+      "quantity": 6,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_canh"
+     },
+     {
+      "name": "hương dương 0,4kg",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Mì chính ajingon 1.8kg",
+      "ing_bot_ngot",
+      1800.0,
+      "g",
+      0.65,
+      true
+     ],
+     [
+      "Bột canh hải châu 190g",
+      "ing_bot_canh",
+      1140.0,
+      "g",
+      0.92,
+      false
+     ],
+     [
+      "hướng dương 0.4kg",
+      "ing_dau_an",
+      400.0,
+      "ml",
+      0.62,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013wokiq",
+    "error": null,
+    "truth": [
+     {
+      "name": "Tra xanh C2 hchanh pet 36",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Tra xanh C2 hchanh pet 36",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013ywvkx",
+    "error": null,
+    "truth": [
+     {
+      "name": "Cháo Sườn hầm đậu xanh 50g",
+      "quantity": 3,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Cháo Tổ Yến TN 50g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Cháo Tổ Yen Thit 50g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Cháo Suôn hầm đậu xanh 50g",
+      null,
+      150.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Cháo Tǒ Yến TN 50g",
+      null,
+      50.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Cháo Tǒ Yen Thịt 50g",
+      null,
+      50.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014anjdg",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mắm nam ngư 500ml",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": "ing_nuoc_mam"
+     },
+     {
+      "name": "mì phở gà good gói 68g N0",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     }
+    ],
+    "result": [
+     [
+      "Mắm nam ngư 500ml",
+      "ing_nuoc_mam",
+      500.0,
+      "ml",
+      0.91,
+      false
+     ],
+     [
+      "mì phở gà good gói 68g N0",
+      null,
+      340.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014bznim",
+    "error": null,
+    "truth": [
+     {
+      "name": "OTTO-Bánh ăn sáng sợi thịt t gà 90g(18gx5)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "CHIN-SU Tương ớt chai eo 2b1 x 6 x 500gr",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_tuong_ot"
+     },
+     {
+      "name": "VMGOOD Bột chiên giòn sẵn gia vị 150gT60",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_chien_gion"
+     },
+     {
+      "name": "MML_Thịt heo xay loại 1 (S)",
+      "quantity": 0.357,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_heo_xay"
+     },
+     {
+      "name": "MML_Thịt heo xay loại 1 (S)",
+      "quantity": 0.342,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_heo_xay"
+     },
+     {
+      "name": "MML_Thịt đùi heo (S)",
+      "quantity": 0.481,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_heo"
+     }
+    ],
+    "result": [
+     [
+      "OTTO-Bánh an sáng sợi thịt gà 90g(18g)x5)",
+      null,
+      18.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "CHIN-SU Tôm dẹt chai eo 2bl x 6 x 500gr",
+      null,
+      3000.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "VMGOOD Bột chiên giòn sẵn gia vị 150gT60",
+      "ing_bot_chien_gion",
+      1.0,
+      "gói",
+      0.9,
+      true
+     ],
+     [
+      "MML_Thịt heo xay loại 1 (s)",
+      "ing_thit_heo_xay",
+      357.0,
+      "g",
+      0.88,
+      false
+     ],
+     [
+      "MML_Thịt heo xay loại 1 (s)",
+      "ing_thit_heo_xay",
+      342.0,
+      "g",
+      0.92,
+      false
+     ],
+     [
+      "MML_Thịt đùi heo (s)",
+      "ing_thit_heo",
+      481.0,
+      "g",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014cbbmj",
+    "error": null,
+    "truth": [
+     {
+      "name": "kem tràng tiền mít tố nữ",
+      "quantity": 10,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa chua đường VNM 100g",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     }
+    ],
+    "result": [
+     [
+      "kem tràng tiền mít tố nữ",
+      null,
+      10.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "Sữa chua đường VNM 100g",
+      "ing_sua_chua",
+      8.0,
+      "hộp",
+      0.71,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014ccyis",
+    "error": null,
+    "truth": [
+     {
+      "name": "Kẹo chew gói nhỏ các loại 1",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh quy mứt hỗn hợp bisla N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_quy"
+     },
+     {
+      "name": "bánh kem xốp đại phát N0",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Kẹo chew gói nhỏ các loại 1",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "bánh quy mút hỗn hợp bisla N0",
+      "ing_banh_quy",
+      12.0,
+      "g",
+      0.88,
+      true
+     ],
+     [
+      "bánh kem xốp đại phát N0",
+      null,
+      1.0,
+      "hộp",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014cgzmv",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa chua vnm 100%",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     },
+     {
+      "name": "Sữa chua đường VNM 100g",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     },
+     {
+      "name": "Sữa chua VNM ko đường",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     },
+     {
+      "name": "Sữa chua susu VNM",
+      "quantity": 12,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "sữa chua vnm 100%",
+      "ing_sua_chua",
+      8.0,
+      "hộp",
+      0.69,
+      true
+     ],
+     [
+      "Sữa chua đường VNM 100g",
+      "ing_sua_chua",
+      8.0,
+      "hộp",
+      0.71,
+      true
+     ],
+     [
+      "Sữa chua VNM ko đường",
+      "ing_sua_chua",
+      1.0,
+      "hộp",
+      0.7,
+      true
+     ],
+     [
+      "Sữa chua susu VNM",
+      "ing_sua_chua",
+      12.0,
+      "hộp",
+      0.58,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014dxqop",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014ekpfi",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa bột optimum gold 3 900g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "cháo gạo koshihikari matsuy N()",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "sữa bột optimum gold 3 900g NĐ",
+      null,
+      900.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "cháo gạo koshihikari matsuy N0",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014fgfzb",
+    "error": null,
+    "truth": [
+     {
+      "name": "Sữa VNM không đường 1Lit",
+      "quantity": 2,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     }
+    ],
+    "result": [
+     [
+      "Sữa VNM không đường 1Lit",
+      "ing_sua_tuoi",
+      2000.0,
+      "ml",
+      0.79,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014fhmjg",
+    "error": null,
+    "truth": [
+     {
+      "name": "Canh ga Kg-CP",
+      "quantity": 0.41,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_canh_ga"
+     }
+    ],
+    "result": [
+     [
+      "Canh ga Kg-CP",
+      "ing_canh_ga",
+      410.0,
+      "g",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014futkh",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa đậu nành óc chó, hạnh nh N0",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "ưC12T856 ngô nếp sấy giòn cay 145/18",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "muối omai ba thu",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "SDN Fami gói 200ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "sữa đậu nành goldsoy 200ml",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "sữa đậu nành ốc chó,hạnh nh N0",
+      null,
+      4.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "muối omai ba thu",
+      "ing_muoi",
+      1.0,
+      "gói",
+      0.41,
+      true
+     ],
+     [
+      "SDN Fami gói 200ml",
+      null,
+      200.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "sữa đậu nành goldsoy 200ml",
+      null,
+      400.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014fvnus",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì kokomi Tôm gà",
+      "quantity": 30,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "SDN fami hộp 200ml N0",
+      "quantity": 12,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Mì kokomi Tôm gà",
+      "ing_mi_goi",
+      30.0,
+      "gói",
+      0.72,
+      true
+     ],
+     [
+      "SDN fami hộp 200ml N0",
+      null,
+      2400.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014gcmnd",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bia 333",
+      "quantity": 1,
+      "unit": "lon",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bia sài gòn",
+      "quantity": 3,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bia việt N0",
+      "quantity": 1,
+      "unit": "lon",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bò khô miếng nguyên thanh t N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "heo khô cháy tỏi NO",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "gà xé cay N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "trà thái, hồng trà chai 300 N0",
+      "quantity": 2,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "kem merino celano 3 viên",
+      "quantity": 5,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bia 333",
+      null,
+      1.0,
+      "lon",
+      0.5,
+      true
+     ],
+     [
+      "bia sài gòn",
+      null,
+      3.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "bia việt N0",
+      null,
+      1.0,
+      "lon",
+      0.5,
+      true
+     ],
+     [
+      "bò khô miến nguyên thanh t N0",
+      "ing_mien",
+      1.0,
+      "gói",
+      0.59,
+      true
+     ],
+     [
+      "heo khô cháy tỏi N0",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "gà xé cay N0",
+      "ing_thit_ga",
+      1500.0,
+      "g",
+      0.38,
+      true
+     ],
+     [
+      "trá thái, hồng trà chai 300 N0",
+      null,
+      2.0,
+      "chai",
+      0.5,
+      true
+     ],
+     [
+      "kem merino celano 3 viên",
+      null,
+      5.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014gkduf",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_Nem thịt đặc biệt 500g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "CP_Nem thịt đặc biệt 500g",
+      null,
+      500.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014gobol",
+    "error": null,
+    "truth": [
+     {
+      "name": "VMNK Nho đổ không hạt Mỹ",
+      "quantity": 0.544,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_nho"
+     }
+    ],
+    "result": [
+     [
+      "VMNK Nho đỏ không hạt Mỹ",
+      "ing_nho",
+      544.0,
+      "g",
+      0.86,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014gsbke",
+    "error": null,
+    "truth": [
+     {
+      "name": "Trứng gà tươi Dabaco hộp 10 quả",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_trung_ga"
+     },
+     {
+      "name": "Bánh cốm đậu xanh trân BẢO MINH 85g",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Trứng gà tươi Dabaco hộp 10 quả",
+      "ing_trung_ga",
+      10.0,
+      "quả",
+      0.93,
+      false
+     ],
+     [
+      "Bánh cốm đậu xanh trân BẢO MINH 85g",
+      null,
+      170.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014hjsxj",
+    "error": null,
+    "truth": [
+     {
+      "name": "Ca chua Mien Bac kg",
+      "quantity": 0.148,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_ca_chua"
+     }
+    ],
+    "result": [
+     [
+      "Ca chua Mien Bac kg",
+      "ing_ca_chua",
+      148.0,
+      "g",
+      0.76,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014hpikq",
+    "error": null,
+    "truth": [
+     {
+      "name": "T2.CMUSUBI Gà áp CH",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "T2.GMUSUBI gia an CH",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014kfgle",
+    "error": null,
+    "truth": [
+     {
+      "name": "Kẹo Oishi các loại gói 90g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "mì chính ajinomoto 2kg",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     }
+    ],
+    "result": [
+     [
+      "Kẹo Oishi các loại gói 90g",
+      null,
+      90.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "mì chính ajinomoto 2kg",
+      "ing_bot_ngot",
+      2000.0,
+      "g",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014khrvg",
+    "error": null,
+    "truth": [
+     {
+      "name": "mì omachi 102 bò nấu dưa ch N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "mì omachi bò hầm nấu gói 10 N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "bánh mì bò kđ",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "Mì omachi bò 82g",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Sữa kun socola, đường 180ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa kun cam, dâu 180ml",
+      "quantity": 4,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "mì omachi 102 bò nấu dưa ch N0",
+      "ing_mi_goi",
+      1.0,
+      "gói",
+      0.84,
+      false
+     ],
+     [
+      "mì omachi bò hầm nấu gói 10 N0",
+      "ing_mi_goi",
+      1.0,
+      "gói",
+      0.78,
+      false
+     ],
+     [
+      "bánh mì bò kã",
+      "ing_banh_mi",
+      2.0,
+      "ổ",
+      0.89,
+      false
+     ],
+     [
+      "Mì omachi bò 82g",
+      "ing_mi_goi",
+      5.0,
+      "gói",
+      0.64,
+      true
+     ],
+     [
+      "Sữa kun socola, đường 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Sữa kun cam, dâu 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014ksyep",
+    "error": null,
+    "truth": [
+     {
+      "name": "NGK Ice+sori beauti pet 3",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "NGK Ice+sori beauti pet 3",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014kupdx",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh pháp Tràng An 275g",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Bánh tipo túi 220g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bánh pháp Tràng An 275g",
+      null,
+      550.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Bánh tipo túi 220g",
+      null,
+      220.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014kyxew",
+    "error": null,
+    "truth": [
+     {
+      "name": "xúc xích cp 8, 10 dài",
+      "quantity": 2,
+      "unit": "túi",
+      "type": "food",
+      "ingredient_id": "ing_xuc_xich"
+     },
+     {
+      "name": "chả viên hải sản rau củ gói N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Nước Sprite 1,5l",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Nước Fanta 1,5l",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "xúc xích cp 8, 10 dài",
+      "ing_xuc_xich",
+      2.0,
+      "cây",
+      0.91,
+      false
+     ],
+     [
+      "chả viên hải sản rau củ gói N0",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "Nước Sprite 1,5l",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Nước Fanta 1,5l",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014nrger",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì kokomi Tôm gà",
+      "quantity": 8,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "kem pon trắng hồng tk ngày 5",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Mắm nam ngư 750ml",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": "ing_nuoc_mam"
+     }
+    ],
+    "result": [
+     [
+      "Mì kokomi Tôm gà",
+      "ing_mi_goi",
+      8.0,
+      "gói",
+      0.71,
+      true
+     ],
+     [
+      "kem pon trắng hồng tk ngày5",
+      null,
+      1.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "Mắm nam ngư 750ml",
+      "ing_nuoc_mam",
+      750.0,
+      "ml",
+      0.94,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014ogron",
+    "error": null,
+    "truth": [
+     {
+      "name": "scu nuti kul có thạch hộp 1 N0",
+      "quantity": 12,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "milo bé 115ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh trứng tươi chà bông ka N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Bột chiên ajiquick 35g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_chien_gion"
+     }
+    ],
+    "result": [
+     [
+      "scu nuti kul có thanh hộp 1 N0",
+      null,
+      12.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "milo bé 115ml",
+      null,
+      460.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "bánh trứng tươi chà bông ka N0",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "Bột chiên ajiquick 35g",
+      "ing_bot_chien_gion",
+      35.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014ojewe",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014ojudj",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014pfjsu",
+    "error": null,
+    "truth": [
+     {
+      "name": "Trà Sữa Thái Ba Vi 350ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "SC Star 100g",
+      "quantity": 12,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     }
+    ],
+    "result": [
+     [
+      "Trà Sữa Thái Ba Vi 350ml",
+      null,
+      350.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "SC Star 100g",
+      null,
+      1200.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014phbcu",
+    "error": null,
+    "truth": [
+     {
+      "name": "Sandwich 1at 300g-BM990",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "Quay nau chin-CFood990",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Sandwich 1st 300g-BM990",
+      "ing_banh_mi",
+      1.0,
+      "ổ",
+      0.72,
+      true
+     ],
+     [
+      "Guay nau chin-CFood990",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014phmqt",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì hảohảo 75g",
+      "quantity": 30,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Bột canh hải châu 190g",
+      "quantity": 6,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_canh"
+     }
+    ],
+    "result": [
+     [
+      "Mì hảo hào 75g",
+      "ing_mi_goi",
+      30.0,
+      "gói",
+      0.9,
+      false
+     ],
+     [
+      "Bột canh hải châu 190g",
+      "ing_bot_canh",
+      1140.0,
+      "g",
+      0.94,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014qawzo",
+    "error": null,
+    "truth": [
+     {
+      "name": "đậu nành sấy tân việt 350g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "chai sting vàng 330ml",
+      "quantity": 2,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "đậu nành sấy tân việt 350g",
+      "ing_dau_an",
+      350.0,
+      "ml",
+      0.66,
+      true
+     ],
+     [
+      "chai sting vàng 330ml",
+      null,
+      660.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014qbdep",
+    "error": null,
+    "truth": [
+     {
+      "name": "Ca chua Mien Bac kg",
+      "quantity": 0.148,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_ca_chua"
+     }
+    ],
+    "result": [
+     [
+      "Ca chua Hien Bac kg",
+      "ing_ca_chua",
+      148.0,
+      "g",
+      0.84,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014qmagv",
+    "error": null,
+    "truth": [
+     {
+      "name": "bia sài gòn",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa ADM socola VNM 180ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "sữa pha sẵn grow plus 110ml",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "dielac grow pha sắn 110ml",
+      "quantity": 4,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "bia sài gòn",
+      null,
+      4.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "Sữa ADM socola VNM 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "sữa pha sẵn grow plus 110ml",
+      null,
+      880.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "dielac grow pha sẵn 110ml",
+      null,
+      440.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014qwikh",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bí ngòi xanh DL L1 VEC",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bi_ngoi"
+     }
+    ],
+    "result": [
+     [
+      "Bí ngô xanh DL L1 VEC",
+      "ing_bi_do",
+      1200.0,
+      "g",
+      0.78,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014rczsi",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014rijtj",
+    "error": null,
+    "truth": [
+     {
+      "name": "CA SABA HAP SG FOOD KHAY 300G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "CA SABA HAP SG FOOD KHAY 300G",
+      null,
+      300.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014rpcdh",
+    "error": null,
+    "truth": [
+     {
+      "name": "Ca Ro phi kg",
+      "quantity": 0.598,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Ca Ro phi kg",
+      "ing_ca_dieu_hong",
+      598.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014sfcjb",
+    "error": null,
+    "truth": [
+     {
+      "name": "Sữa Mộc Châu 110ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     },
+     {
+      "name": "sữa nước adm chuối hộp 110m N0",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "SCU susu cam VNM 110ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "sữa đậu nành óc chó,hạnh nh N0",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh gạo one one mặn vị phô",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "kẹo dừa giòn bibica 100g",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Sữa Mộc Châu 110ml",
+      "ing_sua_tuoi",
+      440.0,
+      "ml",
+      0.87,
+      false
+     ],
+     [
+      "sữa nước adm chuối hộp 110m N0",
+      "ing_sua_tuoi",
+      4000.0,
+      "ml",
+      0.58,
+      true
+     ],
+     [
+      "SCU susu cam VNM 110ml",
+      null,
+      440.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "sữa đậu nành óc chó,hạnh nh N0",
+      null,
+      4.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "bánh gạo one one mặn vị phô",
+      null,
+      1.0,
+      "gói",
+      0.5,
+      true
+     ],
+     [
+      "kẹo dừa giòn bibica 100g",
+      null,
+      100.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014wbhzq",
+    "error": null,
+    "truth": [
+     {
+      "name": "bánh danisa 681g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_banh_quy"
+     }
+    ],
+    "result": [
+     [
+      "bánh danisa 681g",
+      null,
+      681.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014wgjvg",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014wscvw",
+    "error": null,
+    "truth": [
+     {
+      "name": "phở cung đình gói 68g N0",
+      "quantity": 4,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "xúc xích cp 10c",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_xuc_xich"
+     },
+     {
+      "name": "sǔa power. my joy chai 300m N0",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Bia Hà Nội lon 330ml",
+      "quantity": 2,
+      "unit": "lon",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "bánh mi bò kđ",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     }
+    ],
+    "result": [
+     [
+      "phở cung đình gói 68g N0",
+      "ing_banh_pho",
+      272.0,
+      "g",
+      0.38,
+      true
+     ],
+     [
+      "xúc xích cp 10c",
+      "ing_xuc_xich",
+      10.0,
+      "cây",
+      0.96,
+      false
+     ],
+     [
+      "sữa power. my joy chai 300m N0",
+      null,
+      1.0,
+      "chai",
+      0.5,
+      true
+     ],
+     [
+      "Bia Hà Nội lon 330ml",
+      null,
+      660.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "bánh mì bò kã",
+      "ing_banh_mi",
+      2.0,
+      "ổ",
+      0.88,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014yltna",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh mì tươi sữa và siêu mề",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     }
+    ],
+    "result": [
+     [
+      "Bánh mì tươi sữa và siêu mề",
+      "ing_banh_mi",
+      1.0,
+      "ổ",
+      0.63,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145014zkhdi",
+    "error": null,
+    "truth": [
+     {
+      "name": "mì omachi bò hầm nấu gói 10 N0",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Mì omachi sườn 80g",
+      "quantity": 5,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "bánh mì sandwich bào ngọc 2 N0",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "Hộp thịt lợn xay HL 170g",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "pate thit heo vissan NQ",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "mì omachi bò hầm nấu gói 10 N0",
+      "ing_mi_goi",
+      5.0,
+      "gói",
+      0.76,
+      false
+     ],
+     [
+      "Mì omachi sườn 80g",
+      "ing_mi_goi",
+      6.0,
+      "gói",
+      0.76,
+      false
+     ],
+     [
+      "bánh mì sandwich bảo ngọc 2 N0",
+      "ing_banh_mi",
+      1.0,
+      "ổ",
+      0.87,
+      false
+     ],
+     [
+      "Hớp thịt lợn xay HL 170g",
+      "ing_thit_heo_xay",
+      170.0,
+      "g",
+      0.85,
+      false
+     ],
+     [
+      "pate thịt heo vissan N0",
+      null,
+      1.0,
+      "hộp",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145114qwedt",
+    "error": null,
+    "truth": [
+     {
+      "name": "AJI-QUICK Bột Tẩm Khô Chiên Giòn 84G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_chien_gion"
+     }
+    ],
+    "result": [
+     [
+      "AJI-QUICK Bột Tẩm Khô Chiên Giòn 84G",
+      "ing_bot_chien_gion",
+      84.0,
+      "g",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145114rqxas",
+    "error": null,
+    "truth": [
+     {
+      "name": "Rau Kinh gioi Kg",
+      "quantity": 0.038,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Raw Kinh giói Kg",
+      null,
+      38.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "Bong cai xanh Kg",
+      "ing_bong_cai_xanh",
+      402.0,
+      "g",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145114uwzzt",
+    "error": null,
+    "truth": [
+     {
+      "name": "Giá đỗ L1 Vineco",
+      "quantity": 0.304,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_gia_do"
+     },
+     {
+      "name": "Filê gà công nghiệp CP - Khay 500G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_thit_ga"
+     },
+     {
+      "name": "MML_Ba rọi heo (S)",
+      "quantity": 0.395,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_ba_chi"
+     }
+    ],
+    "result": [
+     [
+      "Giá đỗ L1 Vineco",
+      "ing_gia_do",
+      304.0,
+      "g",
+      0.88,
+      false
+     ],
+     [
+      "Filê gà công nghiệp CP - Khay 500G",
+      "ing_thit_ga",
+      500.0,
+      "g",
+      0.74,
+      true
+     ],
+     [
+      "MML_Ba rọi heo (S)",
+      "ing_thit_ba_chi",
+      395.0,
+      "g",
+      0.88,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115alcfe",
+    "error": null,
+    "truth": [
+     {
+      "name": "Khoai lang kg",
+      "quantity": 0.364,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_khoai_lang"
+     }
+    ],
+    "result": [
+     [
+      "Khoai lang kg",
+      "ing_khoai_lang",
+      364.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115buhji",
+    "error": null,
+    "truth": [
+     {
+      "name": "kem merino kool dâu NO",
+      "quantity": 10,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "xúc xích visan trộn NO",
+      "quantity": 1,
+      "unit": "chai",
+      "type": "food",
+      "ingredient_id": "ing_xuc_xich"
+     }
+    ],
+    "result": [
+     [
+      "kem merino kool dâu N0",
+      null,
+      10.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "xúc xích visan trộn N0",
+      "ing_xuc_xich",
+      1.0,
+      "cây",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115buoti",
+    "error": null,
+    "truth": [
+     {
+      "name": "Trà chanh Nestea 18x15g",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "cafe hòa tan g7 hộp 20 gói",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "scu men sǒng prob 130ml",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Trà chanh Nestea 18x15g",
+      null,
+      540.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "cafe hòa tan g7 hộp 20 gói",
+      null,
+      7.0,
+      "hộp",
+      0.5,
+      true
+     ],
+     [
+      "scu men sống prob 130ml",
+      null,
+      260.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115cgdhv",
+    "error": null,
+    "truth": [
+     {
+      "name": "bột baking soda hộp 454g N0",
+      "quantity": 1,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_muoi_no"
+     },
+     {
+      "name": "bánh mì hoa cúc NO",
+      "quantity": 3,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     }
+    ],
+    "result": []
+   },
+   {
+    "id": "mcocr_val_145115diyls",
+    "error": null,
+    "truth": [
+     {
+      "name": "Kẹo dẻo Haribo Happy Cola gói 30g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "HARIBO Kẹo dẻo Goldbears 30g (T192)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Kẹo dẻo Haribo Happy Cola gói 30g",
+      null,
+      30.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "HARIBO Kẹo dẻo Goldbears 30g (T192)",
+      null,
+      30.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115dvysp",
+    "error": null,
+    "truth": [
+     {
+      "name": "Than ngoai bo kg",
+      "quantity": 0.118,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_bo"
+     },
+     {
+      "name": "Bong cai xanh Kg",
+      "quantity": 0.282,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_bong_cai_xanh"
+     }
+    ],
+    "result": [
+     [
+      "Than ngoai bo kg",
+      "ing_thit_bo",
+      118.0,
+      "g",
+      0.59,
+      true
+     ],
+     [
+      "Bong cai xanh Kg",
+      "ing_bong_cai_xanh",
+      282.0,
+      "g",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115fgfau",
+    "error": null,
+    "truth": [
+     {
+      "name": "bánh mì kđ piza N0",
+      "quantity": 1,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_banh_mi"
+     },
+     {
+      "name": "Sữa đàn bò VNM dâu 180ml",
+      "quantity": 8,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "bánh mì kđ piza N0",
+      "ing_banh_mi",
+      1.0,
+      "ổ",
+      0.84,
+      false
+     ],
+     [
+      "Sữa đàn bò VNM dâu 180ml",
+      "ing_sua_tuoi",
+      1440.0,
+      "ml",
+      0.53,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115fkifm",
+    "error": null,
+    "truth": [
+     {
+      "name": "Nước uống thể thao Aquarius chai 390ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "BETAGEN Sữa uống 1ten men Hường Dừa 300ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Nước uống thể thao Aquarius chai 390ml",
+      null,
+      390.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "BETAGEN Sữa uống lên men Hương Dừa 300ml",
+      null,
+      300.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115havhi",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_xương đuôi 500g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_xuong_heo"
+     }
+    ],
+    "result": [
+     [
+      "CP_xường đuôi 500g",
+      "ing_xuong_heo",
+      500.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115hjkdl",
+    "error": null,
+    "truth": [
+     {
+      "name": "Snack Oishi Mì Vị Bò Lúc Lắc",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Snack Oishi Mì Vị Hải Sản Cay",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Snack Oishi Mì Vị Bò Lúc Lắc",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "Snack Oishi Mì Vị Hải Sản Cay",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115hkbzp",
+    "error": null,
+    "truth": [
+     {
+      "name": "OMACHI Mì K.Tây Tôm ch.cay 5sao 30gx78gr",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "ACECOOK Miễn yến tiệc Phú Hường gói 210g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "OMACHI Mì K.Tây Tôm ch.cay 55ao 30gx78gr",
+      "ing_mi_goi",
+      1.0,
+      "gói",
+      0.56,
+      true
+     ],
+     [
+      "ACECOOK Miến yên tiệc Phú Hương gói 210g",
+      null,
+      210.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115hunyr",
+    "error": null,
+    "truth": [
+     {
+      "name": "Ken: Strongbow Dark Fruit 330 ml T24",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "NƯỚC táo lên men dâu đổ chai 330ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Ken: Strongbow Dark Fruit 330 ml T24",
+      null,
+      660.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Nước táo lên men dâu đỏ chai 330ml",
+      null,
+      330.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115ibwgn",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bo sap loai 1 kg",
+      "quantity": 0.864,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_trai_bo"
+     }
+    ],
+    "result": [
+     [
+      "Bo sap loai 1 kg",
+      "ing_trai_bo",
+      864.0,
+      "g",
+      0.85,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115kkuee",
+    "error": null,
+    "truth": [
+     {
+      "name": "Nmam NAMNGU DeNhi pet 900",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_nuoc_mam"
+     },
+     {
+      "name": "Bngot AJINOMOTO 140g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     },
+     {
+      "name": "Bot canh HAICHAU 190g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_canh"
+     }
+    ],
+    "result": [
+     [
+      "Nnam NAMNGU DeNhi pet 900",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ],
+     [
+      "Bngot AJINOMOTO 140g",
+      "ing_bot_ngot",
+      140.0,
+      "g",
+      0.91,
+      false
+     ],
+     [
+      "Bot canh HAICHAU 190g",
+      "ing_bot_canh",
+      190.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115ksmqh",
+    "error": null,
+    "truth": [
+     {
+      "name": "Gum LOT.XYL.Lime Mint hu1",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Gum LOT.XYL.Lime Hints hui",
+      null,
+      1.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115monde",
+    "error": null,
+    "truth": [
+     {
+      "name": "DANISA Bánh Qui Bơ 454g",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_banh_quy"
+     }
+    ],
+    "result": [
+     [
+      "DANISA Bánh Qui Bơ 454g",
+      "ing_banh_quy",
+      908.0,
+      "g",
+      0.42,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115ousyl",
+    "error": null,
+    "truth": [
+     {
+      "name": "Mì cung đình lẩu tôm cay 80",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_mi_goi"
+     },
+     {
+      "name": "Xúc xích Bông mai 115g",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_xuc_xich"
+     },
+     {
+      "name": "SCU cam VNM 180ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "SCU dâu VNM 180ml",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "Sữa chua nha đam 100g",
+      "quantity": 4,
+      "unit": "hộp",
+      "type": "food",
+      "ingredient_id": "ing_sua_chua"
+     }
+    ],
+    "result": [
+     [
+      "Mì cung đình lẩu tôm cay 80",
+      "ing_mi_goi",
+      2.0,
+      "gói",
+      0.62,
+      true
+     ],
+     [
+      "Xúc xích Bông mai 115g",
+      "ing_xuc_xich",
+      2.0,
+      "cây",
+      0.92,
+      false
+     ],
+     [
+      "SCU cam VNM 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "SCU dâu VNM 180ml",
+      null,
+      720.0,
+      "ml",
+      0.5,
+      true
+     ],
+     [
+      "Sữa chua nha đam 100g",
+      "ing_sua_chua",
+      4.0,
+      "hộp",
+      0.7,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115pfgda",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bột chiên xù Bancofood 1kg",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_bot_chien_xu"
+     },
+     {
+      "name": "Tương cà Horeca 2.2kg",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_tuong_ca"
+     }
+    ],
+    "result": [
+     [
+      "Bột chiên xù Bancofood 1kg",
+      "ing_bot_chien_xu",
+      2000.0,
+      "g",
+      0.9,
+      false
+     ],
+     [
+      "Tương cà Horeca 2.2kg",
+      "ing_tuong_ca",
+      2200.0,
+      "ml",
+      0.9,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115pnsfe",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_val_145115puijt",
+    "error": null,
+    "truth": [
+     {
+      "name": "Chanh có hạt",
+      "quantity": 0.352,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_chanh"
+     }
+    ],
+    "result": [
+     [
+      "Chanh có hạt",
+      "ing_chanh",
+      352.0,
+      "g",
+      0.95,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115qvyjg",
+    "error": null,
+    "truth": [
+     {
+      "name": "mì chính ajinomoto 2kg",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_bot_ngot"
+     }
+    ],
+    "result": [
+     [
+      "mì chính ajinomoto 2kg",
+      "ing_bot_ngot",
+      4000.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115rfhqm",
+    "error": null,
+    "truth": [
+     {
+      "name": "sữa fino ít đường vnm 200ml N0",
+      "quantity": 2,
+      "unit": "gói",
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     }
+    ],
+    "result": [
+     [
+      "sữa fino ít đường vnm 200ml N0",
+      "ing_sua_tuoi",
+      400.0,
+      "ml",
+      0.89,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115roove",
+    "error": null,
+    "truth": [
+     {
+      "name": "Bánh que thịt xông khói Doakbua 55g",
+      "quantity": 3,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "Bánh que thịt xông khói Doakbua 55g",
+      null,
+      165.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115uhcny",
+    "error": null,
+    "truth": [
+     {
+      "name": "Cai thia Kg",
+      "quantity": 0.402,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_cai_thia"
+     },
+     {
+      "name": "Khoai tay Mien Bac kg",
+      "quantity": 0.336,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_khoai_tay"
+     },
+     {
+      "name": "Sa tuoi kg",
+      "quantity": 0.082,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_sa"
+     }
+    ],
+    "result": [
+     [
+      "Cai thia Kg",
+      "ing_cai_thia",
+      402.0,
+      "g",
+      0.93,
+      false
+     ],
+     [
+      "Khoai tay Hien Bac kg",
+      "ing_khoai_tay",
+      336.0,
+      "g",
+      0.64,
+      true
+     ],
+     [
+      "Sa tuoi kg",
+      "ing_sa",
+      82.0,
+      "g",
+      0.92,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115wiieg",
+    "error": null,
+    "truth": [
+     {
+      "name": "CP_Thịt ba rọi có da 300g",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_thit_ba_chi"
+     }
+    ],
+    "result": [
+     [
+      "CP_Thịt ba rọi có da 300g",
+      "ing_thit_ba_chi",
+      300.0,
+      "g",
+      0.93,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_val_145115yomdk",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "001301",
+    "error": null,
+    "truth": [
+     {
+      "name": "1 2 Aquafina 500ml",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "1 2 Aquafina 500ml",
+      null,
+      500.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001305",
+    "error": null,
+    "truth": [
+     {
+      "name": "HAT BI",
+      "quantity": 1.014,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": []
+   },
+   {
+    "id": "001376",
+    "error": null,
+    "truth": [
+     {
+      "name": "NEM NƯỚNG ĐẶC BIỆT HƯNG PHÁT 250G (CB)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "MÁ ĐÙI GÀ",
+      "quantity": 0.256,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_dui_ga"
+     },
+     {
+      "name": "ÚC GÀ CÓ XƯƠNG",
+      "quantity": 0.322,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_uc_ga"
+     },
+     {
+      "name": "ĐÙI GÀ GÓC TƯ",
+      "quantity": 0.264,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_dui_ga"
+     },
+     {
+      "name": "SẢ CÂY (KG)",
+      "quantity": 0.108,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_sa"
+     }
+    ],
+    "result": [
+     [
+      "NEM NƯƠNG ĐẶC BIỆT HUNG PHÁT 250G (CB)",
+      null,
+      250.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "MÁ ĐÙI GÀ",
+      "ing_dui_ga",
+      256.0,
+      "g",
+      0.91,
+      false
+     ],
+     [
+      "ỨC GÀ CÓ XƯƠNG",
+      "ing_uc_ga",
+      322.0,
+      "g",
+      0.88,
+      false
+     ],
+     [
+      "ĐÙI GÀ GÓC TƯ",
+      "ing_dui_ga",
+      264.0,
+      "g",
+      0.89,
+      false
+     ],
+     [
+      "SÁ CÂY (KG)",
+      "ing_sa",
+      108.0,
+      "g",
+      0.91,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "001474",
+    "error": null,
+    "truth": [
+     {
+      "name": "NTuong ND dam dac pet 500",
+      "quantity": 10,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_nuoc_tuong"
+     }
+    ],
+    "result": []
+   },
+   {
+    "id": "001481",
+    "error": null,
+    "truth": [
+     {
+      "name": "KHOAI MỠ",
+      "quantity": 0.552,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_khoai_mon"
+     },
+     {
+      "name": "CẢI BẸ DÚN",
+      "quantity": 0.14,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_cai_be_xanh"
+     },
+     {
+      "name": "TÀU HỦ MỀM OME ICHIBAN 300G ((CB)",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_dau_hu_non"
+     }
+    ],
+    "result": [
+     [
+      "KHOAI MỎ",
+      "ing_khoai_mon",
+      552.0,
+      "g",
+      0.81,
+      false
+     ],
+     [
+      "CẢI BỆ DÜN",
+      "ing_cai_thia",
+      140.0,
+      "g",
+      0.79,
+      false
+     ],
+     [
+      "TÀU HỮU MỀM OME ICHIBAN 300G ((CB))",
+      null,
+      300.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001695",
+    "error": null,
+    "truth": [
+     {
+      "name": "T2.Fruzeat + Trà chanh dây",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": []
+   },
+   {
+    "id": "001872",
+    "error": null,
+    "truth": [
+     {
+      "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_duong"
+     },
+     {
+      "name": "MUỐI HẠT THIÊN NHIÊN SOSAL GROUP GÓI",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_muoi"
+     }
+    ],
+    "result": [
+     [
+      "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "ing_duong",
+      20.0,
+      "g",
+      0.89,
+      false
+     ],
+     [
+      "MUỐI HẠT THIÊN NHIÊN SOSAL GROUP GÓI",
+      "ing_muoi",
+      2.0,
+      "gói",
+      0.76,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "002115",
+    "error": null,
+    "truth": [
+     {
+      "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_duong"
+     },
+     {
+      "name": "MỀ GÀ NHẬP KHẨU",
+      "quantity": 0.296,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "ing_duong",
+      20.0,
+      "g",
+      0.88,
+      false
+     ],
+     [
+      "MẺ GÀ NHẬP KHẨU",
+      null,
+      296.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "000022",
+    "error": null,
+    "truth": [
+     {
+      "name": "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_duong"
+     },
+     {
+      "name": "GÀ TA NGUYÊN CON",
+      "quantity": 0.478,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_ga"
+     }
+    ],
+    "result": [
+     [
+      "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "ing_duong",
+      20.0,
+      "g",
+      0.86,
+      false
+     ],
+     [
+      "GÀ TA NGUYÊN CON",
+      "ing_thit_ga",
+      478.0,
+      "g",
+      0.88,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "000069",
+    "error": null,
+    "truth": [
+     {
+      "name": "BÍ XANH",
+      "quantity": 0.546,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_bi_dao"
+     },
+     {
+      "name": "LÒNG GÀ",
+      "quantity": 0.278,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "TRỨNG VỊT MUỐI 4T/HỘP",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_trung_vit_muoi"
+     },
+     {
+      "name": "KẸO ZEPPIN MATCHA SỮA GÓI 120G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     },
+     {
+      "name": "NƯỚC NGỌT MIRINDA SODA KEM CHAI 1.5L",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": null
+     }
+    ],
+    "result": [
+     [
+      "BÍ XANH",
+      "ing_bi_dao",
+      546.0,
+      "g",
+      0.94,
+      false
+     ],
+     [
+      "LÒNG GÀ",
+      "ing_trung_ga",
+      278.0,
+      "g",
+      0.7,
+      true
+     ],
+     [
+      "TRỨNG VỊT MUỐI 4T/HỘP",
+      "ing_trung_vit_muoi",
+      4.0,
+      "quả",
+      0.9,
+      false
+     ],
+     [
+      "KẸO ZEPPIN MATCHA SỮA GÓI 120G",
+      null,
+      120.0,
+      "g",
+      0.5,
+      true
+     ],
+     [
+      "NƯỚC NGỌT MIRINDA SODA KEM CHAI 1.5L",
+      null,
+      1500.0,
+      "ml",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "000232",
+    "error": null,
+    "truth": [
+     {
+      "name": "SỮA THANH TRÙNG LOTHAMILK CÓ ĐƯỜNG",
+      "quantity": 2,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_sua_tuoi"
+     },
+     {
+      "name": "CHUỐI CAU",
+      "quantity": 0.886,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_chuoi"
+     }
+    ],
+    "result": [
+     [
+      "SỮA THANH TRÙNG LOTHAMILK CÓ ĐƯỜNG",
+      "ing_sua_tuoi",
+      2000.0,
+      "ml",
+      0.41,
+      true
+     ],
+     [
+      "CHUỐI CAU",
+      "ing_chuoi",
+      886.0,
+      "g",
+      0.94,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "000709",
+    "error": null,
+    "truth": [
+     {
+      "name": "NẠC DĂM HEO NHẬP KHẨU",
+      "quantity": 0.19,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_nac_dam"
+     },
+     {
+      "name": "NẠC HEO XAY",
+      "quantity": 0.422,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_heo_xay"
+     },
+     {
+      "name": "CÁ ĐIỀU HỔNG LÂM SẠCH",
+      "quantity": 0.444,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_ca_dieu_hong"
+     },
+     {
+      "name": "CHUỐI GIA",
+      "quantity": 0.854,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_chuoi"
+     }
+    ],
+    "result": [
+     [
+      "NẠC DĂM HEO NHẬP KHẨU",
+      "ing_thit_nac_dam",
+      190.0,
+      "g",
+      0.87,
+      false
+     ],
+     [
+      "NẠC HEO XAY",
+      "ing_thit_heo_xay",
+      422.0,
+      "g",
+      0.94,
+      false
+     ],
+     [
+      "CÁ ĐIỀU HỒNG LÀM SẠCH",
+      "ing_ca_dieu_hong",
+      444.0,
+      "g",
+      0.89,
+      false
+     ],
+     [
+      "CHUỐI GIÀ",
+      "ing_chuoi",
+      854.0,
+      "g",
+      0.94,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "000828",
+    "error": null,
+    "truth": [
+     {
+      "name": "SỐT MAYONNAISE OTTOGI CHAI 130G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_sot_mayonnaise"
+     },
+     {
+      "name": "SỐT AJI MAYO NGỌT DIU 130G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_sot_mayonnaise"
+     }
+    ],
+    "result": [
+     [
+      "SỐT MAYONNAISE OTTOGI CHAI 130G",
+      "ing_sot_mayonnaise",
+      130.0,
+      "g",
+      0.92,
+      false
+     ],
+     [
+      "SỐT AJI MAYO NGỌT DIU 130G",
+      "ing_sot_mayonnaise",
+      130.0,
+      "g",
+      0.71,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001116",
+    "error": null,
+    "truth": [
+     {
+      "name": "ĐƯỜNG KÍNH TRÀNG TOÀN PHÁT QUÊ 20G",
+      "quantity": 1,
+      "unit": null,
+      "type": "food",
+      "ingredient_id": "ing_duong"
+     },
+     {
+      "name": "ĐỦI BÒ NHẬP KHẨU",
+      "quantity": 0.278,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_thit_bo"
+     },
+     {
+      "name": "CHÂN GA",
+      "quantity": 0.48,
+      "unit": "kg",
+      "type": "food",
+      "ingredient_id": "ing_chan_ga"
+     }
+    ],
+    "result": [
+     [
+      "ĐƯỜNG KÍNH TRẮNG TOÀN PHÁT QUE 20G",
+      "ing_duong",
+      20.0,
+      "g",
+      0.87,
+      false
+     ],
+     [
+      "ĐÙI BÒ NHẬP KHẨU",
+      "ing_thit_bo",
+      278.0,
+      "g",
+      0.83,
+      false
+     ],
+     [
+      "CHÂN GÀ",
+      "ing_chan_ga",
+      480.0,
+      "g",
+      0.92,
+      false
+     ]
+    ]
+   },
+   {
+    "id": "mcocr_public_145013pnbza",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145013nwksx",
+    "error": null,
+    "truth": [],
+    "result": [
+     [
+      "Bánh Marine Boy vi gà 88G 36g T20 T2",
+      null,
+      36.0,
+      "g",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001432",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000200",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014fzozs",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_val_145115hjpun",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000684",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "001165",
+    "error": null,
+    "truth": [],
+    "result": [
+     [
+      "Vũ tru song ngư (Lớp học m)",
+      null,
+      2.0,
+      "cái",
+      0.5,
+      true
+     ]
+    ]
+   },
+   {
+    "id": "001002",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014pzlbd",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014rzbtj",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000212",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "mcocr_public_145014vjvjt",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000589",
+    "error": null,
+    "truth": [],
+    "result": []
+   },
+   {
+    "id": "000006",
+    "error": null,
+    "truth": [],
+    "result": []
+   }
+  ],
+  "photo": [
+   {
+    "image": "lvis/10196",
+    "error": null,
+    "need": [
+     "ing_ca_chua",
+     "ing_cam",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      4.0,
+      0.92
+     ],
+     [
+      "apple",
+      "ing_tao",
+      2.0,
+      0.89
+     ]
+    ]
+   },
+   {
+    "image": "lvis/10407",
+    "error": null,
+    "need": [
+     "ing_bap",
+     "ing_bong_cai_xanh",
+     "ing_ca_rot"
+    ],
+    "ok": [
+     "ing_bo_lat"
+    ],
+    "result": [
+     [
+      "corn",
+      "ing_bap",
+      20.0,
+      0.81
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.92
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      3.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/24520",
+    "error": null,
+    "need": [
+     "ing_banh_mi",
+     "ing_ca_chua",
+     "ing_trai_bo",
+     "ing_xa_lach"
+    ],
+    "ok": [
+     "ing_cai_bo_xoi",
+     "ing_hung_que",
+     "ing_rau_den"
+    ],
+    "result": [
+     [
+      "avocado",
+      "ing_trai_bo",
+      4.0,
+      0.81
+     ]
+    ]
+   },
+   {
+    "image": "lvis/26662",
+    "error": null,
+    "need": [
+     "ing_can_tay"
+    ],
+    "ok": [
+     "ing_ca_rot",
+     "ing_nuoc_tuong",
+     "ing_ot_chuong",
+     "ing_sot_mayonnaise",
+     "ing_sua_tuoi",
+     "ing_tao",
+     "ing_trung_ga",
+     "ing_tuong_ca",
+     "ing_tuong_ot"
+    ],
+    "result": [
+     [
+      "milk",
+      "ing_sua_tuoi",
+      3000.0,
+      0.89
+     ]
+    ]
+   },
+   {
+    "image": "lvis/38862",
+    "error": null,
+    "need": [
+     "ing_cam"
+    ],
+    "ok": [
+     "ing_chanh",
+     "ing_nho",
+     "ing_tao"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      20.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/42808",
+    "error": null,
+    "need": [
+     "ing_ca_rot",
+     "ing_khoai_tay"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.99
+     ],
+     [
+      "potato",
+      "ing_khoai_tay",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/44606",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.95
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.98
+     ],
+     [
+      "apple",
+      "ing_tao",
+      5.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "lvis/44993",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi"
+    ],
+    "ok": [
+     "ing_tao",
+     "ing_trai_bo",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      2.0,
+      0.89
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/47066",
+    "error": null,
+    "need": [
+     "ing_bi_do",
+     "ing_bong_cai_xanh",
+     "ing_khoai_tay"
+    ],
+    "ok": [
+     "ing_bi_ngoi",
+     "ing_cai_bo_xoi",
+     "ing_cu_den",
+     "ing_khoai_lang"
+    ],
+    "result": [
+     [
+      "pumpkin",
+      "ing_bi_do",
+      12000.0,
+      0.74
+     ],
+     [
+      "potato",
+      "ing_khoai_tay",
+      20.0,
+      0.89
+     ]
+    ]
+   },
+   {
+    "image": "lvis/49877",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_cam"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.76
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.97
+     ],
+     [
+      "apple",
+      "ing_tao",
+      4.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/50578",
+    "error": null,
+    "need": [
+     "ing_cam"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      4.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/57213",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_thom"
+    ],
+    "ok": [
+     "ing_chuoi",
+     "ing_du_du"
+    ],
+    "result": [
+     [
+      "pineapple",
+      "ing_thom",
+      20.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/63668",
+    "error": null,
+    "need": [
+     "ing_bi_do",
+     "ing_boa_ro",
+     "ing_bong_cai_trang",
+     "ing_ca_rot",
+     "ing_chuoi",
+     "ing_hanh_tay",
+     "ing_nam_mo",
+     "ing_ot_chuong",
+     "ing_tao",
+     "ing_thom"
+    ],
+    "ok": [
+     "ing_bap_cai",
+     "ing_cu_cai_trang",
+     "ing_cu_den",
+     "ing_khoai_mon",
+     "ing_khoai_tay",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      600.0,
+      0.86
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.91
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.64
+     ],
+     [
+      "onion",
+      "ing_hanh_tay",
+      1.0,
+      0.78
+     ],
+     [
+      "button mushroom",
+      "ing_nam_mo",
+      15.0,
+      0.78
+     ],
+     [
+      "pineapple",
+      "ing_thom",
+      1.0,
+      0.64
+     ]
+    ]
+   },
+   {
+    "image": "lvis/79792",
+    "error": null,
+    "need": [
+     "ing_bi_do",
+     "ing_boa_ro",
+     "ing_ca_rot",
+     "ing_hanh_tay",
+     "ing_khoai_lang"
+    ],
+    "ok": [
+     "ing_cai_bo_xoi",
+     "ing_cu_cai_trang",
+     "ing_hanh_tim"
+    ],
+    "result": [
+     [
+      "sweet potato",
+      "ing_khoai_lang",
+      1.0,
+      0.71
+     ]
+    ]
+   },
+   {
+    "image": "lvis/83565",
+    "error": null,
+    "need": [
+     "ing_bong_cai_trang",
+     "ing_ca_chua",
+     "ing_ca_rot",
+     "ing_dua_leo"
+    ],
+    "ok": [
+     "ing_tao"
+    ],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      600.0,
+      0.81
+     ],
+     [
+      "tomato",
+      "ing_ca_chua",
+      1.0,
+      0.92
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.96
+     ],
+     [
+      "cucumber",
+      "ing_dua_leo",
+      1.0,
+      0.98
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      0.96
+     ]
+    ]
+   },
+   {
+    "image": "lvis/90724",
+    "error": null,
+    "need": [
+     "ing_bong_cai_xanh",
+     "ing_ca_chua",
+     "ing_cam",
+     "ing_chuoi",
+     "ing_hanh_tay"
+    ],
+    "ok": [
+     "ing_bap_cai",
+     "ing_ngo_ri",
+     "ing_ngo_tay"
+    ],
+    "result": [
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.67
+     ],
+     [
+      "tomato",
+      "ing_ca_chua",
+      5.0,
+      0.9
+     ],
+     [
+      "orange",
+      "ing_cam",
+      4.0,
+      0.72
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.94
+     ],
+     [
+      "onion",
+      "ing_hanh_tay",
+      3.0,
+      0.92
+     ],
+     [
+      "parsley",
+      "ing_ngo_tay",
+      40.0,
+      0.82
+     ]
+    ]
+   },
+   {
+    "image": "lvis/93666",
+    "error": null,
+    "need": [
+     "ing_banh_quy",
+     "ing_chuoi"
+    ],
+    "ok": [
+     "ing_chocolate_den"
+    ],
+    "result": [
+     [
+      "biscuits",
+      "ing_banh_quy",
+      48.0,
+      0.68
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/98582",
+    "error": null,
+    "need": [
+     "ing_banh_mi",
+     "ing_boa_ro",
+     "ing_bong_cai_xanh",
+     "ing_ca_rot",
+     "ing_cu_den",
+     "ing_nam_mo",
+     "ing_pho_mai",
+     "ing_trung_ga"
+    ],
+    "ok": [
+     "ing_bo_lat",
+     "ing_hanh_la",
+     "ing_nam_huong"
+    ],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.63
+     ],
+     [
+      "beetroot",
+      "ing_cu_den",
+      1.0,
+      0.73
+     ],
+     [
+      "button mushroom",
+      "ing_nam_mo",
+      15.0,
+      0.8
+     ],
+     [
+      "leek",
+      "ing_boa_ro",
+      100.0,
+      0.72
+     ],
+     [
+      "cheese",
+      "ing_pho_mai",
+      20.0,
+      0.71
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.76
+     ],
+     [
+      "eggs",
+      "ing_trung_ga",
+      1.0,
+      0.78
+     ]
+    ]
+   },
+   {
+    "image": "lvis/102724",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_dau_tay",
+     "ing_thom"
+    ],
+    "ok": [
+     "ing_cam",
+     "ing_tao"
+    ],
+    "result": [
+     [
+      "strawberry",
+      "ing_dau_tay",
+      306.0,
+      0.76
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.66
+     ],
+     [
+      "pineapple",
+      "ing_thom",
+      1.0,
+      0.76
+     ]
+    ]
+   },
+   {
+    "image": "lvis/106379",
+    "error": null,
+    "need": [
+     "ing_cam"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/109036",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.98
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.94
+     ],
+     [
+      "apple",
+      "ing_tao",
+      4.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/113367",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_dua_hau"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.88
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.97
+     ],
+     [
+      "apple",
+      "ing_tao",
+      3.0,
+      0.97
+     ]
+    ]
+   },
+   {
+    "image": "lvis/120369",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.97
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      5.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/124836",
+    "error": null,
+    "need": [
+     "ing_banh_mi",
+     "ing_dau_que",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_bo_dau_phong",
+     "ing_bo_lat",
+     "ing_pho_mai"
+    ],
+    "result": [
+     [
+      "bread",
+      "ing_banh_mi",
+      2.0,
+      0.92
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      0.91
+     ]
+    ]
+   },
+   {
+    "image": "lvis/132538",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi",
+     "ing_nho"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.97
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      3.0,
+      0.98
+     ],
+     [
+      "grapes",
+      "ing_nho",
+      10000.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/135744",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_dua_leo"
+    ],
+    "ok": [
+     "ing_khoai_tay",
+     "ing_kiwi"
+    ],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      20.0,
+      0.94
+     ],
+     [
+      "cucumber",
+      "ing_dua_leo",
+      20.0,
+      0.76
+     ]
+    ]
+   },
+   {
+    "image": "lvis/147618",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chanh",
+     "ing_chuoi",
+     "ing_kiwi",
+     "ing_nho",
+     "ing_tao",
+     "ing_thom"
+    ],
+    "ok": [
+     "ing_dua_hau"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      4.0,
+      0.77
+     ],
+     [
+      "lime",
+      "ing_chanh",
+      3.0,
+      0.73
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      11.0,
+      0.97
+     ],
+     [
+      "apple",
+      "ing_tao",
+      12.0,
+      0.62
+     ],
+     [
+      "pineapple",
+      "ing_thom",
+      3.0,
+      0.95
+     ],
+     [
+      "grapes",
+      "ing_nho",
+      500.0,
+      0.92
+     ]
+    ]
+   },
+   {
+    "image": "lvis/169573",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_mang_tay"
+    ],
+    "ok": [
+     "ing_ca_rot",
+     "ing_cu_cai_trang",
+     "ing_hanh_tay",
+     "ing_hanh_tim",
+     "ing_nam_mo",
+     "ing_trung_ga"
+    ],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      11.0,
+      0.88
+     ],
+     [
+      "asparagus",
+      "ing_mang_tay",
+      360.0,
+      0.9
+     ]
+    ]
+   },
+   {
+    "image": "lvis/177010",
+    "error": null,
+    "need": [
+     "ing_bi_ngoi",
+     "ing_bong_cai_trang",
+     "ing_bong_cai_xanh",
+     "ing_chanh",
+     "ing_dau_tay",
+     "ing_hanh_tay",
+     "ing_tao",
+     "ing_trai_bo",
+     "ing_xa_lach"
+    ],
+    "ok": [
+     "ing_ca_tim",
+     "ing_dau_que",
+     "ing_dua_leo",
+     "ing_gung",
+     "ing_khoai_tay",
+     "ing_ot_chuong",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      600.0,
+      0.74
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.72
+     ],
+     [
+      "lime",
+      "ing_chanh",
+      1.0,
+      0.63
+     ],
+     [
+      "onion",
+      "ing_hanh_tay",
+      1.0,
+      0.7
+     ],
+     [
+      "zucchini",
+      "ing_bi_ngoi",
+      1.0,
+      0.65
+     ],
+     [
+      "avocado",
+      "ing_trai_bo",
+      1.0,
+      0.84
+     ],
+     [
+      "strawberry",
+      "ing_dau_tay",
+      18.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "lvis/185436",
+    "error": null,
+    "need": [
+     "ing_bong_cai_xanh",
+     "ing_ca_chua",
+     "ing_ca_rot",
+     "ing_cam",
+     "ing_chuoi",
+     "ing_ot_chuong",
+     "ing_tao",
+     "ing_trai_bo"
+    ],
+    "ok": [
+     "ing_gia_do",
+     "ing_rau_mam",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.94
+     ],
+     [
+      "tomato",
+      "ing_ca_chua",
+      1.0,
+      0.95
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      10.0,
+      0.76
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      2.0,
+      0.71
+     ],
+     [
+      "apple",
+      "ing_tao",
+      3.0,
+      0.66
+     ],
+     [
+      "avocado",
+      "ing_trai_bo",
+      1.0,
+      0.93
+     ],
+     [
+      "bell pepper",
+      "ing_ot_chuong",
+      1.0,
+      0.78
+     ]
+    ]
+   },
+   {
+    "image": "lvis/193751",
+    "error": null,
+    "need": [
+     "ing_chanh",
+     "ing_chuoi",
+     "ing_kiwi",
+     "ing_tao",
+     "ing_trai_bo"
+    ],
+    "ok": [
+     "ing_cam",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      3.0,
+      0.8
+     ],
+     [
+      "kiwi",
+      "ing_kiwi",
+      3.0,
+      0.75
+     ],
+     [
+      "avocado",
+      "ing_trai_bo",
+      1.0,
+      0.9
+     ],
+     [
+      "mango",
+      "ing_xoai",
+      1.0,
+      0.64
+     ]
+    ]
+   },
+   {
+    "image": "lvis/196699",
+    "error": null,
+    "need": [
+     "ing_ot_chuong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bell pepper",
+      "ing_ot_chuong",
+      17.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/204830",
+    "error": null,
+    "need": [
+     "ing_bong_cai_xanh",
+     "ing_ca_rot",
+     "ing_can_tay",
+     "ing_hanh_tay"
+    ],
+    "ok": [
+     "ing_boa_ro",
+     "ing_cai_bo_xoi",
+     "ing_cai_thia",
+     "ing_cu_cai_trang",
+     "ing_cu_den",
+     "ing_hanh_la"
+    ],
+    "result": [
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      1400.0,
+      0.76
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      3.0,
+      0.95
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      240.0,
+      0.96
+     ]
+    ]
+   },
+   {
+    "image": "lvis/222276",
+    "error": null,
+    "need": [
+     "ing_ca_rot",
+     "ing_hanh_tay"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      20.0,
+      0.9
+     ],
+     [
+      "onion",
+      "ing_hanh_tay",
+      20.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/230381",
+    "error": null,
+    "need": [
+     "ing_ca_chua",
+     "ing_cam",
+     "ing_dua_leo"
+    ],
+    "ok": [
+     "ing_bi_ngoi",
+     "ing_cu_den",
+     "ing_dau_tay",
+     "ing_hanh_tay",
+     "ing_khoai_mon",
+     "ing_nho"
+    ],
+    "result": [
+     [
+      "cucumber",
+      "ing_dua_leo",
+      20.0,
+      0.91
+     ]
+    ]
+   },
+   {
+    "image": "lvis/235352",
+    "error": null,
+    "need": [
+     "ing_ca_chua",
+     "ing_can_tay",
+     "ing_sua_tuoi",
+     "ing_trung_ga"
+    ],
+    "ok": [
+     "ing_bo_dau_phong",
+     "ing_nuoc_tuong",
+     "ing_ot_chuong",
+     "ing_pho_mai",
+     "ing_sua_chua",
+     "ing_tao",
+     "ing_tuong_ca"
+    ],
+    "result": [
+     [
+      "milk",
+      "ing_sua_tuoi",
+      1000.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "lvis/236323",
+    "error": null,
+    "need": [
+     "ing_sua_tuoi",
+     "ing_xuc_xich"
+    ],
+    "ok": [
+     "ing_tuong_ca"
+    ],
+    "result": [
+     [
+      "milk",
+      "ing_sua_tuoi",
+      1000.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/236425",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_ruou_vang"
+    ],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.99
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/239038",
+    "error": null,
+    "need": [
+     "ing_bong_cai_trang",
+     "ing_bong_cai_xanh",
+     "ing_ca_chua",
+     "ing_ca_rot",
+     "ing_can_tay",
+     "ing_nam_mo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      7200.0,
+      0.98
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      4200.0,
+      0.71
+     ],
+     [
+      "tomato",
+      "ing_ca_chua",
+      20.0,
+      0.9
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      1080.0,
+      0.88
+     ],
+     [
+      "button mushroom",
+      "ing_nam_mo",
+      75.0,
+      0.97
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "lvis/244853",
+    "error": null,
+    "need": [
+     "ing_bong_cai_xanh",
+     "ing_chanh",
+     "ing_khoai_tay"
+    ],
+    "ok": [
+     "ing_bong_cai_trang",
+     "ing_cu_den",
+     "ing_xa_lach"
+    ],
+    "result": [
+     [
+      "potato",
+      "ing_khoai_tay",
+      7.0,
+      0.64
+     ],
+     [
+      "lettuce",
+      "ing_xa_lach",
+      250.0,
+      0.72
+     ]
+    ]
+   },
+   {
+    "image": "lvis/259465",
+    "error": null,
+    "need": [
+     "ing_bong_cai_trang",
+     "ing_ca_chua",
+     "ing_ca_rot",
+     "ing_can_tay",
+     "ing_ot_chuong"
+    ],
+    "ok": [
+     "ing_bong_cai_xanh"
+    ],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      2400.0,
+      0.74
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      300.0,
+      0.78
+     ]
+    ]
+   },
+   {
+    "image": "lvis/260418",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      1.0
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/261720",
+    "error": null,
+    "need": [
+     "ing_ca_rot",
+     "ing_can_tay",
+     "ing_cu_den",
+     "ing_dua_leo",
+     "ing_gung"
+    ],
+    "ok": [
+     "ing_ngo_ri",
+     "ing_ngo_tay"
+    ],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      12.0,
+      0.81
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      240.0,
+      0.89
+     ],
+     [
+      "ginger",
+      "ing_gung",
+      160.0,
+      0.91
+     ],
+     [
+      "cucumber",
+      "ing_dua_leo",
+      3.0,
+      0.73
+     ],
+     [
+      "beetroot",
+      "ing_cu_den",
+      1.0,
+      0.96
+     ]
+    ]
+   },
+   {
+    "image": "lvis/263783",
+    "error": null,
+    "need": [
+     "ing_kiwi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "kiwi",
+      "ing_kiwi",
+      3.0,
+      0.97
+     ],
+     [
+      "apple",
+      "ing_tao",
+      3.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/265597",
+    "error": null,
+    "need": [
+     "ing_sua_tuoi"
+    ],
+    "ok": [
+     "ing_bo_lat",
+     "ing_dau_hu",
+     "ing_kem_pho_mai",
+     "ing_pho_mai",
+     "ing_sua_chua"
+    ],
+    "result": [
+     [
+      "milk",
+      "ing_sua_tuoi",
+      2000.0,
+      0.93
+     ]
+    ]
+   },
+   {
+    "image": "lvis/265713",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi"
+    ],
+    "ok": [
+     "ing_tac"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      12.0,
+      0.92
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/275035",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_dua_hau",
+     "ing_kiwi",
+     "ing_nho"
+    ],
+    "ok": [
+     "ing_chanh",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "lime",
+      "ing_chanh",
+      4.0,
+      0.69
+     ],
+     [
+      "kiwi",
+      "ing_kiwi",
+      8.0,
+      0.9
+     ],
+     [
+      "grapes",
+      "ing_nho",
+      10000.0,
+      0.96
+     ]
+    ]
+   },
+   {
+    "image": "lvis/276781",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      2.0,
+      0.99
+     ],
+     [
+      "apple",
+      "ing_tao",
+      2.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/287094",
+    "error": null,
+    "need": [
+     "ing_ca_rot",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_cam",
+     "ing_chanh"
+    ],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      11.0,
+      0.97
+     ],
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.96
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/290864",
+    "error": null,
+    "need": [
+     "ing_bap_cai",
+     "ing_bi_do",
+     "ing_boa_ro",
+     "ing_bong_cai_trang",
+     "ing_bong_cai_xanh",
+     "ing_can_tay"
+    ],
+    "ok": [
+     "ing_cai_bo_xoi",
+     "ing_hanh_la",
+     "ing_hanh_tay"
+    ],
+    "result": [
+     [
+      "pumpkin",
+      "ing_bi_do",
+      2400.0,
+      0.94
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      1200.0,
+      0.73
+     ]
+    ]
+   },
+   {
+    "image": "lvis/296322",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_nho"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      3.0,
+      0.96
+     ],
+     [
+      "grapes",
+      "ing_nho",
+      10000.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/303937",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.99
+     ],
+     [
+      "apple",
+      "ing_tao",
+      4.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_cabbage_010",
+    "error": null,
+    "need": [
+     "ing_bap_cai"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cabbage",
+      "ing_bap_cai",
+      900.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_cabbage_026",
+    "error": null,
+    "need": [
+     "ing_bap_cai"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cabbage",
+      "ing_bap_cai",
+      900.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_garlic_017",
+    "error": null,
+    "need": [
+     "ing_toi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "garlic",
+      "ing_toi",
+      45.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_bawang-putih_016",
+    "error": null,
+    "need": [
+     "ing_toi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "garlic",
+      "ing_toi",
+      45.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_ginger_020",
+    "error": null,
+    "need": [
+     "ing_gung"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "ginger",
+      "ing_gung",
+      80.0,
+      0.95
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_jahe_002",
+    "error": null,
+    "need": [
+     "ing_gung"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "ginger",
+      "ing_gung",
+      80.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_papaya_005",
+    "error": null,
+    "need": [
+     "ing_du_du"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "papaya",
+      "ing_du_du",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_papaya_028",
+    "error": null,
+    "need": [
+     "ing_du_du"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "papaya",
+      "ing_du_du",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_passion-fruit_015",
+    "error": null,
+    "need": [
+     "ing_chanh_day"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "passion fruit",
+      "ing_chanh_day",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_passion-fruit_038",
+    "error": null,
+    "need": [
+     "ing_chanh_day"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "passion fruit",
+      "ing_chanh_day",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_mango_015",
+    "error": null,
+    "need": [
+     "ing_xoai"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "mango",
+      "ing_xoai",
+      1.0,
+      0.94
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_mango_056",
+    "error": null,
+    "need": [
+     "ing_xoai"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "mango",
+      "ing_xoai",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_leek_010",
+    "error": null,
+    "need": [
+     "ing_boa_ro"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "leek",
+      "ing_boa_ro",
+      100.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_leek_037",
+    "error": null,
+    "need": [
+     "ing_boa_ro"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "leek",
+      "ing_boa_ro",
+      100.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_aubergine_009",
+    "error": null,
+    "need": [
+     "ing_ca_tim"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "eggplant",
+      "ing_ca_tim",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_aubergine_030",
+    "error": null,
+    "need": [
+     "ing_ca_tim"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "eggplant",
+      "ing_ca_tim",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_sweet-potato_011",
+    "error": null,
+    "need": [
+     "ing_khoai_lang"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sweet potato",
+      "ing_khoai_lang",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_sweetpotato_014",
+    "error": null,
+    "need": [
+     "ing_khoai_lang"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sweet potato",
+      "ing_khoai_lang",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_asparagus_000",
+    "error": null,
+    "need": [
+     "ing_mang_tay"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "asparagus",
+      "ing_mang_tay",
+      18.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_asparagus_011",
+    "error": null,
+    "need": [
+     "ing_mang_tay"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "asparagus",
+      "ing_mang_tay",
+      18.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_zucchini_005",
+    "error": null,
+    "need": [
+     "ing_bi_ngoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "zucchini",
+      "ing_bi_ngoi",
+      1.0,
+      0.86
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_zucchini_051",
+    "error": null,
+    "need": [
+     "ing_bi_ngoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "zucchini",
+      "ing_bi_ngoi",
+      1.0,
+      0.94
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_red-beet_001",
+    "error": null,
+    "need": [
+     "ing_cu_den"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "beetroot",
+      "ing_cu_den",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_red-beet_035",
+    "error": null,
+    "need": [
+     "ing_cu_den"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "beetroot",
+      "ing_cu_den",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_rice_002",
+    "error": null,
+    "need": [
+     "ing_gao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "rice",
+      "ing_gao",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_rice_059",
+    "error": null,
+    "need": [
+     "ing_gao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "rice",
+      "ing_gao",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_pasta_003",
+    "error": null,
+    "need": [
+     "ing_mi_y"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "spaghetti",
+      "ing_mi_y",
+      1.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_pasta_041",
+    "error": null,
+    "need": [
+     "ing_mi_y"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "spaghetti",
+      "ing_mi_y",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_flour_005",
+    "error": null,
+    "need": [
+     "ing_bot_mi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "wheat flour",
+      "ing_bot_mi",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_flour_060",
+    "error": null,
+    "need": [
+     "ing_bot_mi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "wheat flour",
+      "ing_bot_mi",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_sugar_005",
+    "error": null,
+    "need": [
+     "ing_duong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sugar",
+      "ing_duong",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_sugar_033",
+    "error": null,
+    "need": [
+     "ing_duong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sugar",
+      "ing_duong",
+      1.0,
+      0.91
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_vinegar_007",
+    "error": null,
+    "need": [
+     "ing_giam"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "vinegar",
+      "ing_giam",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_vinegar_039",
+    "error": null,
+    "need": [
+     "ing_giam"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "vinegar",
+      "ing_giam",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_honey_000",
+    "error": null,
+    "need": [
+     "ing_mat_ong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "honey",
+      "ing_mat_ong",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_honey_041",
+    "error": null,
+    "need": [
+     "ing_mat_ong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "honey",
+      "ing_mat_ong",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_waterspinach_000",
+    "error": null,
+    "need": [
+     "ing_rau_muong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "water spinach",
+      "ing_rau_muong",
+      400.0,
+      0.96
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_waterspinach_026",
+    "error": null,
+    "need": [
+     "ing_rau_muong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "water spinach",
+      "ing_rau_muong",
+      400.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_lemongrass_002",
+    "error": null,
+    "need": [
+     "ing_sa"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "lemongrass",
+      "ing_sa",
+      25.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_lemongrass_055",
+    "error": null,
+    "need": [
+     "ing_sa"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "lemongrass",
+      "ing_sa",
+      25.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_longbean_002",
+    "error": null,
+    "need": [
+     "ing_dau_dua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "yardlong beans",
+      "ing_dau_dua",
+      12.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_longbean_050",
+    "error": null,
+    "need": [
+     "ing_dau_dua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "yardlong beans",
+      "ing_dau_dua",
+      12.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_shallots_000",
+    "error": null,
+    "need": [
+     "ing_hanh_tim"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "shallot",
+      "ing_hanh_tim",
+      12.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_shallots_050",
+    "error": null,
+    "need": [
+     "ing_hanh_tim"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "shallot",
+      "ing_hanh_tim",
+      12.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_redchilipepper_007",
+    "error": null,
+    "need": [
+     "ing_ot"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "chili",
+      "ing_ot",
+      8.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_redchilipepper_041",
+    "error": null,
+    "need": [
+     "ing_ot"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "chili",
+      "ing_ot",
+      8.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_basil_001",
+    "error": null,
+    "need": [
+     "ing_hung_que"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "thai basil",
+      "ing_hung_que",
+      50.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_basil_046",
+    "error": null,
+    "need": [
+     "ing_hung_que"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "thai basil",
+      "ing_hung_que",
+      50.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_cucumber_007",
+    "error": null,
+    "need": [
+     "ing_dua_leo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cucumber",
+      "ing_dua_leo",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_cucumber_030",
+    "error": null,
+    "need": [
+     "ing_dua_leo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cucumber",
+      "ing_dua_leo",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_greenmango_000",
+    "error": null,
+    "need": [
+     "ing_xoai_xanh"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "mango",
+      "ing_xoai",
+      1.0,
+      0.8
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_greenmango_051",
+    "error": null,
+    "need": [
+     "ing_xoai_xanh"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "green mango",
+      "ing_xoai_xanh",
+      1.0,
+      0.95
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/meat_beef_000",
+    "error": null,
+    "need": [
+     "ing_thit_bo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "beef",
+      "ing_thit_bo",
+      300.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/meat_beef_056",
+    "error": null,
+    "need": [
+     "ing_thit_bo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "beef",
+      "ing_thit_bo",
+      300.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/meat_pork_003",
+    "error": null,
+    "need": [
+     "ing_thit_heo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "pork",
+      "ing_thit_heo",
+      300.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/meat_pork_049",
+    "error": null,
+    "need": [
+     "ing_thit_heo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "pork",
+      "ing_thit_heo",
+      300.0,
+      0.95
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_shol_005",
+    "error": null,
+    "need": [
+     "ing_ca_loc"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "snakehead fish",
+      "ing_ca_loc",
+      700.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_shol_038",
+    "error": null,
+    "need": [
+     "ing_ca_loc"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "snakehead fish",
+      "ing_ca_loc",
+      700.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_koi_000",
+    "error": null,
+    "need": [
+     "ing_ca_ro"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "climbing perch",
+      "ing_ca_ro",
+      100.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_koi_031",
+    "error": null,
+    "need": [
+     "ing_ca_ro"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "climbing perch",
+      "ing_ca_ro",
+      100.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_pangas_001",
+    "error": null,
+    "need": [
+     "ing_ca_basa"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "grass carp",
+      "ing_ca_tram",
+      400.0,
+      0.93
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_pangas_046",
+    "error": null,
+    "need": [
+     "ing_ca_basa"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "basa fish",
+      "ing_ca_basa",
+      200.0,
+      0.97
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_grass-carp_002",
+    "error": null,
+    "need": [
+     "ing_ca_tram"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "grass carp",
+      "ing_ca_tram",
+      400.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_grass-carp_078",
+    "error": null,
+    "need": [
+     "ing_ca_tram"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "grass carp",
+      "ing_ca_tram",
+      400.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_mirror-carp_001",
+    "error": null,
+    "need": [
+     "ing_ca_chep"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "carp",
+      "ing_ca_chep",
+      900.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_mirror-carp_033",
+    "error": null,
+    "need": [
+     "ing_ca_chep"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "carp",
+      "ing_ca_chep",
+      900.0,
+      0.81
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_shrimp_032",
+    "error": null,
+    "need": [
+     "ing_tom"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "shrimp",
+      "ing_tom",
+      20.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_shrimp_066",
+    "error": null,
+    "need": [
+     "ing_tom"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "shrimp",
+      "ing_tom",
+      20.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_salmon_002",
+    "error": null,
+    "need": [
+     "ing_ca_hoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "salmon",
+      "ing_ca_hoi",
+      200.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_salmon_049",
+    "error": null,
+    "need": [
+     "ing_ca_hoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "salmon",
+      "ing_ca_hoi",
+      200.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_yellowfin_tuna_001",
+    "error": null,
+    "need": [
+     "ing_ca_ngu"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "tuna",
+      "ing_ca_ngu",
+      250.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_yellowfin_tuna_061",
+    "error": null,
+    "need": [
+     "ing_ca_ngu"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "tuna",
+      "ing_ca_ngu",
+      250.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_bitter-gourd_004",
+    "error": null,
+    "need": [
+     "ing_kho_qua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bitter melon",
+      "ing_kho_qua",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_bitter-gourd_028",
+    "error": null,
+    "need": [
+     "ing_kho_qua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bitter melon",
+      "ing_kho_qua",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_okra_004",
+    "error": null,
+    "need": [
+     "ing_dau_bap"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "okra",
+      "ing_dau_bap",
+      15.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_okra_014",
+    "error": null,
+    "need": [
+     "ing_dau_bap"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "okra",
+      "ing_dau_bap",
+      15.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_sponge-gourd_004",
+    "error": null,
+    "need": [
+     "ing_muop"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "luffa",
+      "ing_muop",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_sponge-gourd_033",
+    "error": null,
+    "need": [
+     "ing_muop"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "luffa",
+      "ing_muop",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_amaranth_004",
+    "error": null,
+    "need": [
+     "ing_rau_den"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "amaranth greens",
+      "ing_rau_den",
+      350.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_amaranth_017",
+    "error": null,
+    "need": [
+     "ing_rau_den"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "amaranth greens",
+      "ing_rau_den",
+      350.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_bottle-gourd_002",
+    "error": null,
+    "need": [
+     "ing_bau"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bottle gourd",
+      "ing_bau",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_bottle-gourd_040",
+    "error": null,
+    "need": [
+     "ing_bau"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bottle gourd",
+      "ing_bau",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_peas_000",
+    "error": null,
+    "need": [
+     "ing_dau_ha_lan"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "green peas",
+      "ing_dau_ha_lan",
+      5.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_peas_031",
+    "error": null,
+    "need": [
+     "ing_dau_ha_lan"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "green peas",
+      "ing_dau_ha_lan",
+      5.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_spinach_015",
+    "error": null,
+    "need": [
+     "ing_cai_bo_xoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "spinach",
+      "ing_cai_bo_xoi",
+      300.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_spinach_047",
+    "error": null,
+    "need": [
+     "ing_cai_bo_xoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "spinach",
+      "ing_cai_bo_xoi",
+      300.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_corn_001",
+    "error": null,
+    "need": [
+     "ing_bap"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "corn",
+      "ing_bap",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_corn_041",
+    "error": null,
+    "need": [
+     "ing_bap"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "corn",
+      "ing_bap",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_pumpkin_005",
+    "error": null,
+    "need": [
+     "ing_bi_do"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "pumpkin",
+      "ing_bi_do",
+      1200.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_pumpkin_032",
+    "error": null,
+    "need": [
+     "ing_bi_do"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "pumpkin",
+      "ing_bi_do",
+      1200.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_daun-ketumbar_000",
+    "error": null,
+    "need": [
+     "ing_ngo_ri"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cilantro",
+      "ing_ngo_ri",
+      40.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_daun-ketumbar_042",
+    "error": null,
+    "need": [
+     "ing_ngo_ri"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cilantro",
+      "ing_ngo_ri",
+      40.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_lengkuas_001",
+    "error": null,
+    "need": [
+     "ing_rieng"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "galangal",
+      "ing_rieng",
+      80.0,
+      0.92
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_lengkuas_041",
+    "error": null,
+    "need": [
+     "ing_rieng"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "galangal",
+      "ing_rieng",
+      80.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_kunyit_003",
+    "error": null,
+    "need": [
+     "ing_nghe"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "turmeric root",
+      "ing_nghe",
+      30.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_kunyit_045",
+    "error": null,
+    "need": [
+     "ing_nghe"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "turmeric root",
+      "ing_nghe",
+      30.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_daun-jeruk_001",
+    "error": null,
+    "need": [
+     "ing_la_chanh"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "lime leaves",
+      "ing_la_chanh",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_daun-jeruk_056",
+    "error": null,
+    "need": [
+     "ing_la_chanh"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "lime leaves",
+      "ing_la_chanh",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_asam-jawa_020",
+    "error": null,
+    "need": [
+     "ing_me_chua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "tamarind",
+      "ing_me_chua",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_asam-jawa_046",
+    "error": null,
+    "need": [
+     "ing_me_chua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "tamarind",
+      "ing_me_chua",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_bunga-lawang_002",
+    "error": null,
+    "need": [
+     "ing_hoa_hoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "star anise",
+      "ing_hoa_hoi",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_bunga-lawang_017",
+    "error": null,
+    "need": [
+     "ing_hoa_hoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "star anise",
+      "ing_hoa_hoi",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_kayu-manis_016",
+    "error": null,
+    "need": [
+     "ing_que"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cinnamon",
+      "ing_que",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_kayu-manis_061",
+    "error": null,
+    "need": [
+     "ing_que"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cinnamon",
+      "ing_que",
+      1.0,
+      0.88
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_lada_011",
+    "error": null,
+    "need": [
+     "ing_tieu"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "black pepper",
+      "ing_tieu",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_lada_050",
+    "error": null,
+    "need": [
+     "ing_tieu"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "black pepper",
+      "ing_tieu",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_wijen_025",
+    "error": null,
+    "need": [
+     "ing_hat_me"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sesame seeds",
+      "ing_hat_me",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_wijen_060",
+    "error": null,
+    "need": [
+     "ing_hat_me"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sesame seeds",
+      "ing_hat_me",
+      1.0,
+      0.99
+     ]
+    ]
+   }
+  ],
+  "name": [
+   [
+    "xà lách thủy canh",
+    "ing_xa_lach",
+    null,
+    0.851
+   ],
+   [
+    "tỏi Lý Sơn",
+    "ing_toi",
+    "ing_boa_ro",
+    0.569
+   ],
+   [
+    "quất chua",
+    "ing_tac",
+    "ing_sua_chua",
+    0.562
+   ],
+   [
+    "dua xiem got trong",
+    "ing_dua_tuoi",
+    "ing_nuoc_dua_tuoi",
+    0.964
+   ],
+   [
+    "đậu rán sẵn",
+    "ing_dau_hu_chien",
+    "ing_dau_an",
+    0.977
+   ],
+   [
+    "lạc nhân đỏ",
+    "ing_dau_phong",
+    null,
+    0.606
+   ],
+   [
+    "Nam Ngư chai 750ml",
+    "ing_nuoc_mam",
+    "ing_nam_bao_ngu",
+    0.921
+   ],
+   [
+    "dưa lưới",
+    "",
+    "ing_dua_nao",
+    0.494
+   ],
+   [
+    "socola KitKat",
+    "",
+    "ing_chocolate_den",
+    0.472
+   ]
+  ],
+  "substitution": [
+   {
+    "dish": "Đậu Hũ Non Sốt Nấm Hương",
+    "missing": "Đường",
+    "stock": [
+     "Boa rô",
+     "Bột bắp",
+     "Đậu hũ non",
+     "Hạt nêm chay",
+     "Nấm hương",
+     "Nước tương",
+     "Bột mì",
+     "Nước cốt dừa",
+     "Su su",
+     "Ngò gai",
+     "Sữa tươi",
+     "Hành lá",
+     "Gan heo",
+     "Cần tàu",
+     "Dầu mè",
+     "Nấm mèo",
+     "Ngũ vị hương",
+     "Đường phèn",
+     "Bột gạo",
+     "Trứng gà",
+     "Thịt ba chỉ"
+    ],
+    "suggested": "Đường phèn",
+    "ratio": "Dùng lượng bằng nhau, đập nhỏ cho dễ tan.",
+    "flavor": "Vị ngọt thanh hơn."
+   },
+   {
+    "dish": "Pate Gan Heo",
+    "missing": "Hạt nêm",
+    "stock": [
+     "Bánh mì",
+     "Bột ngọt",
+     "Dầu ăn",
+     "Đường",
+     "Gan heo",
+     "Hành tím",
+     "Mỡ heo",
+     "Ngũ vị hương",
+     "Sữa tươi",
+     "Thịt heo xay",
+     "Tiêu",
+     "Tỏi",
+     "Khoai tây",
+     "Cà chua",
+     "Thịt bò",
+     "Su su",
+     "Trứng gà",
+     "Gừng",
+     "Giấm",
+     "Thì là",
+     "Hạt nêm chay",
+     "Tôm",
+     "Rau mầm",
+     "Nấm kim châm",
+     "Bột nghệ",
+     "Sườn non",
+     "Cam"
+    ],
+    "suggested": "Hạt nêm chay",
+    "ratio": "Dùng lượng bằng nhau.",
+    "flavor": "Ngọt vị nấm thay cho vị thịt."
+   },
+   {
+    "dish": "Sốt Chấm Bánh Tráng",
+    "missing": "Hạt nêm",
+    "stock": [
+     "Đường",
+     "Hành lá",
+     "Sa tế",
+     "Tắc",
+     "Trứng cút",
+     "Trứng gà",
+     "Hẹ",
+     "Mắm tôm",
+     "Dầu ăn",
+     "Xúc xích",
+     "Gừng",
+     "Muối",
+     "Phô mai",
+     "Bột canh",
+     "Sả",
+     "Nấm mèo",
+     "Ớt bột",
+     "Khoai môn",
+     "Bột cà ri",
+     "Củ cải trắng"
+    ],
+    "suggested": "Bột canh",
+    "ratio": "Dùng khoảng 2/3 lượng vì bột canh mặn hơn.",
+    "flavor": "Vị mặn rõ hơn, bớt ngọt thịt."
+   },
+   {
+    "dish": "Thịt Heo Nướng Mỡ Hẹ",
+    "missing": "Hành tím",
+    "stock": [
+     "Mỡ heo",
+     "Nước cốt chanh",
+     "Ớt",
+     "Sả",
+     "Tỏi",
+     "Đậu hũ non",
+     "Muối",
+     "Hạt nêm",
+     "Bột mì",
+     "Bí đao",
+     "Dưa cải chua",
+     "Bắp",
+     "Sữa chua"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Lẩu ốc thả",
+    "missing": "Giấm",
+    "stock": [
+     "Bắp chuối",
+     "Bột ngọt",
+     "Bún",
+     "Cà chua",
+     "Dầu ăn",
+     "Đường",
+     "Giò sống",
+     "Gừng",
+     "Hành tím",
+     "Hạt nêm",
+     "Lá chanh",
+     "Muối",
+     "Nấm kim châm",
+     "Nghêu",
+     "Ngò gai",
+     "Nước mắm",
+     "Ớt",
+     "Rau om",
+     "Sả",
+     "Tiêu",
+     "Tỏi",
+     "Tắc",
+     "Đường bột",
+     "Cà rốt",
+     "Hạt nêm chay",
+     "Chuối",
+     "Bắp cải",
+     "Nước tương",
+     "Cua biển",
+     "Ngò rí",
+     "Mướp",
+     "Bột nở",
+     "Dưa leo",
+     "Nước cốt dừa",
+     "Chanh",
+     "Sa tế"
+    ],
+    "suggested": "Chanh",
+    "ratio": "1 thìa canh giấm thay bằng nước cốt 1/2 quả chanh.",
+    "flavor": "Chua tươi và thơm hơn."
+   },
+   {
+    "dish": "Xôi Lá Cẩm",
+    "missing": "Mè",
+    "stock": [
+     "Dừa nạo",
+     "Đường",
+     "Gạo nếp",
+     "Muối",
+     "Nước cốt dừa",
+     "Hành tây",
+     "Nước mắm",
+     "Hành tím",
+     "Tương ớt",
+     "Xà lách",
+     "Ớt",
+     "Trứng gà",
+     "Dầu ăn",
+     "Mực",
+     "Hành lá",
+     "Nước dùng gà",
+     "Tiêu",
+     "Quế",
+     "Hạt nêm"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Chè Bà Cốt",
+    "missing": "Đường nâu",
+    "stock": [
+     "Gạo nếp",
+     "Gừng",
+     "Cá hồi",
+     "Muối",
+     "Chuối",
+     "Đường",
+     "Nấm hương",
+     "Dầu điều",
+     "Dầu olive",
+     "Dầu hào",
+     "Thịt ba chỉ",
+     "Bột nếp",
+     "Đậu bắp",
+     "Bột mì",
+     "Hạt nêm",
+     "Rau mầm"
+    ],
+    "suggested": "Đường",
+    "ratio": "Dùng lượng bằng nhau, thêm 1 thìa cà phê mật ong nếu có.",
+    "flavor": "Ít mùi mật mía, màu nhạt hơn."
+   },
+   {
+    "dish": "Bánh Tẻ",
+    "missing": "Dầu ăn",
+    "stock": [
+     "Gạo",
+     "Hành tím",
+     "Hạt nêm",
+     "Nấm hương",
+     "Nấm mèo",
+     "Thịt heo xay",
+     "Tiêu",
+     "Giấm",
+     "Muối",
+     "Đậu xanh",
+     "Thịt gà",
+     "Lá chuối",
+     "Bột ngọt",
+     "Bột gạo",
+     "Trứng vịt muối",
+     "Dầu điều",
+     "Bột cà ri",
+     "Cần tàu",
+     "Đường phèn",
+     "Mỡ heo",
+     "Nước cốt chanh",
+     "Bún"
+    ],
+    "suggested": "Mỡ heo",
+    "ratio": "Dùng lượng bằng nhau.",
+    "flavor": "Béo và thơm hơn."
+   },
+   {
+    "dish": "Nui Nơ Nấu Thịt Bằm",
+    "missing": "Nấm rơm",
+    "stock": [
+     "Cà rốt",
+     "Hành lá",
+     "Ngò rí",
+     "Thịt heo xay",
+     "Thịt gà",
+     "Gạo",
+     "Thịt nguội",
+     "Nước màu",
+     "Chả lụa",
+     "Mực",
+     "Tôm",
+     "Hoa hồi",
+     "Cơm",
+     "Rau muống",
+     "Bột mì",
+     "Hạt nêm",
+     "Nước tương",
+     "Bột chiên giòn",
+     "Chanh dây"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Cá Trắm Kho Tộ",
+    "missing": "Hành tím",
+    "stock": [
+     "Bột nghệ",
+     "Cá trắm",
+     "Gừng",
+     "Riềng",
+     "Sả",
+     "Thịt ba chỉ",
+     "Mực",
+     "Rau răm",
+     "Khoai lang",
+     "Hạt sen",
+     "Đường thốt nốt",
+     "Tôm khô",
+     "Hoa hồi",
+     "Lá chanh",
+     "Bột bắp",
+     "Sữa tươi",
+     "Cà tím",
+     "Hạt nêm",
+     "Ngò rí",
+     "Bột mì"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Đậu hủ bách hoa xốt thịt cua",
+    "missing": "Hạt nêm",
+    "stock": [
+     "Bột năng",
+     "Bột ngọt",
+     "Cà rốt",
+     "Dầu hào",
+     "Dầu mè",
+     "Đường",
+     "Giò sống",
+     "Hành lá",
+     "Hành tây",
+     "Nấm hương",
+     "Ngò rí",
+     "Thịt cua",
+     "Thịt heo xay",
+     "Tiêu",
+     "Tỏi",
+     "Tiêu xanh",
+     "Tương cà",
+     "Củ sen",
+     "Chuối",
+     "Nước mắm",
+     "Sả",
+     "Sữa tươi",
+     "Giấm",
+     "Muối",
+     "Đậu hũ chiên",
+     "Ớt chuông",
+     "Nước màu",
+     "Thịt gà",
+     "Nước cốt chanh"
+    ],
+    "suggested": "Muối",
+    "ratio": "Dùng 1/2 lượng, thêm chút đường.",
+    "flavor": "Đủ mặn, kém ngọt hậu."
+   },
+   {
+    "dish": "Đùi gà mật ong",
+    "missing": "Mật ong",
+    "stock": [
+     "Bột ngọt",
+     "Cà chua",
+     "Dầu ăn",
+     "Đường",
+     "Giấm",
+     "Gừng",
+     "Hành tím",
+     "Hạt nêm",
+     "Hoa hồi",
+     "Muối",
+     "Ngò rí",
+     "Nước tương",
+     "Ớt",
+     "Xà lách",
+     "Cải thìa",
+     "Bột cacao",
+     "Bơ đậu phộng",
+     "Bột nở",
+     "Tiêu",
+     "Đậu hà lan",
+     "Hành lá",
+     "Húng quế",
+     "Bột nghệ",
+     "Bún",
+     "Nước mắm",
+     "Ớt bột",
+     "Bắp bò",
+     "Bí đỏ"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Mực trứng xào rau răm",
+    "missing": "Tiêu",
+    "stock": [
+     "Bột ngọt",
+     "Dầu ăn",
+     "Đường",
+     "Hành tây",
+     "Hạt nêm",
+     "Nước mắm",
+     "Ớt",
+     "Rau răm",
+     "Tỏi",
+     "Sữa tươi",
+     "Bột gạo",
+     "Sả",
+     "Cà chua",
+     "Hoa hồi",
+     "Nấm mèo",
+     "Đường thốt nốt",
+     "Muối",
+     "Đậu que",
+     "Tương ớt",
+     "Cà rốt",
+     "Dầu mè",
+     "Ngò gai",
+     "Hành tím",
+     "Boa rô"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Bánh Mây Xốt Mứt Đào",
+    "missing": "Đường bột",
+    "stock": [
+     "Bơ lạt",
+     "Bột bắp",
+     "Bột mì",
+     "Đường",
+     "Nước cốt chanh",
+     "Sữa tươi",
+     "Trứng gà",
+     "Hạt nêm",
+     "Tôm khô",
+     "Bí ngòi",
+     "Tiêu",
+     "Cần tàu",
+     "Rau tần ô",
+     "Củ sắn",
+     "Nấm bào ngư",
+     "Nghêu",
+     "Giấm",
+     "Nước dừa tươi",
+     "Gan heo",
+     "Cá basa",
+     "Bột ngọt"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Bánh Gạo Hàn Quốc Làm Từ Bánh Tráng Nhúng Việt Nam",
+    "missing": "Bột ngọt",
+    "stock": [
+     "Bơ lạt",
+     "Đường",
+     "Hạt nêm",
+     "Ớt",
+     "Trứng gà",
+     "Tương cà",
+     "Tương ớt",
+     "Xúc xích",
+     "Hành tây",
+     "Hành tím",
+     "Ngũ vị hương",
+     "Chuối",
+     "Quế",
+     "Tôm khô",
+     "Bánh tráng",
+     "Bột gạo",
+     "Tỏi",
+     "Dầu olive",
+     "Nghệ",
+     "Sả",
+     "Gừng",
+     "Tiêu"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Bánh Hành Chiên",
+    "missing": "Hạt nêm",
+    "stock": [
+     "Bột mì",
+     "Dầu ăn",
+     "Hành lá",
+     "Trứng gà",
+     "Bột cacao",
+     "Miến",
+     "Sườn non",
+     "Đường",
+     "Tiêu",
+     "Trứng vịt",
+     "Giấm",
+     "Đậu hũ",
+     "Tỏi",
+     "Muối",
+     "Vani"
+    ],
+    "suggested": "Muối",
+    "ratio": "Dùng 1/2 lượng, thêm chút đường.",
+    "flavor": "Đủ mặn, kém ngọt hậu."
+   },
+   {
+    "dish": "Ba Chỉ Tôm Thẻ Cơm DừA Rim MặN",
+    "missing": "Tôm",
+    "stock": [
+     "Bột ngọt",
+     "Đường",
+     "Hành tím",
+     "Nước mắm",
+     "Nước màu",
+     "Ớt",
+     "Tiêu",
+     "Tỏi",
+     "Tương ớt",
+     "Nấm kim châm",
+     "Bún",
+     "Bắp cải tím",
+     "Nấm hương",
+     "Hạt nêm chay",
+     "Bột trà xanh",
+     "Hạt nêm",
+     "Muối",
+     "Rau muống",
+     "Dừa nạo",
+     "Bắp chuối",
+     "Ngũ vị hương"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Súp khoai bắp tôm",
+    "missing": "Bơ lạt",
+    "stock": [
+     "Bắp",
+     "Hành tây",
+     "Hạt nêm",
+     "Khoai tây",
+     "Sữa tươi",
+     "Tôm",
+     "Thì là",
+     "Nước mắm",
+     "Sả",
+     "Rau mầm",
+     "Hành lá",
+     "Ức gà",
+     "Tiêu",
+     "Tỏi",
+     "Khoai lang",
+     "Hạt sen",
+     "Men nở",
+     "Trứng gà",
+     "Xúc xích"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Súp óc heo tóc tiên",
+    "missing": "Nước tương",
+    "stock": [
+     "Bột năng",
+     "Bột ngọt",
+     "Cà rốt",
+     "Đường",
+     "Gừng",
+     "Hạt nêm",
+     "Nấm kim châm",
+     "Nước dùng gà",
+     "Tiêu",
+     "Trứng gà",
+     "Mè",
+     "Nước màu",
+     "Nước cốt chanh",
+     "Lươn",
+     "Tỏi",
+     "Xoài",
+     "Thịt bò",
+     "Vani",
+     "Sữa tươi",
+     "Hành lá",
+     "Sả",
+     "Giấm",
+     "Dưa leo"
+    ],
+    "suggested": null,
+    "ratio": null,
+    "flavor": null
+   },
+   {
+    "dish": "Óc Heo Hầm Thuốc Bắc",
+    "missing": "Rượu trắng",
+    "stock": [
+     "Đường",
+     "Gừng",
+     "Muối",
+     "Nước dùng",
+     "Bơ lạt",
+     "Cá hồi",
+     "Rượu vang",
+     "Hành lá",
+     "Thịt bò xay",
+     "Ớt bột",
+     "Da heo",
+     "Bột báng",
+     "Nước đường",
+     "Nấm hương",
+     "Hạt nêm",
+     "Hạt nêm chay",
+     "Bột năng",
+     "Nước màu"
+    ],
+    "suggested": "Rượu vang",
+    "ratio": "Dùng lượng bằng nhau.",
+    "flavor": "Chua và thơm trái cây nhẹ."
+   }
+  ]
+ }
+}
