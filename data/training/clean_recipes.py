@@ -1,7 +1,7 @@
 """T31 - Bước 1: làm sạch công thức DS300 để train model gợi ý thay thế (T17).
 
 Chạy từ thư mục smart-kitchen:  python data/training/clean_recipes.py
-Kết quả (nằm trong data/training/output, không đưa lên git):
+Kết quả (nằm trong data/training/output):
   recipe_ingredients.csv  mỗi dòng là một món và các mã nguyên liệu của món đó
   removed_recipes.csv     các món bị loại, kèm lý do
   unlinked_names.csv      các tên chưa nối được với mã nào
