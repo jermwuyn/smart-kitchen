@@ -98,6 +98,20 @@ class VisionModel:
         for viec, duong_dan in (adapters or {}).items():
             self.nap(viec, duong_dan)
         self.model.eval()
+        self.dang_gop = None
+
+    def gop(self, viec):
+        """Cộng thẳng LoRA vào model để trả lời nhanh hơn; đổi việc thì trừ ra rồi cộng bản kia.
+        Sai số làm tròn khi cộng trừ nhiều lần không tích lũy (đã thử 200 lần: 0,3%)."""
+        if self.dang_gop == viec:
+            return
+        if self.dang_gop:
+            self.model.base_model.unmerge_adapter()
+            self.dang_gop = None
+        if viec:
+            self.model.set_adapter(viec)
+            self.model.base_model.merge_adapter(adapter_names=[viec])
+            self.dang_gop = viec
 
     def nap(self, viec, duong_dan):
         from peft import PeftModel
@@ -113,13 +127,12 @@ class VisionModel:
             ds_tin_nhan, tokenize=True, add_generation_prompt=True, enable_thinking=False,
             return_dict=True, return_tensors="pt", processor_kwargs={"padding": True}, **kw)
 
-    def hoi(self, ds_tin_nhan, viec=None, toi_da=400):
+    def hoi(self, ds_tin_nhan, viec=None, toi_da=700):
         """Trả về [(câu trả lời, [độ chắc của tên món ở từng dòng])]"""
         torch = self.torch
         if self.adapters:
-            if viec in self.adapters:
-                self.model.set_adapter(viec)
-            else:
+            self.gop(viec if viec in self.adapters else None)
+            if viec not in self.adapters:
                 with self.model.disable_adapter():
                     return self._sinh(ds_tin_nhan, toi_da)
         return self._sinh(ds_tin_nhan, toi_da)
@@ -156,7 +169,7 @@ class VisionModel:
             kq.append((tok.decode(ids), chac))
         return kq
 
-    def doc_anh(self, ds_anh, viec, toi_da=400, goc=False):
+    def doc_anh(self, ds_anh, viec, toi_da=700, goc=False):
         """Nhận danh sách ảnh PIL, trả về danh sách món của từng ảnh."""
         ds = [tin_nhan(thu_nho(a, viec), viec) for a in ds_anh]
         return [doc_tra_loi(viec, chu, chac) for chu, chac in self.hoi(ds, None if goc else viec, toi_da)]

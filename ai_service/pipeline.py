@@ -19,6 +19,7 @@ from PIL import Image, ImageOps
 from .config import doc_cau_hinh
 from .gemini_client import co_khoa
 from .ingredients import tu_dien
+from .non_food import khong_phai_do_an
 from .quantity import quy_doi
 
 log = logging.getLogger("ai_service")
@@ -137,6 +138,7 @@ class AiService:
             ban, mon = self._chay(self.doc[viec], lambda doc: doc(anh, viec))
         mon = [m for m in mon if m["p"] >= self.ch["drop_below"][viec]]
         if viec == "receipt":
+            mon = [m for m in mon if not khong_phai_do_an(m["name"])]
             _, ghep = self._chay(self.ten, lambda t: t.match([m["name"] for m in mon])) if mon else ("", [])
             for m, g in zip(mon, ghep):
                 m["ingredient_id"] = g["ingredient_id"]

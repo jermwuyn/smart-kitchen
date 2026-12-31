@@ -30,7 +30,9 @@ from ai_service.vision_model import VisionModel, thu_nho, tin_nhan, viet_dap_an 
 sys.stdout.reconfigure(encoding="utf-8")
 OUTPUT = THU_MUC / "output"
 DANH_GIA = GOC / "data" / "evaluation"
-TOI_DA_MOI_MA = 45  # ảnh Kaggle: mỗi nguyên liệu chỉ dạy chừng này ảnh mỗi vòng, để không át ảnh LVIS
+# Ảnh Kaggle chỉ có một món. Dạy toàn ảnh như vậy thì model quen kể đúng một món rồi dừng, nên mỗi vòng:
+# mỗi mã 20 ảnh để nguyên, 25 ảnh khác đem ghép 3-6 ảnh thành một ảnh nhiều món, và ảnh LVIS (cảnh thật) dạy 2 lần.
+DE_NGUYEN, DE_GHEP, LAN_LVIS = 20, 25, 2
 
 
 def doc(file):
@@ -53,7 +55,7 @@ def nap_du_lieu(viec):
         for r in doc(OUTPUT / "photo_labels.csv"):
             nguon, ten = r["image"].split("/", 1)
             if nguon == "lvis":
-                duong = THU_MUC / "images" / "lvis" / f"{int(ten)}.jpg"
+                duong = THU_MUC / "images" / "lvis" / f"{ten}.jpg"
             else:
                 duong = THU_MUC / "images" / "kaggle" / f"{ten}.jpg"
             mon = [m.split("|") for m in r["items"].split(";") if m]
@@ -63,15 +65,51 @@ def nap_du_lieu(viec):
 
 
 def mot_vong(ds, rng):
-    """Mỗi vòng bốc ngẫu nhiên để các nhóm ảnh Kaggle không vượt trần."""
+    """Chọn ảnh cho một vòng dạy. Phần tử đầu là đường dẫn, hoặc danh sách đường dẫn nếu là ảnh ghép."""
     theo = defaultdict(list)
     for d in ds:
         theo[d[2]].append(d)
-    ra = []
+    ra, ghep = [], []
     for nhom, v in theo.items():
-        ra += v if nhom in ("lvis", "receipt") else rng.sample(v, min(len(v), TOI_DA_MOI_MA))
+        if nhom == "receipt":
+            ra += v
+        elif nhom == "lvis":
+            ra += v * LAN_LVIS
+        else:
+            v = rng.sample(v, min(len(v), DE_NGUYEN + DE_GHEP))
+            ra += v[:DE_NGUYEN]
+            ghep += v[DE_NGUYEN:]
+    rng.shuffle(ghep)
+    while ghep:
+        n = rng.randint(3, 6)
+        nhom, ghep = ghep[:n], ghep[n:]
+        dem = {}
+        for _, dap_an, _ in nhom:
+            for dong in dap_an.splitlines():
+                ten, so = dong.split(" | ")
+                cu = dem.get(ten, "0")
+                dem[ten] = "?" if "?" in (so, cu) else f"{float(cu) + float(so):g}"  # "?" = không đếm được
+        ra.append(([d[0] for d in nhom], viet_dap_an("photo", list(dem.items())), "ghep"))
     rng.shuffle(ra)
     return ra
+
+
+def mo_anh(duong, rng):
+    """Mở một ảnh, hoặc ghép nhiều ảnh thành lưới."""
+    if not isinstance(duong, list):
+        return Image.open(duong)
+    n = len(duong)
+    cot = 2 if n <= 4 else 3
+    if rng.random() < 0.3:
+        cot = n if n == 3 else 2
+    hang = math.ceil(n / cot)
+    o = 340
+    nen = Image.new("RGB", (cot * o, hang * o), tuple(rng.randint(60, 235) for _ in range(3)))
+    for i, d in enumerate(duong):
+        a = Image.open(d).convert("RGB")
+        a.thumbnail((o, o))
+        nen.paste(a, (i % cot * o + rng.randint(0, o - a.width), i // cot * o + rng.randint(0, o - a.height)))
+    return nen
 
 
 def bien_doi(anh, viec, rng):
@@ -153,7 +191,7 @@ def main():
         m.model.train()
         t0, cong, bo = time.time(), 0.0, 0
         for i, (duong, dap_an, _) in enumerate(vong[e]):
-            anh = bien_doi(Image.open(duong), a.viec, rng)
+            anh = bien_doi(mo_anh(duong, rng), a.viec, rng)
             loss = mat_mat(m, anh, dap_an, a.viec)
             if not torch.isfinite(loss):
                 bo += 1

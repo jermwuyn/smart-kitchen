@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from ai_service import api, gemini_client, pipeline  # noqa: E402
 from ai_service.config import doc_cau_hinh  # noqa: E402
 from ai_service.ingredients import tu_dien  # noqa: E402
+from ai_service.non_food import khong_phai_do_an  # noqa: E402
 from ai_service.quantity import quy_doi  # noqa: E402
 
 TAM = {"receipt": ["gemini"], "photo": ["gemini"], "name": ["rapidfuzz"], "substitution": ["table"]}
@@ -153,3 +154,19 @@ def test_tu_dien_du_truong():
     assert len(tu_dien()) == 262
     for d in tu_dien().values():
         assert d["defaultLocation"] in ("FRIDGE", "FREEZER", "PANTRY") and d["defaultShelfLifeDays"] > 0
+
+
+@pytest.mark.parametrize("ten", [
+    "Két bia Tiger 24 lon", "Bia Heineken két", "Thịt trâu treo gác bếp", "Cá khô khan", "Chén chè", "Trà Clear",
+    "Kẹo Gift", "Bánh Thai Trang", "VAT10 SUA TUOI TH 180ML", "Bim bim khoai tây", "Nước hoa quả ép", "Giấy gói sa tế",
+    "Pinwheel cam", "Bánh tráng", "Nước rau má", "Mì Ý Barilla", "Sữa tươi Vinamilk", "Kem dừa", "Thuế 8% thịt bò úc",
+    "Sữa tiệt trùng Vinamilk hương dâu gói 220ml", "SUA HUONG DAU GOI 220ML",
+    "Đậu gói 500g", "DAU GOI 200G", "Gói đậu xanh 300g", "Mì vắt", "Gà nướng giấy bạc"])
+def test_loc_khong_bo_nham_do_an(ten):
+    assert not khong_phai_do_an(ten)
+
+
+@pytest.mark.parametrize("ten", ["Bột giặt OMO 720g", "NRT LIFEBOUY 450G", "Bàn chải Cogate", "VAT 10%", "Tổng tiền",
+                                 "Túi nilon", "Dầu gội Clear 650g", "Nước rửa chén Sunlight"])
+def test_loc_hang_khong_phai_do_an(ten):
+    assert khong_phai_do_an(ten)

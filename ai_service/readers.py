@@ -68,8 +68,11 @@ class LocalReader:
 
     def __call__(self, anh, viec, goc=False):
         mon = self.vm.doc_anh([anh], viec, goc=goc)[0]
+        hc = None if goc else self.hc.get(viec)
+        if hc:  # món quá không chắc thì bỏ, mức bỏ chọn trên tập val
+            mon = [m for m in mon if m["p"] is None or m["p"] >= hc.get("drop_raw", 0)]
         for m in mon:
-            m["p"] = hieu_chinh(m["p"], None if goc else self.hc.get(viec))
+            m["p"] = hieu_chinh(m["p"], hc)
         return mon
 
 
