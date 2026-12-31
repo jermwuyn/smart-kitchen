@@ -12,6 +12,9 @@ from PIL import Image
 from .ingredients import ma_tu_ten_anh, tu_dien
 
 MODEL_GOC = "Qwen/Qwen3.5-2B"
+# Nhìn lại lần hai: chỉ hỏi tên, không hỏi số lượng, để trả lời ngắn và nhanh
+DE_BAI_NHIN_LAI = ("Look at the photo and list the raw food ingredients and grocery items that are clearly visible.\n"
+                   "Answer with one English name per line and nothing else. Example answer:\nbanana\ngreen apple\nbroccoli")
 O_VUONG = 32  # model chia ảnh thành các ô 32x32
 TOI_DA_DIEM = {"receipt": 720_000, "photo": 460_000}  # số điểm ảnh tối đa, hóa đơn chữ nhỏ nên cần hơn
 DE_BAI = {
@@ -26,10 +29,10 @@ DE_BAI = {
 }
 
 
-def thu_nho(anh, viec):
+def thu_nho(anh, viec, diem=None):
     """Giữ tỉ lệ, đưa về bội số của 32 và không vượt số điểm ảnh cho phép."""
     anh = anh.convert("RGB")
-    ti_le = min(1.6, math.sqrt(TOI_DA_DIEM[viec] / (anh.width * anh.height)))
+    ti_le = min(1.6, math.sqrt((diem or TOI_DA_DIEM[viec]) / (anh.width * anh.height)))
     rong, cao = (max(O_VUONG * 4, round(x * ti_le / O_VUONG) * O_VUONG) for x in anh.size)
     return anh.resize((rong, cao), Image.LANCZOS)
 
@@ -190,20 +193,27 @@ class VisionModel:
             ra += torch.softmax(cuoi[:, [yes, no]], -1)[:, 0].tolist()
         return ra
 
-    def nhin_lai(self, anh, da_co):
+    def nhin_lai(self, anh, da_co, toi_da=60, diem_xac_nhan=230_000, chi_ten=True):
         """Nhìn lại bằng model gốc để tìm món bản đã học bỏ sót trong cảnh nhiều món.
 
         Trả các món chưa có trong da_co, kèm "yes": xác suất model gốc xác nhận có thấy món đó.
         """
-        them = {m["ingredient_id"]: m for m in self.doc_anh([anh], "photo", toi_da=110, goc=True)[0]
-                if m["ingredient_id"] and m["ingredient_id"] not in da_co}
+        if chi_ten:
+            tn = [{"role": "user", "content": [{"type": "image", "image": thu_nho(anh, "photo")},
+                                               {"type": "text", "text": DE_BAI_NHIN_LAI}]}]
+            chu, chac = self.hoi([tn], None, toi_da)[0]
+            mon = doc_tra_loi("photo", chu, chac)
+        else:
+            mon = self.doc_anh([anh], "photo", toi_da=toi_da, goc=True)[0]
+        them = {m["ingredient_id"]: m for m in mon if m["ingredient_id"] and m["ingredient_id"] not in da_co}
         if not them:
             return []
         self.gop(None)
         ten = [tu_dien()[ma]["nameEn"] for ma in them]
+        nho = thu_nho(anh, "photo", diem_xac_nhan)
         if self.adapters:
             with self.model.disable_adapter():
-                p = self.xac_nhan(thu_nho(anh, "photo"), ten)
+                p = self.xac_nhan(nho, ten)
         else:
-            p = self.xac_nhan(thu_nho(anh, "photo"), ten)
+            p = self.xac_nhan(nho, ten)
         return [{**m, "yes": x} for m, x in zip(them.values(), p)]

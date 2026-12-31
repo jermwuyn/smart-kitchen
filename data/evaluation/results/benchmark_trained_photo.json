@@ -1,0 +1,3556 @@
+{
+ "summary": {
+  "backends": {
+   "receipt": [
+    "trained"
+   ],
+   "photo": [
+    "trained"
+   ],
+   "name": [
+    "trained"
+   ],
+   "substitution": [
+    "trained"
+   ]
+  },
+  "photo": {
+   "photos": 160,
+   "rejected_images": 0,
+   "real_scene": {
+    "items": 174,
+    "recall": 0.8448,
+    "precision": 0.98,
+    "wrong_items": 3,
+    "unknown_names": 0,
+    "auto_accepted": 108,
+    "auto_accepted_correct": 1.0
+   },
+   "single_item": {
+    "items": 108,
+    "recall": 0.9815,
+    "precision": 0.9815,
+    "wrong_items": 2,
+    "unknown_names": 0,
+    "auto_accepted": 108,
+    "auto_accepted_correct": 0.9815
+   },
+   "all": {
+    "items": 282,
+    "recall": 0.8972,
+    "precision": 0.9806,
+    "wrong_items": 5,
+    "unknown_names": 0,
+    "auto_accepted": 216,
+    "auto_accepted_correct": 0.9907
+   },
+   "seconds_median": 0.5101,
+   "seconds_p95": 3.8179,
+   "seconds_max": 4.6779
+  }
+ },
+ "details": {
+  "photo": [
+   {
+    "image": "lvis/10196",
+    "error": null,
+    "need": [
+     "ing_ca_chua",
+     "ing_cam",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      4.0,
+      0.91
+     ],
+     [
+      "apple",
+      "ing_tao",
+      2.0,
+      0.88
+     ],
+     [
+      "cherry tomato",
+      "ing_ca_chua",
+      1.0,
+      0.57
+     ]
+    ]
+   },
+   {
+    "image": "lvis/10407",
+    "error": null,
+    "need": [
+     "ing_bap",
+     "ing_bong_cai_xanh",
+     "ing_ca_rot"
+    ],
+    "ok": [
+     "ing_bo_lat"
+    ],
+    "result": [
+     [
+      "corn",
+      "ing_bap",
+      20.0,
+      0.81
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.92
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      3.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/24520",
+    "error": null,
+    "need": [
+     "ing_banh_mi",
+     "ing_ca_chua",
+     "ing_trai_bo",
+     "ing_xa_lach"
+    ],
+    "ok": [
+     "ing_cai_bo_xoi",
+     "ing_hung_que",
+     "ing_rau_den"
+    ],
+    "result": [
+     [
+      "avocado",
+      "ing_trai_bo",
+      4.0,
+      0.82
+     ]
+    ]
+   },
+   {
+    "image": "lvis/26662",
+    "error": null,
+    "need": [
+     "ing_can_tay"
+    ],
+    "ok": [
+     "ing_ca_rot",
+     "ing_nuoc_tuong",
+     "ing_ot_chuong",
+     "ing_sot_mayonnaise",
+     "ing_sua_tuoi",
+     "ing_tao",
+     "ing_trung_ga",
+     "ing_tuong_ca",
+     "ing_tuong_ot"
+    ],
+    "result": [
+     [
+      "milk",
+      "ing_sua_tuoi",
+      3000.0,
+      0.89
+     ]
+    ]
+   },
+   {
+    "image": "lvis/38862",
+    "error": null,
+    "need": [
+     "ing_cam"
+    ],
+    "ok": [
+     "ing_chanh",
+     "ing_nho",
+     "ing_tao"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      20.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/42808",
+    "error": null,
+    "need": [
+     "ing_ca_rot",
+     "ing_khoai_tay"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.99
+     ],
+     [
+      "potato",
+      "ing_khoai_tay",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/44606",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.95
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.98
+     ],
+     [
+      "apple",
+      "ing_tao",
+      5.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "lvis/44993",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi"
+    ],
+    "ok": [
+     "ing_tao",
+     "ing_trai_bo",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      2.0,
+      0.89
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/47066",
+    "error": null,
+    "need": [
+     "ing_bi_do",
+     "ing_bong_cai_xanh",
+     "ing_khoai_tay"
+    ],
+    "ok": [
+     "ing_bi_ngoi",
+     "ing_cai_bo_xoi",
+     "ing_cu_den",
+     "ing_khoai_lang"
+    ],
+    "result": [
+     [
+      "pumpkin",
+      "ing_bi_do",
+      14400.0,
+      0.74
+     ],
+     [
+      "potato",
+      "ing_khoai_tay",
+      20.0,
+      0.89
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.53
+     ],
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.63
+     ]
+    ]
+   },
+   {
+    "image": "lvis/49877",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_cam"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.75
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.97
+     ],
+     [
+      "apple",
+      "ing_tao",
+      4.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/50578",
+    "error": null,
+    "need": [
+     "ing_cam"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      4.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/57213",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_thom"
+    ],
+    "ok": [
+     "ing_chuoi",
+     "ing_du_du"
+    ],
+    "result": [
+     [
+      "pineapple",
+      "ing_thom",
+      20.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/63668",
+    "error": null,
+    "need": [
+     "ing_bi_do",
+     "ing_boa_ro",
+     "ing_bong_cai_trang",
+     "ing_ca_rot",
+     "ing_chuoi",
+     "ing_hanh_tay",
+     "ing_nam_mo",
+     "ing_ot_chuong",
+     "ing_tao",
+     "ing_thom"
+    ],
+    "ok": [
+     "ing_bap_cai",
+     "ing_cu_cai_trang",
+     "ing_cu_den",
+     "ing_khoai_mon",
+     "ing_khoai_tay",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      600.0,
+      0.87
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.91
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.64
+     ],
+     [
+      "onion",
+      "ing_hanh_tay",
+      1.0,
+      0.78
+     ],
+     [
+      "button mushroom",
+      "ing_nam_mo",
+      15.0,
+      0.79
+     ],
+     [
+      "cabbage",
+      "ing_bap_cai",
+      900.0,
+      0.43
+     ],
+     [
+      "bell pepper",
+      "ing_ot_chuong",
+      1.0,
+      0.41
+     ],
+     [
+      "pineapple",
+      "ing_thom",
+      1.0,
+      0.64
+     ]
+    ]
+   },
+   {
+    "image": "lvis/79792",
+    "error": null,
+    "need": [
+     "ing_bi_do",
+     "ing_boa_ro",
+     "ing_ca_rot",
+     "ing_hanh_tay",
+     "ing_khoai_lang"
+    ],
+    "ok": [
+     "ing_cai_bo_xoi",
+     "ing_cu_cai_trang",
+     "ing_hanh_tim"
+    ],
+    "result": [
+     [
+      "sweet potato",
+      "ing_khoai_lang",
+      1.0,
+      0.72
+     ]
+    ]
+   },
+   {
+    "image": "lvis/83565",
+    "error": null,
+    "need": [
+     "ing_bong_cai_trang",
+     "ing_ca_chua",
+     "ing_ca_rot",
+     "ing_dua_leo"
+    ],
+    "ok": [
+     "ing_tao"
+    ],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      600.0,
+      0.81
+     ],
+     [
+      "tomato",
+      "ing_ca_chua",
+      1.0,
+      0.92
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.96
+     ],
+     [
+      "cucumber",
+      "ing_dua_leo",
+      1.0,
+      0.98
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      0.96
+     ]
+    ]
+   },
+   {
+    "image": "lvis/90724",
+    "error": null,
+    "need": [
+     "ing_bong_cai_xanh",
+     "ing_ca_chua",
+     "ing_cam",
+     "ing_chuoi",
+     "ing_hanh_tay"
+    ],
+    "ok": [
+     "ing_bap_cai",
+     "ing_ngo_ri",
+     "ing_ngo_tay"
+    ],
+    "result": [
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.69
+     ],
+     [
+      "tomato",
+      "ing_ca_chua",
+      5.0,
+      0.89
+     ],
+     [
+      "orange",
+      "ing_cam",
+      4.0,
+      0.72
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.94
+     ],
+     [
+      "onion",
+      "ing_hanh_tay",
+      3.0,
+      0.92
+     ],
+     [
+      "parsley",
+      "ing_ngo_tay",
+      40.0,
+      0.82
+     ]
+    ]
+   },
+   {
+    "image": "lvis/93666",
+    "error": null,
+    "need": [
+     "ing_banh_quy",
+     "ing_chuoi"
+    ],
+    "ok": [
+     "ing_chocolate_den"
+    ],
+    "result": [
+     [
+      "biscuits",
+      "ing_banh_quy",
+      48.0,
+      0.68
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/98582",
+    "error": null,
+    "need": [
+     "ing_banh_mi",
+     "ing_boa_ro",
+     "ing_bong_cai_xanh",
+     "ing_ca_rot",
+     "ing_cu_den",
+     "ing_nam_mo",
+     "ing_pho_mai",
+     "ing_trung_ga"
+    ],
+    "ok": [
+     "ing_bo_lat",
+     "ing_hanh_la",
+     "ing_nam_huong"
+    ],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.64
+     ],
+     [
+      "beetroot",
+      "ing_cu_den",
+      1.0,
+      0.73
+     ],
+     [
+      "button mushroom",
+      "ing_nam_mo",
+      15.0,
+      0.8
+     ],
+     [
+      "bread",
+      "ing_banh_mi",
+      1.0,
+      0.56
+     ],
+     [
+      "leek",
+      "ing_boa_ro",
+      100.0,
+      0.72
+     ],
+     [
+      "cheese",
+      "ing_pho_mai",
+      20.0,
+      0.73
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.76
+     ],
+     [
+      "eggs",
+      "ing_trung_ga",
+      1.0,
+      0.78
+     ]
+    ]
+   },
+   {
+    "image": "lvis/102724",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_dau_tay",
+     "ing_thom"
+    ],
+    "ok": [
+     "ing_cam",
+     "ing_tao"
+    ],
+    "result": [
+     [
+      "strawberry",
+      "ing_dau_tay",
+      306.0,
+      0.75
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.66
+     ],
+     [
+      "pineapple",
+      "ing_thom",
+      1.0,
+      0.76
+     ],
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.6
+     ]
+    ]
+   },
+   {
+    "image": "lvis/106379",
+    "error": null,
+    "need": [
+     "ing_cam"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/109036",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.98
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.94
+     ],
+     [
+      "apple",
+      "ing_tao",
+      4.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/113367",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_dua_hau"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.88
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      0.97
+     ],
+     [
+      "apple",
+      "ing_tao",
+      3.0,
+      0.97
+     ]
+    ]
+   },
+   {
+    "image": "lvis/120369",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.97
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      5.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/124836",
+    "error": null,
+    "need": [
+     "ing_banh_mi",
+     "ing_dau_que",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_bo_dau_phong",
+     "ing_bo_lat",
+     "ing_pho_mai"
+    ],
+    "result": [
+     [
+      "bread",
+      "ing_banh_mi",
+      2.0,
+      0.92
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      0.91
+     ],
+     [
+      "green beans",
+      "ing_dau_que",
+      6.0,
+      0.62
+     ]
+    ]
+   },
+   {
+    "image": "lvis/132538",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi",
+     "ing_nho"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.97
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      3.0,
+      0.98
+     ],
+     [
+      "grapes",
+      "ing_nho",
+      10000.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/135744",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_dua_leo"
+    ],
+    "ok": [
+     "ing_khoai_tay",
+     "ing_kiwi"
+    ],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      20.0,
+      0.93
+     ],
+     [
+      "cucumber",
+      "ing_dua_leo",
+      20.0,
+      0.78
+     ]
+    ]
+   },
+   {
+    "image": "lvis/147618",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chanh",
+     "ing_chuoi",
+     "ing_kiwi",
+     "ing_nho",
+     "ing_tao",
+     "ing_thom"
+    ],
+    "ok": [
+     "ing_dua_hau"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      4.0,
+      0.76
+     ],
+     [
+      "lime",
+      "ing_chanh",
+      3.0,
+      0.73
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      11.0,
+      0.97
+     ],
+     [
+      "apple",
+      "ing_tao",
+      12.0,
+      0.64
+     ],
+     [
+      "pineapple",
+      "ing_thom",
+      3.0,
+      0.95
+     ],
+     [
+      "grapes",
+      "ing_nho",
+      500.0,
+      0.92
+     ]
+    ]
+   },
+   {
+    "image": "lvis/169573",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_mang_tay"
+    ],
+    "ok": [
+     "ing_ca_rot",
+     "ing_cu_cai_trang",
+     "ing_hanh_tay",
+     "ing_hanh_tim",
+     "ing_nam_mo",
+     "ing_trung_ga"
+    ],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      11.0,
+      0.88
+     ],
+     [
+      "asparagus",
+      "ing_mang_tay",
+      360.0,
+      0.9
+     ]
+    ]
+   },
+   {
+    "image": "lvis/177010",
+    "error": null,
+    "need": [
+     "ing_bi_ngoi",
+     "ing_bong_cai_trang",
+     "ing_bong_cai_xanh",
+     "ing_chanh",
+     "ing_dau_tay",
+     "ing_hanh_tay",
+     "ing_tao",
+     "ing_trai_bo",
+     "ing_xa_lach"
+    ],
+    "ok": [
+     "ing_ca_tim",
+     "ing_dau_que",
+     "ing_dua_leo",
+     "ing_gung",
+     "ing_khoai_tay",
+     "ing_ot_chuong",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      600.0,
+      0.74
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.72
+     ],
+     [
+      "lime",
+      "ing_chanh",
+      1.0,
+      0.64
+     ],
+     [
+      "onion",
+      "ing_hanh_tay",
+      1.0,
+      0.7
+     ],
+     [
+      "potato",
+      "ing_khoai_tay",
+      1.0,
+      0.57
+     ],
+     [
+      "apple",
+      "ing_tao",
+      4.0,
+      0.6
+     ],
+     [
+      "lettuce",
+      "ing_xa_lach",
+      500.0,
+      0.61
+     ],
+     [
+      "zucchini",
+      "ing_bi_ngoi",
+      1.0,
+      0.65
+     ],
+     [
+      "avocado",
+      "ing_trai_bo",
+      1.0,
+      0.84
+     ],
+     [
+      "strawberry",
+      "ing_dau_tay",
+      18.0,
+      0.62
+     ],
+     [
+      "green bean",
+      "ing_dau_que",
+      6.0,
+      0.54
+     ]
+    ]
+   },
+   {
+    "image": "lvis/185436",
+    "error": null,
+    "need": [
+     "ing_bong_cai_xanh",
+     "ing_ca_chua",
+     "ing_ca_rot",
+     "ing_cam",
+     "ing_chuoi",
+     "ing_ot_chuong",
+     "ing_tao",
+     "ing_trai_bo"
+    ],
+    "ok": [
+     "ing_gia_do",
+     "ing_rau_mam",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.94
+     ],
+     [
+      "tomato",
+      "ing_ca_chua",
+      1.0,
+      0.95
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      10.0,
+      0.76
+     ],
+     [
+      "orange",
+      "ing_cam",
+      2.0,
+      0.7
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      2.0,
+      0.97
+     ],
+     [
+      "potato",
+      "ing_khoai_tay",
+      1.0,
+      0.59
+     ],
+     [
+      "avocado",
+      "ing_trai_bo",
+      1.0,
+      0.55
+     ],
+     [
+      "bell pepper",
+      "ing_ot_chuong",
+      1.0,
+      0.83
+     ],
+     [
+      "apple",
+      "ing_tao",
+      3.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/193751",
+    "error": null,
+    "need": [
+     "ing_chanh",
+     "ing_chuoi",
+     "ing_kiwi",
+     "ing_tao",
+     "ing_trai_bo"
+    ],
+    "ok": [
+     "ing_cam",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      3.0,
+      0.8
+     ],
+     [
+      "kiwi",
+      "ing_kiwi",
+      3.0,
+      0.75
+     ],
+     [
+      "avocado",
+      "ing_trai_bo",
+      1.0,
+      0.9
+     ],
+     [
+      "mango",
+      "ing_xoai",
+      1.0,
+      0.62
+     ]
+    ]
+   },
+   {
+    "image": "lvis/196699",
+    "error": null,
+    "need": [
+     "ing_ot_chuong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bell pepper",
+      "ing_ot_chuong",
+      18.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/204830",
+    "error": null,
+    "need": [
+     "ing_bong_cai_xanh",
+     "ing_ca_rot",
+     "ing_can_tay",
+     "ing_hanh_tay"
+    ],
+    "ok": [
+     "ing_boa_ro",
+     "ing_cai_bo_xoi",
+     "ing_cai_thia",
+     "ing_cu_cai_trang",
+     "ing_cu_den",
+     "ing_hanh_la"
+    ],
+    "result": [
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      1400.0,
+      0.76
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      3.0,
+      0.95
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      240.0,
+      0.96
+     ]
+    ]
+   },
+   {
+    "image": "lvis/222276",
+    "error": null,
+    "need": [
+     "ing_ca_rot",
+     "ing_hanh_tay"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      20.0,
+      0.9
+     ],
+     [
+      "onion",
+      "ing_hanh_tay",
+      20.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/230381",
+    "error": null,
+    "need": [
+     "ing_ca_chua",
+     "ing_cam",
+     "ing_dua_leo"
+    ],
+    "ok": [
+     "ing_bi_ngoi",
+     "ing_cu_den",
+     "ing_dau_tay",
+     "ing_hanh_tay",
+     "ing_khoai_mon",
+     "ing_nho"
+    ],
+    "result": [
+     [
+      "cucumber",
+      "ing_dua_leo",
+      18.0,
+      0.91
+     ]
+    ]
+   },
+   {
+    "image": "lvis/235352",
+    "error": null,
+    "need": [
+     "ing_ca_chua",
+     "ing_can_tay",
+     "ing_sua_tuoi",
+     "ing_trung_ga"
+    ],
+    "ok": [
+     "ing_bo_dau_phong",
+     "ing_nuoc_tuong",
+     "ing_ot_chuong",
+     "ing_pho_mai",
+     "ing_sua_chua",
+     "ing_tao",
+     "ing_tuong_ca"
+    ],
+    "result": [
+     [
+      "milk",
+      "ing_sua_tuoi",
+      1000.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "lvis/236323",
+    "error": null,
+    "need": [
+     "ing_sua_tuoi",
+     "ing_xuc_xich"
+    ],
+    "ok": [
+     "ing_tuong_ca"
+    ],
+    "result": [
+     [
+      "milk",
+      "ing_sua_tuoi",
+      1000.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/236425",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_ruou_vang"
+    ],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      0.99
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      1.0
+     ],
+     [
+      "wine",
+      "ing_ruou_vang",
+      1.0,
+      0.51
+     ]
+    ]
+   },
+   {
+    "image": "lvis/239038",
+    "error": null,
+    "need": [
+     "ing_bong_cai_trang",
+     "ing_bong_cai_xanh",
+     "ing_ca_chua",
+     "ing_ca_rot",
+     "ing_can_tay",
+     "ing_nam_mo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      7200.0,
+      0.98
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      4200.0,
+      0.72
+     ],
+     [
+      "tomato",
+      "ing_ca_chua",
+      20.0,
+      0.9
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      1080.0,
+      0.89
+     ],
+     [
+      "button mushroom",
+      "ing_nam_mo",
+      75.0,
+      0.97
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "lvis/244853",
+    "error": null,
+    "need": [
+     "ing_bong_cai_xanh",
+     "ing_chanh",
+     "ing_khoai_tay"
+    ],
+    "ok": [
+     "ing_bong_cai_trang",
+     "ing_cu_den",
+     "ing_xa_lach"
+    ],
+    "result": [
+     [
+      "potato",
+      "ing_khoai_tay",
+      7.0,
+      0.64
+     ],
+     [
+      "lettuce",
+      "ing_xa_lach",
+      250.0,
+      0.73
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.54
+     ],
+     [
+      "red chilies",
+      "ing_ot",
+      8.0,
+      0.51
+     ]
+    ]
+   },
+   {
+    "image": "lvis/259465",
+    "error": null,
+    "need": [
+     "ing_bong_cai_trang",
+     "ing_ca_chua",
+     "ing_ca_rot",
+     "ing_can_tay",
+     "ing_ot_chuong"
+    ],
+    "ok": [
+     "ing_bong_cai_xanh"
+    ],
+    "result": [
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      2400.0,
+      0.75
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      300.0,
+      0.78
+     ],
+     [
+      "carrot",
+      "ing_ca_rot",
+      1.0,
+      0.61
+     ]
+    ]
+   },
+   {
+    "image": "lvis/260418",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      1.0,
+      1.0
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/261720",
+    "error": null,
+    "need": [
+     "ing_ca_rot",
+     "ing_can_tay",
+     "ing_cu_den",
+     "ing_dua_leo",
+     "ing_gung"
+    ],
+    "ok": [
+     "ing_ngo_ri",
+     "ing_ngo_tay"
+    ],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      12.0,
+      0.81
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      240.0,
+      0.89
+     ],
+     [
+      "ginger",
+      "ing_gung",
+      160.0,
+      0.91
+     ],
+     [
+      "cucumber",
+      "ing_dua_leo",
+      3.0,
+      0.73
+     ],
+     [
+      "beetroot",
+      "ing_cu_den",
+      1.0,
+      0.97
+     ],
+     [
+      "parsley",
+      "ing_ngo_tay",
+      40.0,
+      0.54
+     ]
+    ]
+   },
+   {
+    "image": "lvis/263783",
+    "error": null,
+    "need": [
+     "ing_kiwi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "kiwi",
+      "ing_kiwi",
+      3.0,
+      0.97
+     ],
+     [
+      "apple",
+      "ing_tao",
+      3.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/265597",
+    "error": null,
+    "need": [
+     "ing_sua_tuoi"
+    ],
+    "ok": [
+     "ing_bo_lat",
+     "ing_dau_hu",
+     "ing_kem_pho_mai",
+     "ing_pho_mai",
+     "ing_sua_chua"
+    ],
+    "result": [
+     [
+      "milk",
+      "ing_sua_tuoi",
+      2000.0,
+      0.93
+     ]
+    ]
+   },
+   {
+    "image": "lvis/265713",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_chuoi"
+    ],
+    "ok": [
+     "ing_tac"
+    ],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      12.0,
+      0.92
+     ],
+     [
+      "banana",
+      "ing_chuoi",
+      4.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/275035",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_dua_hau",
+     "ing_kiwi",
+     "ing_nho"
+    ],
+    "ok": [
+     "ing_chanh",
+     "ing_xoai"
+    ],
+    "result": [
+     [
+      "lime",
+      "ing_chanh",
+      4.0,
+      0.69
+     ],
+     [
+      "kiwi",
+      "ing_kiwi",
+      8.0,
+      0.89
+     ],
+     [
+      "grapes",
+      "ing_nho",
+      10000.0,
+      0.96
+     ],
+     [
+      "watermelon",
+      "ing_dua_hau",
+      1.0,
+      0.49
+     ]
+    ]
+   },
+   {
+    "image": "lvis/276781",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      2.0,
+      0.99
+     ],
+     [
+      "apple",
+      "ing_tao",
+      2.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/287094",
+    "error": null,
+    "need": [
+     "ing_ca_rot",
+     "ing_tao"
+    ],
+    "ok": [
+     "ing_cam",
+     "ing_chanh"
+    ],
+    "result": [
+     [
+      "carrot",
+      "ing_ca_rot",
+      11.0,
+      0.97
+     ],
+     [
+      "orange",
+      "ing_cam",
+      1.0,
+      0.96
+     ],
+     [
+      "apple",
+      "ing_tao",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "lvis/290864",
+    "error": null,
+    "need": [
+     "ing_bap_cai",
+     "ing_bi_do",
+     "ing_boa_ro",
+     "ing_bong_cai_trang",
+     "ing_bong_cai_xanh",
+     "ing_can_tay"
+    ],
+    "ok": [
+     "ing_cai_bo_xoi",
+     "ing_hanh_la",
+     "ing_hanh_tay"
+    ],
+    "result": [
+     [
+      "pumpkin",
+      "ing_bi_do",
+      2400.0,
+      0.94
+     ],
+     [
+      "celery",
+      "ing_can_tay",
+      1200.0,
+      0.73
+     ],
+     [
+      "broccoli",
+      "ing_bong_cai_xanh",
+      350.0,
+      0.66
+     ],
+     [
+      "cauliflower",
+      "ing_bong_cai_trang",
+      600.0,
+      0.66
+     ],
+     [
+      "leeks",
+      "ing_boa_ro",
+      100.0,
+      0.57
+     ]
+    ]
+   },
+   {
+    "image": "lvis/296322",
+    "error": null,
+    "need": [
+     "ing_chuoi",
+     "ing_nho"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "banana",
+      "ing_chuoi",
+      3.0,
+      0.96
+     ],
+     [
+      "grapes",
+      "ing_nho",
+      10000.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "lvis/303937",
+    "error": null,
+    "need": [
+     "ing_cam",
+     "ing_tao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "orange",
+      "ing_cam",
+      3.0,
+      0.99
+     ],
+     [
+      "apple",
+      "ing_tao",
+      4.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_cabbage_010",
+    "error": null,
+    "need": [
+     "ing_bap_cai"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cabbage",
+      "ing_bap_cai",
+      900.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_cabbage_026",
+    "error": null,
+    "need": [
+     "ing_bap_cai"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cabbage",
+      "ing_bap_cai",
+      900.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_garlic_017",
+    "error": null,
+    "need": [
+     "ing_toi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "garlic",
+      "ing_toi",
+      45.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_bawang-putih_016",
+    "error": null,
+    "need": [
+     "ing_toi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "garlic",
+      "ing_toi",
+      45.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_ginger_020",
+    "error": null,
+    "need": [
+     "ing_gung"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "ginger",
+      "ing_gung",
+      80.0,
+      0.96
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_jahe_002",
+    "error": null,
+    "need": [
+     "ing_gung"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "ginger",
+      "ing_gung",
+      80.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_papaya_005",
+    "error": null,
+    "need": [
+     "ing_du_du"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "papaya",
+      "ing_du_du",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_papaya_028",
+    "error": null,
+    "need": [
+     "ing_du_du"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "papaya",
+      "ing_du_du",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_passion-fruit_015",
+    "error": null,
+    "need": [
+     "ing_chanh_day"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "passion fruit",
+      "ing_chanh_day",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_passion-fruit_038",
+    "error": null,
+    "need": [
+     "ing_chanh_day"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "passion fruit",
+      "ing_chanh_day",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_mango_015",
+    "error": null,
+    "need": [
+     "ing_xoai"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "mango",
+      "ing_xoai",
+      1.0,
+      0.94
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_mango_056",
+    "error": null,
+    "need": [
+     "ing_xoai"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "mango",
+      "ing_xoai",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_leek_010",
+    "error": null,
+    "need": [
+     "ing_boa_ro"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "leek",
+      "ing_boa_ro",
+      100.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_leek_037",
+    "error": null,
+    "need": [
+     "ing_boa_ro"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "leek",
+      "ing_boa_ro",
+      100.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_aubergine_009",
+    "error": null,
+    "need": [
+     "ing_ca_tim"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "eggplant",
+      "ing_ca_tim",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_aubergine_030",
+    "error": null,
+    "need": [
+     "ing_ca_tim"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "eggplant",
+      "ing_ca_tim",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_sweet-potato_011",
+    "error": null,
+    "need": [
+     "ing_khoai_lang"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sweet potato",
+      "ing_khoai_lang",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_sweetpotato_014",
+    "error": null,
+    "need": [
+     "ing_khoai_lang"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sweet potato",
+      "ing_khoai_lang",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_asparagus_000",
+    "error": null,
+    "need": [
+     "ing_mang_tay"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "asparagus",
+      "ing_mang_tay",
+      18.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_asparagus_011",
+    "error": null,
+    "need": [
+     "ing_mang_tay"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "asparagus",
+      "ing_mang_tay",
+      18.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_zucchini_005",
+    "error": null,
+    "need": [
+     "ing_bi_ngoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "zucchini",
+      "ing_bi_ngoi",
+      1.0,
+      0.86
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_zucchini_051",
+    "error": null,
+    "need": [
+     "ing_bi_ngoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "zucchini",
+      "ing_bi_ngoi",
+      1.0,
+      0.94
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_red-beet_001",
+    "error": null,
+    "need": [
+     "ing_cu_den"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "beetroot",
+      "ing_cu_den",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_red-beet_035",
+    "error": null,
+    "need": [
+     "ing_cu_den"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "beetroot",
+      "ing_cu_den",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_rice_002",
+    "error": null,
+    "need": [
+     "ing_gao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "rice",
+      "ing_gao",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_rice_059",
+    "error": null,
+    "need": [
+     "ing_gao"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "rice",
+      "ing_gao",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_pasta_003",
+    "error": null,
+    "need": [
+     "ing_mi_y"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "spaghetti",
+      "ing_mi_y",
+      1.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_pasta_041",
+    "error": null,
+    "need": [
+     "ing_mi_y"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "spaghetti",
+      "ing_mi_y",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_flour_005",
+    "error": null,
+    "need": [
+     "ing_bot_mi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "wheat flour",
+      "ing_bot_mi",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_flour_060",
+    "error": null,
+    "need": [
+     "ing_bot_mi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "wheat flour",
+      "ing_bot_mi",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_sugar_005",
+    "error": null,
+    "need": [
+     "ing_duong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sugar",
+      "ing_duong",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_sugar_033",
+    "error": null,
+    "need": [
+     "ing_duong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sugar",
+      "ing_duong",
+      1.0,
+      0.91
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_vinegar_007",
+    "error": null,
+    "need": [
+     "ing_giam"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "vinegar",
+      "ing_giam",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_vinegar_039",
+    "error": null,
+    "need": [
+     "ing_giam"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "vinegar",
+      "ing_giam",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_honey_000",
+    "error": null,
+    "need": [
+     "ing_mat_ong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "honey",
+      "ing_mat_ong",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/grocery_honey_041",
+    "error": null,
+    "need": [
+     "ing_mat_ong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "honey",
+      "ing_mat_ong",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_waterspinach_000",
+    "error": null,
+    "need": [
+     "ing_rau_muong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "water spinach",
+      "ing_rau_muong",
+      400.0,
+      0.96
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_waterspinach_026",
+    "error": null,
+    "need": [
+     "ing_rau_muong"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "water spinach",
+      "ing_rau_muong",
+      400.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_lemongrass_002",
+    "error": null,
+    "need": [
+     "ing_sa"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "lemongrass",
+      "ing_sa",
+      25.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_lemongrass_055",
+    "error": null,
+    "need": [
+     "ing_sa"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "lemongrass",
+      "ing_sa",
+      25.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_longbean_002",
+    "error": null,
+    "need": [
+     "ing_dau_dua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "yardlong beans",
+      "ing_dau_dua",
+      12.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_longbean_050",
+    "error": null,
+    "need": [
+     "ing_dau_dua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "yardlong beans",
+      "ing_dau_dua",
+      12.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_shallots_000",
+    "error": null,
+    "need": [
+     "ing_hanh_tim"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "shallot",
+      "ing_hanh_tim",
+      12.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_shallots_050",
+    "error": null,
+    "need": [
+     "ing_hanh_tim"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "shallot",
+      "ing_hanh_tim",
+      12.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_redchilipepper_007",
+    "error": null,
+    "need": [
+     "ing_ot"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "chili",
+      "ing_ot",
+      8.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_redchilipepper_041",
+    "error": null,
+    "need": [
+     "ing_ot"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "chili",
+      "ing_ot",
+      8.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_basil_001",
+    "error": null,
+    "need": [
+     "ing_hung_que"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "thai basil",
+      "ing_hung_que",
+      50.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_basil_046",
+    "error": null,
+    "need": [
+     "ing_hung_que"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "thai basil",
+      "ing_hung_que",
+      50.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_cucumber_007",
+    "error": null,
+    "need": [
+     "ing_dua_leo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cucumber",
+      "ing_dua_leo",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_cucumber_030",
+    "error": null,
+    "need": [
+     "ing_dua_leo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cucumber",
+      "ing_dua_leo",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_greenmango_000",
+    "error": null,
+    "need": [
+     "ing_xoai_xanh"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "mango",
+      "ing_xoai",
+      1.0,
+      0.8
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/sea_greenmango_051",
+    "error": null,
+    "need": [
+     "ing_xoai_xanh"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "green mango",
+      "ing_xoai_xanh",
+      1.0,
+      0.94
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/meat_beef_000",
+    "error": null,
+    "need": [
+     "ing_thit_bo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "beef",
+      "ing_thit_bo",
+      300.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/meat_beef_056",
+    "error": null,
+    "need": [
+     "ing_thit_bo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "beef",
+      "ing_thit_bo",
+      300.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/meat_pork_003",
+    "error": null,
+    "need": [
+     "ing_thit_heo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "pork",
+      "ing_thit_heo",
+      300.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/meat_pork_049",
+    "error": null,
+    "need": [
+     "ing_thit_heo"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "pork",
+      "ing_thit_heo",
+      300.0,
+      0.95
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_shol_005",
+    "error": null,
+    "need": [
+     "ing_ca_loc"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "snakehead fish",
+      "ing_ca_loc",
+      700.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_shol_038",
+    "error": null,
+    "need": [
+     "ing_ca_loc"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "snakehead fish",
+      "ing_ca_loc",
+      700.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_koi_000",
+    "error": null,
+    "need": [
+     "ing_ca_ro"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "climbing perch",
+      "ing_ca_ro",
+      100.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_koi_031",
+    "error": null,
+    "need": [
+     "ing_ca_ro"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "climbing perch",
+      "ing_ca_ro",
+      100.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_pangas_001",
+    "error": null,
+    "need": [
+     "ing_ca_basa"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "grass carp",
+      "ing_ca_tram",
+      400.0,
+      0.93
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_pangas_046",
+    "error": null,
+    "need": [
+     "ing_ca_basa"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "basa fish",
+      "ing_ca_basa",
+      200.0,
+      0.97
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_grass-carp_002",
+    "error": null,
+    "need": [
+     "ing_ca_tram"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "grass carp",
+      "ing_ca_tram",
+      400.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_grass-carp_078",
+    "error": null,
+    "need": [
+     "ing_ca_tram"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "grass carp",
+      "ing_ca_tram",
+      400.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_mirror-carp_001",
+    "error": null,
+    "need": [
+     "ing_ca_chep"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "carp",
+      "ing_ca_chep",
+      900.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/fish_mirror-carp_033",
+    "error": null,
+    "need": [
+     "ing_ca_chep"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "carp",
+      "ing_ca_chep",
+      900.0,
+      0.83
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_shrimp_032",
+    "error": null,
+    "need": [
+     "ing_tom"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "shrimp",
+      "ing_tom",
+      20.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_shrimp_066",
+    "error": null,
+    "need": [
+     "ing_tom"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "shrimp",
+      "ing_tom",
+      20.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_salmon_002",
+    "error": null,
+    "need": [
+     "ing_ca_hoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "salmon",
+      "ing_ca_hoi",
+      200.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_salmon_049",
+    "error": null,
+    "need": [
+     "ing_ca_hoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "salmon",
+      "ing_ca_hoi",
+      200.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_yellowfin_tuna_001",
+    "error": null,
+    "need": [
+     "ing_ca_ngu"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "tuna",
+      "ing_ca_ngu",
+      250.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/seafood_yellowfin_tuna_061",
+    "error": null,
+    "need": [
+     "ing_ca_ngu"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "tuna",
+      "ing_ca_ngu",
+      250.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_bitter-gourd_004",
+    "error": null,
+    "need": [
+     "ing_kho_qua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bitter melon",
+      "ing_kho_qua",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_bitter-gourd_028",
+    "error": null,
+    "need": [
+     "ing_kho_qua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bitter melon",
+      "ing_kho_qua",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_okra_004",
+    "error": null,
+    "need": [
+     "ing_dau_bap"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "okra",
+      "ing_dau_bap",
+      15.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_okra_014",
+    "error": null,
+    "need": [
+     "ing_dau_bap"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "okra",
+      "ing_dau_bap",
+      15.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_sponge-gourd_004",
+    "error": null,
+    "need": [
+     "ing_muop"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "luffa",
+      "ing_muop",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_sponge-gourd_033",
+    "error": null,
+    "need": [
+     "ing_muop"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "luffa",
+      "ing_muop",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_amaranth_004",
+    "error": null,
+    "need": [
+     "ing_rau_den"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "amaranth greens",
+      "ing_rau_den",
+      350.0,
+      0.98
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_amaranth_017",
+    "error": null,
+    "need": [
+     "ing_rau_den"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "amaranth greens",
+      "ing_rau_den",
+      350.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_bottle-gourd_002",
+    "error": null,
+    "need": [
+     "ing_bau"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bottle gourd",
+      "ing_bau",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_bottle-gourd_040",
+    "error": null,
+    "need": [
+     "ing_bau"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "bottle gourd",
+      "ing_bau",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_peas_000",
+    "error": null,
+    "need": [
+     "ing_dau_ha_lan"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "green peas",
+      "ing_dau_ha_lan",
+      5.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_peas_031",
+    "error": null,
+    "need": [
+     "ing_dau_ha_lan"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "green peas",
+      "ing_dau_ha_lan",
+      5.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_spinach_015",
+    "error": null,
+    "need": [
+     "ing_cai_bo_xoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "spinach",
+      "ing_cai_bo_xoi",
+      300.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_spinach_047",
+    "error": null,
+    "need": [
+     "ing_cai_bo_xoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "spinach",
+      "ing_cai_bo_xoi",
+      300.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_corn_001",
+    "error": null,
+    "need": [
+     "ing_bap"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "corn",
+      "ing_bap",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_corn_041",
+    "error": null,
+    "need": [
+     "ing_bap"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "corn",
+      "ing_bap",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_pumpkin_005",
+    "error": null,
+    "need": [
+     "ing_bi_do"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "pumpkin",
+      "ing_bi_do",
+      1200.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/food51_pumpkin_032",
+    "error": null,
+    "need": [
+     "ing_bi_do"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "pumpkin",
+      "ing_bi_do",
+      1200.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_daun-ketumbar_000",
+    "error": null,
+    "need": [
+     "ing_ngo_ri"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cilantro",
+      "ing_ngo_ri",
+      40.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_daun-ketumbar_042",
+    "error": null,
+    "need": [
+     "ing_ngo_ri"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cilantro",
+      "ing_ngo_ri",
+      40.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_lengkuas_001",
+    "error": null,
+    "need": [
+     "ing_rieng"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "galangal",
+      "ing_rieng",
+      80.0,
+      0.92
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_lengkuas_041",
+    "error": null,
+    "need": [
+     "ing_rieng"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "galangal",
+      "ing_rieng",
+      80.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_kunyit_003",
+    "error": null,
+    "need": [
+     "ing_nghe"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "turmeric root",
+      "ing_nghe",
+      30.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_kunyit_045",
+    "error": null,
+    "need": [
+     "ing_nghe"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "turmeric root",
+      "ing_nghe",
+      30.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_daun-jeruk_001",
+    "error": null,
+    "need": [
+     "ing_la_chanh"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "lime leaves",
+      "ing_la_chanh",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_daun-jeruk_056",
+    "error": null,
+    "need": [
+     "ing_la_chanh"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "lime leaves",
+      "ing_la_chanh",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_asam-jawa_020",
+    "error": null,
+    "need": [
+     "ing_me_chua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "tamarind",
+      "ing_me_chua",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_asam-jawa_046",
+    "error": null,
+    "need": [
+     "ing_me_chua"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "tamarind",
+      "ing_me_chua",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_bunga-lawang_002",
+    "error": null,
+    "need": [
+     "ing_hoa_hoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "star anise",
+      "ing_hoa_hoi",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_bunga-lawang_017",
+    "error": null,
+    "need": [
+     "ing_hoa_hoi"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "star anise",
+      "ing_hoa_hoi",
+      1.0,
+      0.99
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_kayu-manis_016",
+    "error": null,
+    "need": [
+     "ing_que"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cinnamon",
+      "ing_que",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_kayu-manis_061",
+    "error": null,
+    "need": [
+     "ing_que"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "cinnamon",
+      "ing_que",
+      1.0,
+      0.87
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_lada_011",
+    "error": null,
+    "need": [
+     "ing_tieu"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "black pepper",
+      "ing_tieu",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_lada_050",
+    "error": null,
+    "need": [
+     "ing_tieu"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "black pepper",
+      "ing_tieu",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_wijen_025",
+    "error": null,
+    "need": [
+     "ing_hat_me"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sesame seeds",
+      "ing_hat_me",
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   {
+    "image": "kaggle/spices_wijen_060",
+    "error": null,
+    "need": [
+     "ing_hat_me"
+    ],
+    "ok": [],
+    "result": [
+     [
+      "sesame seeds",
+      "ing_hat_me",
+      1.0,
+      0.99
+     ]
+    ]
+   }
+  ]
+ }
+}
